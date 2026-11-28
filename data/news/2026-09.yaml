@@ -144,6 +144,10 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    requested_at: 2026-11-29T07:32:44+08:00
+    attempts: 0
 - id: 57428
   url: https://mandaluyong.gov.ph/ika-13-konseho-ng-mandaluyong-binigyang-pagkilala-sa-councilors-week-2026/
   title: IKA-13 KONSEHO NG MANDALUYONG, BINIGYANG-PAGKILALA SA COUNCILORS WEEK 2026
@@ -151,3 +155,7 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    requested_at: 2026-11-29T07:32:44+08:00
+    attempts: 0
