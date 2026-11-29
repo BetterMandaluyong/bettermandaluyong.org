@@ -19,6 +19,10 @@
     - Education
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    requested_at: 2026-11-29T10:58:34+08:00
+    attempts: 0
 - id: 57261
   url: https://mandaluyong.gov.ph/dating-guro-ng-mhs-tampok-sa-programa-ng-mandaluyong/
   title: DATING GURO NG MHS, TAMPOK SA PROGRAMA NG MANDALUYONG
@@ -27,6 +31,10 @@
     - Education
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    requested_at: 2026-11-29T10:58:34+08:00
+    attempts: 0
 - id: 57256
   url: https://mandaluyong.gov.ph/mandaluyong-kinilala-at-pinasalamatan-ang-mga-naging-punongguro-ng-mhs/
   title: MANDALUYONG, KINILALA AT PINASALAMATAN ANG MGA NAGING PUNONGGURO NG MHS
@@ -35,6 +43,10 @@
     - Education
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    requested_at: 2026-11-29T10:58:34+08:00
+    attempts: 0
 - id: 57253
   url: https://mandaluyong.gov.ph/natatanging-estudyante-at-guro-ng-mhs-kinilala-ng-mandaluyong/
   title: NATATANGING ESTUDYANTE AT GURO NG MHS, KINILALA NG MANDALUYONG
