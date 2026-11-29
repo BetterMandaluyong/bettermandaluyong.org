@@ -29,6 +29,10 @@
     - Education
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    requested_at: 2026-11-30T07:55:33+08:00
+    attempts: 0
 - id: 56490
   url: https://mandaluyong.gov.ph/plaque-of-appreciation-iginawad-ng-barangay-buayang-bato-kay-dating-mayor-ben-abalos/
   title: PLAQUE OF APPRECIATION, IGINAWAD NG BARANGAY BUAYANG BATO KAY DATING MAYOR BEN ABALOS
@@ -36,6 +40,10 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    requested_at: 2026-11-30T07:55:33+08:00
+    attempts: 0
 - id: 56485
   url: https://mandaluyong.gov.ph/natatanging-guro-at-mag-aaral-ng-atres-bida-sa-programa-ng-mandaluyong/
   title: NATATANGING GURO AT MAG-AARAL NG ATRES, BIDA SA PROGRAMA NG MANDALUYONG
@@ -44,6 +52,10 @@
     - Education
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    requested_at: 2026-11-30T07:55:33+08:00
+    attempts: 0
 - id: 56481
   url: https://mandaluyong.gov.ph/mandaluyong-isinagawa-ang-groundbreaking-ceremony-ng-bagong-gusali-ng-atres/
   title: MANDALUYONG, ISINAGAWA ANG GROUNDBREAKING CEREMONY NG BAGONG GUSALI NG ATRES
