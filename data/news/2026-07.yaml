@@ -6,6 +6,10 @@
   categories:
     - Health
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    requested_at: 2026-11-30T01:37:27+08:00
+    attempts: 0
 - id: 56724
   url: https://mandaluyong.gov.ph/san-miguel-iloilo-ganap-nang-kapatid-bayan-ng-mandaluyong/
   title: SAN MIGUEL, ILOILO GANAP NANG KAPATID-BAYAN NG MANDALUYONG
@@ -13,6 +17,10 @@
   categories:
     - Sisterhood
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    requested_at: 2026-11-30T01:37:27+08:00
+    attempts: 0
 - id: 56494
   url: https://mandaluyong.gov.ph/pta-ng-atres-nanumpa-sa-mandaluyong/
   title: PTA NG ATRES, NANUMPA SA MANDALUYONG
