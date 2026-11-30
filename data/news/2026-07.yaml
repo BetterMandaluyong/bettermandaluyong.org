@@ -98,6 +98,10 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    requested_at: 2026-12-01T06:18:26+08:00
+    attempts: 0
 - id: 56370
   url: https://mandaluyong.gov.ph/pagsasanay-worksyap-at-pagpaplano-ng-mga-tagapagtaguyod-ng-wikang-filipino-sa-mandaluyong/
   title: PAGSASANAY-WORKSYAP AT PAGPAPLANO NG MGA TAGAPAGTAGUYOD NG WIKANG FILIPINO SA MANDALUYONG
@@ -105,6 +109,10 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    requested_at: 2026-12-01T06:18:26+08:00
+    attempts: 0
 - id: 56363
   url: https://mandaluyong.gov.ph/rokid-ai-glasses-malaking-tulong-sa-maykapansanan-sa-paningin/
   title: ROKID AI GLASSES MALAKING TULONG SA MAYKAPANSANAN SA PANINGIN
@@ -112,6 +120,10 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    requested_at: 2026-12-01T06:18:26+08:00
+    attempts: 0
 - id: 56358
   url: https://mandaluyong.gov.ph/masusing-diskurso-patungkol-sa-kalusugang-pangkaisipan-ng-mandaluyong/
   title: MASUSING DISKURSO PATUNGKOL SA KALUSUGANG PANGKAISIPAN NG MANDALUYONG
