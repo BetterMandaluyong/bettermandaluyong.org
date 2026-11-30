@@ -3,15 +3,14 @@
 # Changes go to one rolling PR from the `bot/news-data` branch, one commit per
 # run, so `git log data/news` is the audit trail. See DEPLOYMENT.md, "News bot".
 #
-# Every 3 hours: gather. At 22:07 UTC (06:07 Manila): also run the daily live
-# check and, when the AUTO_MERGE repo variable is "true", merge the PR if it is
-# safe to (see the "Merge" step).
+# Once a day, at 22:07 UTC (06:07 Manila): gather, run the live check and, when
+# the AUTO_MERGE repo variable is "true", merge the PR if it is safe to (see the
+# "Merge" step). A manual run only gathers unless "daily" is ticked.
 name: news-data
 
 on:
   schedule:
-    - cron: "7 */3 * * *"
-    - cron: "7 22 * * *"
+    - cron: "7 22 * * *" # 06:07 Manila
   workflow_dispatch:
     inputs:
       daily:
@@ -36,7 +35,6 @@ jobs:
     environment: news-bot
     env:
       EVENT: ${{ github.event_name }}
-      SCHEDULE: ${{ github.event.schedule }}
       DAILY_INPUT: ${{ inputs.daily }}
     steps:
       # A token from the GitHub App, not GITHUB_TOKEN: pushes and PRs made with
@@ -67,7 +65,7 @@ jobs:
       - name: Is this the daily run?
         id: mode
         run: |
-          if { [ "$EVENT" = schedule ] && [ "$SCHEDULE" = "7 22 * * *" ]; } || [ "$DAILY_INPUT" = true ]; then
+          if [ "$EVENT" = schedule ] || [ "$DAILY_INPUT" = true ]; then
             echo "daily=true" >> "$GITHUB_OUTPUT"
           else
             echo "daily=false" >> "$GITHUB_OUTPUT"
