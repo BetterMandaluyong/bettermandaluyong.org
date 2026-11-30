@@ -64,6 +64,10 @@
     - Education
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    requested_at: 2026-11-30T11:20:04+08:00
+    attempts: 0
 - id: 56382
   url: https://mandaluyong.gov.ph/2026-local-and-overseas-job-fair-ng-mandaluyong/
   title: 2026 LOCAL AND OVERSEAS JOB FAIR NG MANDALUYONG
@@ -71,6 +75,10 @@
   categories:
     - Uncategorized
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    requested_at: 2026-11-30T11:20:04+08:00
+    attempts: 0
 - id: 56378
   url: https://mandaluyong.gov.ph/pagsusulong-ng-mandaluyong-sa-mental-health-at-stress-management-ng-gad-scholars/
   title: PAGSUSULONG NG MANDALUYONG SA MENTAL HEALTH AT STRESS MANAGEMENT NG GAD SCHOLARS
@@ -79,6 +87,10 @@
     - Health
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    requested_at: 2026-11-30T11:20:04+08:00
+    attempts: 0
 - id: 56374
   url: https://mandaluyong.gov.ph/ika-4-na-pfn-conference-idinaos-sa-mandaluyong/
   title: IKA-4 NA PFN CONFERENCE, IDINAOS SA MANDALUYONG
