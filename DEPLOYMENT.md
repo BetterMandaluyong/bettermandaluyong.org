@@ -66,10 +66,10 @@ run, so `git log data/news` shows when each post appeared, was archived, or was
 taken down. The site reads those files at build time, so **a merge to `main`
 that changes `data/news/` deploys the new news**.
 
-Schedule (UTC): every 3 hours at :07 gathers new posts and archive captures. At
-22:07 (06:07 Manila) the run also does the live check and, if `AUTO_MERGE` is
-on, merges the PR. A manual run (Actions → news-data → Run workflow) does the
-same as the daily run when you tick "daily".
+Schedule: once a day at 22:07 UTC (06:07 Manila). The run gathers new posts and
+archive captures, does the live check and, if `AUTO_MERGE` is on, merges the PR.
+A manual run (Actions → news-data → Run workflow) only gathers, unless you tick
+"daily" to make it the same as the scheduled run.
 
 One-time setup (a human does these; none is in git):
 
