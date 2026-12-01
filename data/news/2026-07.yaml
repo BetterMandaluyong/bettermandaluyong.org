@@ -131,6 +131,10 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    requested_at: 2026-12-01T18:42:17+08:00
+    attempts: 0
 - id: 56354
   url: https://mandaluyong.gov.ph/zandro-sales-kinilala-at-binigyang-suporta-ng-mandaluyong/
   title: ZANDRO SALES, KINILALA AT BINIGYANG SUPORTA NG MANDALUYONG
@@ -138,6 +142,10 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    requested_at: 2026-12-01T18:42:17+08:00
+    attempts: 0
 - id: 56348
   url: https://mandaluyong.gov.ph/barangay-plainview-ng-mandaluyong-regional-nominee-para-sa-2026-lupong-tagapamayapa-incentive-award/
   title: BARANGAY PLAINVIEW NG MANDALUYONG, REGIONAL NOMINEE PARA SA 2026 LUPONG TAGAPAMAYAPA INCENTIVE AWARD
@@ -145,6 +153,10 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    requested_at: 2026-12-01T18:42:17+08:00
+    attempts: 0
 - id: 56344
   url: https://mandaluyong.gov.ph/imperfect-cast-nakiisa-sa-national-disability-rights-week-ng-mandaluyong/
   title: “I’MPERFECT” CAST, NAKIISA SA NATIONAL DISABILITY RIGHTS WEEK NG MANDALUYONG
