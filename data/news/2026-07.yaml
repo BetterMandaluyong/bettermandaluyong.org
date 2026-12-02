@@ -164,6 +164,10 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    requested_at: 2026-12-03T01:23:49+08:00
+    attempts: 0
 - id: 56340
   url: https://mandaluyong.gov.ph/rokid-ai-glasses-at-customized-wheelchair-ipinamahagi-ng-mandaluyong/
   title: ROKID AI GLASSES AT CUSTOMIZED WHEELCHAIR, IPINAMAHAGI NG MANDALUYONG
@@ -172,6 +176,10 @@
     - Health
     - Nutrition
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    requested_at: 2026-12-03T01:23:49+08:00
+    attempts: 0
 - id: 56255
   url: https://mandaluyong.gov.ph/17th-nutri-fun-run/
   title: 17TH NUTRI FUN RUN
@@ -180,6 +188,10 @@
     - News
     - Nutrition
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    requested_at: 2026-12-03T01:23:49+08:00
+    attempts: 0
 - id: 56251
   url: https://mandaluyong.gov.ph/mula-sa-puso-para-sa-pamilya-rice-subsidy-2nd-tranche/
   title: MULA SA PUSO, PARA SA PAMILYA RICE SUBSIDY-2ND TRANCHE
