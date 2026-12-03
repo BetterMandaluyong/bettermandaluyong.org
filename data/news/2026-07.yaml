@@ -199,6 +199,10 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    requested_at: 2026-12-04T05:28:39+08:00
+    attempts: 0
 - id: 56247
   url: https://mandaluyong.gov.ph/ikalawang-katarungang-pambarangay-pinaigting-sa-mandaluyong/
   title: IKALAWANG KATARUNGANG PAMBARANGAY, PINAIGTING SA MANDALUYONG
@@ -206,6 +210,10 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    requested_at: 2026-12-04T05:28:39+08:00
+    attempts: 0
 - id: 56243
   url: https://mandaluyong.gov.ph/ballroom-dancing-hatid-saya-sa-mga-senior-citizen-ng-mandaluyong/
   title: BALLROOM DANCING, HATID SAYA SA MGA SENIOR CITIZEN NG MANDALUYONG
@@ -213,6 +221,10 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    requested_at: 2026-12-04T05:28:39+08:00
+    attempts: 0
 - id: 56238
   url: https://mandaluyong.gov.ph/pickled-vegetable-cooking-demo-at-lecture-sa-entrepreneurship-product-packaging-branding-sa-mandaluyong/
   title: PICKLED VEGETABLE COOKING DEMO AT LECTURE SA ENTREPRENEURSHIP, PRODUCT PACKAGING & BRANDING SA MANDALUYONG
