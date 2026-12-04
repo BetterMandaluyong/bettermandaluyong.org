@@ -234,6 +234,10 @@
     - News
     - Nutrition
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    requested_at: 2026-12-04T18:59:56+08:00
+    attempts: 0
 - id: 56234
   url: https://mandaluyong.gov.ph/mandaluyong-nagsagawa-ng-barangay-ease-of-doing-business-roll-out-training/
   title: MANDALUYONG, NAGSAGAWA NG BARANGAY EASE-OF-DOING BUSINESS ROLL OUT TRAINING
@@ -241,6 +245,10 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    requested_at: 2026-12-04T18:59:56+08:00
+    attempts: 0
 - id: 56103
   url: https://mandaluyong.gov.ph/katarungang-pambarangay-sa-lungsod-ng-mandaluyong/
   title: KATARUNGANG PAMBARANGAY SA LUNGSOD NG MANDALUYONG
@@ -248,6 +256,11 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260712155628/https://mandaluyong.gov.ph/katarungang-pambarangay-sa-lungsod-ng-mandaluyong/
+    requested_at: 2026-12-04T18:59:56+08:00
+    attempts: 0
 - id: 56098
   url: https://mandaluyong.gov.ph/slambook-ng-mcst-bida-sa-lingguhang-programa-ng-mandaluyong/
   title: SLAMBOOK NG MCST, BIDA SA LINGGUHANG PROGRAMA NG MANDALUYONG
@@ -256,6 +269,11 @@
     - Education
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260712154503/https://mandaluyong.gov.ph/slambook-ng-mcst-bida-sa-lingguhang-programa-ng-mandaluyong/
+    requested_at: 2026-12-04T18:59:56+08:00
+    attempts: 0
 - id: 56095
   url: https://mandaluyong.gov.ph/gm-laylo-mula-mandaluyong-wagi-sa-battle-of-the-grandmasters/
   title: GM LAYLO MULA MANDALUYONG, WAGI SA BATTLE OF THE GRANDMASTERS
@@ -263,6 +281,11 @@
   categories:
     - Sports
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260712144520/https://mandaluyong.gov.ph/gm-laylo-mula-mandaluyong-wagi-sa-battle-of-the-grandmasters/
+    requested_at: 2026-12-04T18:59:56+08:00
+    attempts: 0
 - id: 56090
   url: https://mandaluyong.gov.ph/pagbati-at-pagsuporta-para-kay-alyssa-villarina/
   title: PAGBATI AT PAGSUPORTA, PARA KAY ALYSSA VILLARIÑA
@@ -270,6 +293,11 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260712144642/https://mandaluyong.gov.ph/pagbati-at-pagsuporta-para-kay-alyssa-villarina/
+    requested_at: 2026-12-04T18:59:56+08:00
+    attempts: 0
 - id: 56085
   url: https://mandaluyong.gov.ph/panunumpa-ng-mandaluyong-police-station-advisory-council/
   title: PANUNUMPA NG MANDALUYONG POLICE STATION ADVISORY COUNCIL
@@ -277,6 +305,11 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260712152021/https://mandaluyong.gov.ph/panunumpa-ng-mandaluyong-police-station-advisory-council/
+    requested_at: 2026-12-04T18:59:56+08:00
+    attempts: 0
 - id: 56081
   url: https://mandaluyong.gov.ph/mandaluyong-kinilala-ang-mga-key-officers-at-sub-station-commanders-sa-lungsod/
   title: MANDALUYONG, KINILALA ANG MGA KEY OFFICERS AT SUB-STATION COMMANDERS SA LUNGSOD
@@ -284,6 +317,11 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260712150236/https://mandaluyong.gov.ph/mandaluyong-kinilala-ang-mga-key-officers-at-sub-station-commanders-sa-lungsod/
+    requested_at: 2026-12-04T18:59:56+08:00
+    attempts: 0
 - id: 56077
   url: https://mandaluyong.gov.ph/blessing-at-turn-over-ng-6-units-ng-e-jeepney-love-bus-at-2-service-vehicles-ng-mandaluyong/
   title: BLESSING AT TURN-OVER NG 6 UNITS NG E-JEEPNEY LOVE BUS AT 2 SERVICE VEHICLES NG MANDALUYONG
@@ -291,6 +329,11 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260712155203/https://mandaluyong.gov.ph/blessing-at-turn-over-ng-6-units-ng-e-jeepney-love-bus-at-2-service-vehicles-ng-mandaluyong/
+    requested_at: 2026-12-04T18:59:56+08:00
+    attempts: 0
 - id: 56072
   url: https://mandaluyong.gov.ph/inaugural-blessing-ng-residential-houses-para-sa-mga-naapektuhan-ng-sunog/
   title: INAUGURAL BLESSING NG RESIDENTIAL HOUSES PARA SA MGA NAAPEKTUHAN NG SUNOG
@@ -298,6 +341,11 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260712153912/https://mandaluyong.gov.ph/inaugural-blessing-ng-residential-houses-para-sa-mga-naapektuhan-ng-sunog/
+    requested_at: 2026-12-04T18:59:56+08:00
+    attempts: 0
 - id: 56068
   url: https://mandaluyong.gov.ph/inaugural-blessing-ng-barangay-barangka-drive-multi-purpose-hall/
   title: INAUGURAL BLESSING NG BARANGAY BARANGKA DRIVE MULTI-PURPOSE HALL
@@ -305,6 +353,11 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260712155450/https://mandaluyong.gov.ph/inaugural-blessing-ng-barangay-barangka-drive-multi-purpose-hall/
+    requested_at: 2026-12-04T18:59:56+08:00
+    attempts: 0
 - id: 56064
   url: https://mandaluyong.gov.ph/bayanihan-sa-kalusugan-sa-mandaluyong/
   title: BAYANIHAN SA KALUSUGAN SA MANDALUYONG
@@ -313,6 +366,11 @@
     - Health
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260712151350/https://mandaluyong.gov.ph/bayanihan-sa-kalusugan-sa-mandaluyong/
+    requested_at: 2026-12-04T18:59:56+08:00
+    attempts: 0
 - id: 56061
   url: https://mandaluyong.gov.ph/mandaluyong-nakamit-ang-97-6-accomplishment-sa-mrsia/
   title: MANDALUYONG, NAKAMIT ANG 97.6% ACCOMPLISHMENT SA MRSIA
@@ -321,6 +379,11 @@
     - Health
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260712154022/https://mandaluyong.gov.ph/mandaluyong-nakamit-ang-97-6-accomplishment-sa-mrsia/
+    requested_at: 2026-12-04T18:59:56+08:00
+    attempts: 0
 - id: 56057
   url: https://mandaluyong.gov.ph/kauna-unahang-inter-trainee-skills-competition-ng-mandaluyong/
   title: KAUNA-UNAHANG INTER-TRAINEE SKILLS COMPETITION NG MANDALUYONG
@@ -328,6 +391,11 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260712150011/https://mandaluyong.gov.ph/kauna-unahang-inter-trainee-skills-competition-ng-mandaluyong/
+    requested_at: 2026-12-04T18:59:56+08:00
+    attempts: 0
 - id: 56053
   url: https://mandaluyong.gov.ph/ride-play-and-shine-ang-mga-batang-mandaleno-sa-2nd-push-bike-fun-day/
   title: RIDE, PLAY AND SHINE ANG MGA BATANG MANDALEÑO SA 2ND PUSH BIKE FUN DAY
@@ -335,6 +403,11 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260712153357/https://mandaluyong.gov.ph/ride-play-and-shine-ang-mga-batang-mandaleno-sa-2nd-push-bike-fun-day/
+    requested_at: 2026-12-04T18:59:56+08:00
+    attempts: 0
 - id: 55968
   url: https://mandaluyong.gov.ph/laptops-at-uniforms-para-sa-mga-guro-at-non-teaching-personnel-sa-sdo-mandaluyong/
   title: LAPTOPS AT UNIFORMS PARA SA MGA GURO AT NON-TEACHING PERSONNEL SA SDO- MANDALUYONG
@@ -343,3 +416,8 @@
     - Education
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260712145920/https://mandaluyong.gov.ph/laptops-at-uniforms-para-sa-mga-guro-at-non-teaching-personnel-sa-sdo-mandaluyong/
+    requested_at: 2026-12-04T18:59:56+08:00
+    attempts: 0
