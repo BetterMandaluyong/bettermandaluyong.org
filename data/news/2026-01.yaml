@@ -7,6 +7,11 @@
     - Education
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260712155220/https://mandaluyong.gov.ph/mandaluyong-lgu-kinilala-ang-alumni-ng-bjshs/
+    requested_at: 2026-12-05T11:33:31+08:00
+    attempts: 0
 - id: 53631
   url: https://mandaluyong.gov.ph/laptops-allowance-increase-para-sa-mga-public-school-teachers/
   title: LAPTOPS, ALLOWANCE INCREASE PARA SA MGA PUBLIC SCHOOL TEACHERS
@@ -15,6 +20,11 @@
     - Education
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260714214941/https://mandaluyong.gov.ph/laptops-allowance-increase-para-sa-mga-public-school-teachers/
+    requested_at: 2026-12-05T11:33:31+08:00
+    attempts: 0
 - id: 53627
   url: https://mandaluyong.gov.ph/outstanding-teachers-ng-bjshs-kinilala-ng-mandaluyong-lgu/
   title: OUTSTANDING TEACHERS NG BJSHS KINILALA NG MANDALUYONG LGU
@@ -23,6 +33,11 @@
     - Education
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260607022302/https://mandaluyong.gov.ph/outstanding-teachers-ng-bjshs-kinilala-ng-mandaluyong-lgu/
+    requested_at: 2026-12-05T11:33:31+08:00
+    attempts: 0
 - id: 53550
   url: https://mandaluyong.gov.ph/mandaluyong-kinilala-ang-mga-natatanging-guro-at-estudyante-ng-eris/
   title: MANDALUYONG, KINILALA ANG MGA NATATANGING GURO AT ESTUDYANTE NG ERIS
@@ -32,6 +47,11 @@
     - Education
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260511080859/https://mandaluyong.gov.ph/mandaluyong-kinilala-ang-mga-natatanging-guro-at-estudyante-ng-eris/
+    requested_at: 2026-12-05T11:33:31+08:00
+    attempts: 0
 - id: 53538
   url: https://mandaluyong.gov.ph/autism-consciousness-week-celebration-ng-mandaluyong/
   title: AUTISM CONSCIOUSNESS WEEK CELEBRATION NG MANDALUYONG
@@ -39,6 +59,11 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260607021522/https://mandaluyong.gov.ph/autism-consciousness-week-celebration-ng-mandaluyong/
+    requested_at: 2026-12-05T11:33:31+08:00
+    attempts: 0
 - id: 53534
   url: https://mandaluyong.gov.ph/panunumpa-ng-mga-opisyales-ng-mandaluyong-federation-of-public-school-teachers-association-inc/
   title: PANUNUMPA NG MGA OPISYALES NG MANDALUYONG FEDERATION OF PUBLIC SCHOOL TEACHERS ASSOCIATION, INC.
@@ -46,6 +71,11 @@
   categories:
     - Uncategorized
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260511082723/https://mandaluyong.gov.ph/panunumpa-ng-mga-opisyales-ng-mandaluyong-federation-of-public-school-teachers-association-inc/
+    requested_at: 2026-12-05T11:33:31+08:00
+    attempts: 0
 - id: 53531
   url: https://mandaluyong.gov.ph/mga-alumni-ng-eris-binigyan-ng-pagkilala-ng-mandaluyong-lgu/
   title: MGA ALUMNI NG ERIS, BINIGYAN NG PAGKILALA NG MANDALUYONG LGU
@@ -53,6 +83,11 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260714104407/https://mandaluyong.gov.ph/mga-alumni-ng-eris-binigyan-ng-pagkilala-ng-mandaluyong-lgu/
+    requested_at: 2026-12-05T11:33:31+08:00
+    attempts: 0
 - id: 53528
   url: https://mandaluyong.gov.ph/mandaluyong-lgu-namahagi-ng-2000-laptops-para-sa-mga-public-school-ict-lab/
   title: MANDALUYONG LGU, NAMAHAGI NG 2,000 LAPTOPS PARA SA MGA PUBLIC SCHOOL ICT LAB
@@ -61,6 +96,11 @@
     - Education
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260511094755/https://mandaluyong.gov.ph/mandaluyong-lgu-namahagi-ng-2000-laptops-para-sa-mga-public-school-ict-lab/
+    requested_at: 2026-12-05T11:33:31+08:00
+    attempts: 0
 - id: 53433
   url: https://mandaluyong.gov.ph/mayor-menchie-abalos-binigyang-pagpapahalaga-ng-ilis/
   title: MAYOR MENCHIE ABALOS, BINIGYANG PAGPAPAHALAGA NG ILIS
@@ -69,6 +109,11 @@
     - Education
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260607133100/https://mandaluyong.gov.ph/mayor-menchie-abalos-binigyang-pagpapahalaga-ng-ilis/
+    requested_at: 2026-12-05T11:33:31+08:00
+    attempts: 0
 - id: 53430
   url: https://mandaluyong.gov.ph/pag-alaala-ng-mandaluyong-sa-yumaong-dating-alkalde-isaac-lopez/
   title: PAG-ALAALA NG MANDALUYONG SA YUMAONG DATING ALKALDE ISAAC LOPEZ

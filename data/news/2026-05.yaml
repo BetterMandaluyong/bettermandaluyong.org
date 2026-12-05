@@ -8,6 +8,11 @@
     - Education
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260608211846/https://mandaluyong.gov.ph/mcst-kampeonato-sa-pasiklaban-2026/
+    requested_at: 2026-12-04T18:59:56+08:00
+    attempts: 0
 - id: 55201
   url: https://mandaluyong.gov.ph/mcst-nasungkit-ang-ika-anim-na-pwesto-sa-poliquest-2026/
   title: MCST, NASUNGKIT ANG IKA-ANIM NA PWESTO SA POLIQUEST 2026
@@ -17,6 +22,11 @@
     - Education
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260608203941/https://mandaluyong.gov.ph/mcst-nasungkit-ang-ika-anim-na-pwesto-sa-poliquest-2026/
+    requested_at: 2026-12-04T18:59:56+08:00
+    attempts: 0
 - id: 55182
   url: https://mandaluyong.gov.ph/plt-ona-binigyang-saludo-ng-mandaluyong/
   title: PLT. ONA, BINIGYANG SALUDO NG MANDALUYONG
@@ -24,6 +34,11 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260608205450/https://mandaluyong.gov.ph/plt-ona-binigyang-saludo-ng-mandaluyong/
+    requested_at: 2026-12-04T18:59:56+08:00
+    attempts: 0
 - id: 55178
   url: https://mandaluyong.gov.ph/6-market-young-entrepreneurs-bida-sa-programa-ng-mandaluyong/
   title: 6 MARKET YOUNG ENTREPRENEURS, BIDA SA PROGRAMA NG MANDALUYONG
@@ -31,6 +46,11 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260608211316/https://mandaluyong.gov.ph/6-market-young-entrepreneurs-bida-sa-programa-ng-mandaluyong/
+    requested_at: 2026-12-04T18:59:56+08:00
+    attempts: 0
 - id: 55170
   url: https://mandaluyong.gov.ph/mga-pioneer-vendors-sa-palengke-kinilala-ng-mandaluyong/
   title: MGA PIONEER VENDORS SA PALENGKE, KINILALA NG MANDALUYONG
@@ -38,6 +58,11 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260608205423/https://mandaluyong.gov.ph/mga-pioneer-vendors-sa-palengke-kinilala-ng-mandaluyong/
+    requested_at: 2026-12-04T18:59:56+08:00
+    attempts: 0
 - id: 55138
   url: https://mandaluyong.gov.ph/atletang-mandaleno-muling-nagpakitang-gilas-sa-larangan-ng-wushu/
   title: ATLETANG MANDALEÑO, MULING NAGPAKITANG GILAS SA LARANGAN NG WUSHU
@@ -46,6 +71,11 @@
     - News
     - Sports
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260514135845/https://mandaluyong.gov.ph/atletang-mandaleno-muling-nagpakitang-gilas-sa-larangan-ng-wushu/
+    requested_at: 2026-12-04T18:59:56+08:00
+    attempts: 0
 - id: 55132
   url: https://mandaluyong.gov.ph/mandaluyong-nagbigay-pasasalamat-sa-pbsp/
   title: MANDALUYONG, NAGBIGAY PASASALAMAT SA PBSP
@@ -54,6 +84,11 @@
     - Health
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260809050904/https://mandaluyong.gov.ph/mandaluyong-nagbigay-pasasalamat-sa-pbsp/
+    requested_at: 2026-12-04T18:59:56+08:00
+    attempts: 0
 - id: 55128
   url: https://mandaluyong.gov.ph/panunumpa-ni-pb-espiritu-sa-mandaluyong/
   title: PANUNUMPA NI PB ESPIRITU SA MANDALUYONG
@@ -61,3 +96,8 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260514143631/https://mandaluyong.gov.ph/panunumpa-ni-pb-espiritu-sa-mandaluyong/
+    requested_at: 2026-12-04T18:59:56+08:00
+    attempts: 0
