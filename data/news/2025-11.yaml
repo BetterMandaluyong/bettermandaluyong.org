@@ -6,6 +6,11 @@
   categories:
     - Uncategorized
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260616002129/https://mandaluyong.gov.ph/mandaluyong-lgu-kinilala-ang-mga-natatanging-alumni-ng-jose-fabella-memorial-school/
+    requested_at: 2026-12-06T11:09:50+08:00
+    attempts: 0
 - id: 52788
   url: https://mandaluyong.gov.ph/taekwondo-athletes-ng-mandaluyong-humakot-ng-parangal/
   title: TAEKWONDO ATHLETES NG MANDALUYONG, HUMAKOT NG PARANGAL
@@ -14,6 +19,11 @@
     - News
     - Sports
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260712063137/https://mandaluyong.gov.ph/taekwondo-athletes-ng-mandaluyong-humakot-ng-parangal/
+    requested_at: 2026-12-06T11:09:50+08:00
+    attempts: 0
 - id: 52755
   url: https://mandaluyong.gov.ph/barangay-plainview-ng-mandaluyong-nagwagi-bilang-national-winner-sa-2025-ltia-ng-dilg/
   title: BARANGAY PLAINVIEW NG MANDALUYONG NAGWAGI BILANG NATIONAL WINNER SA 2025 LTIA NG DILG
@@ -21,6 +31,11 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260419235444/https://mandaluyong.gov.ph/barangay-plainview-ng-mandaluyong-nagwagi-bilang-national-winner-sa-2025-ltia-ng-dilg/
+    requested_at: 2026-12-06T11:09:50+08:00
+    attempts: 0
 - id: 52748
   url: https://mandaluyong.gov.ph/mandaluyong-lgu-councilor-benjie-abalos-at-loreal-philippines-magkatuwang-sa-pagpapalakas-ng-kababaihan/
   title: MANDALUYONG LGU, COUNCILOR BENJIE ABALOS, AT L’ORÉAL PHILIPPINES, MAGKATUWANG SA PAGPAPALAKAS NG KABABAIHAN
@@ -28,6 +43,11 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260410123526/https://mandaluyong.gov.ph/mandaluyong-lgu-councilor-benjie-abalos-at-loreal-philippines-magkatuwang-sa-pagpapalakas-ng-kababaihan/
+    requested_at: 2026-12-06T11:09:50+08:00
+    attempts: 0
 - id: 52745
   url: https://mandaluyong.gov.ph/karagdagang-sasakyan-para-sa-mga-opisina-ng-pamahalaang-lungsod/
   title: KARAGDAGANG SASAKYAN PARA SA MGA OPISINA NG PAMAHALAANG LUNGSOD
@@ -35,6 +55,11 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260420004110/https://mandaluyong.gov.ph/karagdagang-sasakyan-para-sa-mga-opisina-ng-pamahalaang-lungsod/
+    requested_at: 2026-12-06T11:09:50+08:00
+    attempts: 0
 - id: 52741
   url: https://mandaluyong.gov.ph/mandaluyong-humakot-ng-mga-pagkilala-mula-sa-department-of-finance-at-bureau-of-local-government-finance/
   title: MANDALUYONG, HUMAKOT NG MGA PAGKILALA MULA SA DEPARTMENT OF FINANCE AT BUREAU OF LOCAL GOVERNMENT FINANCE
@@ -42,6 +67,11 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260712145945/https://mandaluyong.gov.ph/mandaluyong-humakot-ng-mga-pagkilala-mula-sa-department-of-finance-at-bureau-of-local-government-finance/
+    requested_at: 2026-12-06T11:09:50+08:00
+    attempts: 0
 - id: 52738
   url: https://mandaluyong.gov.ph/sp-resolution-no-3693-s-2025-pag-alaala-kay-atty-roldan-jr/
   title: SP RESOLUTION NO. 3693, S-2025 — PAG-ALAALA KAY ATTY. ROLDAN JR.
@@ -49,6 +79,11 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260607024602/https://mandaluyong.gov.ph/sp-resolution-no-3693-s-2025-pag-alaala-kay-atty-roldan-jr/
+    requested_at: 2026-12-06T11:09:50+08:00
+    attempts: 0
 - id: 52597
   url: https://mandaluyong.gov.ph/14-na-pulis-na-susi-sa-kampanya-laban-sa-iligal-na-droga-pinarangalan-ng-mandaluyong-lgu/
   title: 14 NA PULIS NA SUSI SA KAMPANYA LABAN SA ILIGAL NA DROGA, PINARANGALAN NG MANDALUYONG LGU
@@ -56,6 +91,11 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260419234328/https://mandaluyong.gov.ph/14-na-pulis-na-susi-sa-kampanya-laban-sa-iligal-na-droga-pinarangalan-ng-mandaluyong-lgu/
+    requested_at: 2026-12-06T11:09:50+08:00
+    attempts: 0
 - id: 52532
   url: https://mandaluyong.gov.ph/mandaluyong-lgu-loveyourself-inc-lumagda-sa-isang-partnership/
   title: MANDALUYONG LGU, LOVEYOURSELF INC. LUMAGDA SA ISANG PARTNERSHIP
@@ -63,6 +103,11 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260712063458/https://mandaluyong.gov.ph/mandaluyong-lgu-loveyourself-inc-lumagda-sa-isang-partnership/
+    requested_at: 2026-12-06T11:09:50+08:00
+    attempts: 0
 - id: 52512
   url: https://mandaluyong.gov.ph/buong-27-barangay-ng-mandaluyong-tinaguriang-highly-functional-badacs/
   title: BUONG 27 BARANGAY NG MANDALUYONG, TINAGURIANG HIGHLY FUNCTIONAL BADACs
@@ -70,6 +115,11 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260315232615/https://mandaluyong.gov.ph/buong-27-barangay-ng-mandaluyong-tinaguriang-highly-functional-badacs/
+    requested_at: 2026-12-06T11:09:50+08:00
+    attempts: 0
 - id: 52509
   url: https://mandaluyong.gov.ph/5-indibidwal-nabago-ang-buhay-sa-cbdrp-ng-mandaluyong-lgu/
   title: 5 INDIBIDWAL, NABAGO ANG BUHAY SA CBDRP NG MANDALUYONG LGU
@@ -77,6 +127,11 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260607144410/https://mandaluyong.gov.ph/5-indibidwal-nabago-ang-buhay-sa-cbdrp-ng-mandaluyong-lgu/
+    requested_at: 2026-12-06T11:09:50+08:00
+    attempts: 0
 - id: 52505
   url: https://mandaluyong.gov.ph/donasyong-assisted-devices-at-gamot-mula-kay-former-senator-francis-tolentino/
   title: DONASYONG ASSISTED DEVICES AT GAMOT MULA KAY FORMER SENATOR FRANCIS TOLENTINO
@@ -84,3 +139,8 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260511083313/https://mandaluyong.gov.ph/donasyong-assisted-devices-at-gamot-mula-kay-former-senator-francis-tolentino/
+    requested_at: 2026-12-06T11:09:50+08:00
+    attempts: 0
