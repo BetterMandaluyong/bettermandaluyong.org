@@ -6,6 +6,11 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260607144003/https://mandaluyong.gov.ph/mandaluyong-lgu-nakamit-ang-ika-5-iso-certification/
+    requested_at: 2026-12-06T11:09:50+08:00
+    attempts: 0
 - id: 52924
   url: https://mandaluyong.gov.ph/mandaluyong-lgu-nanguna-sa-2025-local-legislative-award/
   title: MANDALUYONG LGU NANGUNA SA 2025 LOCAL LEGISLATIVE AWARD
@@ -14,6 +19,11 @@
     - Awards
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260511090422/https://mandaluyong.gov.ph/mandaluyong-lgu-nanguna-sa-2025-local-legislative-award/
+    requested_at: 2026-12-06T11:09:50+08:00
+    attempts: 0
 - id: 52902
   url: https://mandaluyong.gov.ph/world-aids-day-celebration-sa-mandaluyong-city-hall/
   title: WORLD AIDS DAY CELEBRATION SA MANDALUYONG CITY HALL
@@ -22,6 +32,10 @@
     - Health
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    requested_at: 2026-12-06T11:09:50+08:00
+    attempts: 0
 - id: 52896
   url: https://mandaluyong.gov.ph/atletang-mandaleno-nagpaulan-ng-sunod-sunod-na-medalya-sa-mandaluyong/
   title: ATLETANG MANDALEÑO, NAGPAULAN NG SUNOD-SUNOD NA MEDALYA SA MANDALUYONG
@@ -30,6 +44,11 @@
     - News
     - Sports
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260607015850/https://mandaluyong.gov.ph/atletang-mandaleno-nagpaulan-ng-sunod-sunod-na-medalya-sa-mandaluyong/
+    requested_at: 2026-12-06T11:09:50+08:00
+    attempts: 0
 - id: 52893
   url: https://mandaluyong.gov.ph/mandaluyong-sa-dswd-5th-parangal-para-sa-pusong-magiting/
   title: MANDALUYONG SA DSWD 5TH PARANGAL PARA SA PUSONG MAGITING
@@ -37,6 +56,11 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260714100114/https://mandaluyong.gov.ph/mandaluyong-sa-dswd-5th-parangal-para-sa-pusong-magiting/
+    requested_at: 2026-12-06T11:09:50+08:00
+    attempts: 0
 - id: 52890
   url: https://mandaluyong.gov.ph/mahes-at-mhs-nag-uwi-ng-parangal-sa-mandaluyong/
   title: MAHES AT MHS, NAG-UWI NG PARANGAL SA MANDALUYONG
@@ -45,6 +69,11 @@
     - Education
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260714100244/https://mandaluyong.gov.ph/mahes-at-mhs-nag-uwi-ng-parangal-sa-mandaluyong/
+    requested_at: 2026-12-06T11:09:50+08:00
+    attempts: 0
 - id: 52899
   url: https://mandaluyong.gov.ph/mmt-vtc-tagumpay-na-tinanggap-ang-national-kabalikat-award/
   title: MMT-VTC, TAGUMPAY NA TINANGGAP ANG NATIONAL KABALIKAT AWARD
@@ -52,3 +81,8 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260410120954/https://mandaluyong.gov.ph/mmt-vtc-tagumpay-na-tinanggap-ang-national-kabalikat-award/
+    requested_at: 2026-12-06T11:09:50+08:00
+    attempts: 0
