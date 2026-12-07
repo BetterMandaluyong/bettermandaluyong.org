@@ -156,6 +156,11 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260714215249/https://mandaluyong.gov.ph/109-empleyado-ng-mandaluyong-lgu-nagsipagtapos-sa-ibat-ibang-skills-training-courses/
+    requested_at: 2026-12-07T11:19:21+08:00
+    attempts: 0
 - id: 52244
   url: https://mandaluyong.gov.ph/kasunduan-sa-pagitan-ng-mandaluyong-at-rtu-pirmado-na/
   title: KASUNDUAN SA PAGITAN NG MANDALUYONG AT RTU, PIRMADO NA
@@ -163,6 +168,11 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260607142931/https://mandaluyong.gov.ph/kasunduan-sa-pagitan-ng-mandaluyong-at-rtu-pirmado-na/
+    requested_at: 2026-12-07T11:19:21+08:00
+    attempts: 0
 - id: 52241
   url: https://mandaluyong.gov.ph/construction-materials-mula-sa-ciara-marie-abalos-foundation/
   title: CONSTRUCTION MATERIALS MULA SA CIARA MARIE ABALOS FOUNDATION
@@ -170,6 +180,11 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260712061510/https://mandaluyong.gov.ph/construction-materials-mula-sa-ciara-marie-abalos-foundation/
+    requested_at: 2026-12-07T11:19:21+08:00
+    attempts: 0
 - id: 52251
   url: https://mandaluyong.gov.ph/mga-barangay-officials-sumailalim-sa-gender-mainstreaming-seminar/
   title: MGA BARANGAY OFFICIALS, SUMAILALIM SA GENDER MAINSTREAMING SEMINAR
@@ -177,6 +192,11 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260712063826/https://mandaluyong.gov.ph/mga-barangay-officials-sumailalim-sa-gender-mainstreaming-seminar/
+    requested_at: 2026-12-07T11:19:21+08:00
+    attempts: 0
 - id: 52235
   url: https://mandaluyong.gov.ph/sagip-balisa-caravan-sa-eris-at-hhis/
   title: SAGIP BALISA CARAVAN SA ERIS AT HHIS
@@ -186,6 +206,11 @@
     - Health
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260607081331/https://mandaluyong.gov.ph/sagip-balisa-caravan-sa-eris-at-hhis/
+    requested_at: 2026-12-07T11:19:21+08:00
+    attempts: 0
 - id: 52232
   url: https://mandaluyong.gov.ph/libreng-konsultasyon-sa-skin-and-bone-clinic/
   title: LIBRENG KONSULTASYON SA SKIN AND BONE CLINIC
@@ -194,6 +219,11 @@
     - Health
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260714223150/https://mandaluyong.gov.ph/libreng-konsultasyon-sa-skin-and-bone-clinic/
+    requested_at: 2026-12-07T11:19:21+08:00
+    attempts: 0
 - id: 52229
   url: https://mandaluyong.gov.ph/philippines-chess-grandmaster-mula-sa-mandaluyong-checkmate/
   title: PHILIPPINES’ CHESS GRANDMASTER MULA SA MANDALUYONG — CHECKMATE!
@@ -202,6 +232,11 @@
     - News
     - Sports
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260714221443/https://mandaluyong.gov.ph/philippines-chess-grandmaster-mula-sa-mandaluyong-checkmate/
+    requested_at: 2026-12-07T11:19:21+08:00
+    attempts: 0
 - id: 52174
   url: https://mandaluyong.gov.ph/18-chief-girl-scouts-awardee-ng-mandaluyong/
   title: 18 CHIEF GIRL SCOUTS AWARDEE NG MANDALUYONG
@@ -209,6 +244,11 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260809050929/https://mandaluyong.gov.ph/18-chief-girl-scouts-awardee-ng-mandaluyong/
+    requested_at: 2026-12-07T11:19:21+08:00
+    attempts: 0
 - id: 52168
   url: https://mandaluyong.gov.ph/karangalang-tinanggap-ng-gsp-mandaluyong-city-council/
   title: KARANGALANG TINANGGAP NG GSP-MANDALUYONG CITY COUNCIL
@@ -216,6 +256,11 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260712060454/https://mandaluyong.gov.ph/karangalang-tinanggap-ng-gsp-mandaluyong-city-council/
+    requested_at: 2026-12-07T11:19:21+08:00
+    attempts: 0
 - id: 52159
   url: https://mandaluyong.gov.ph/gsp-mandaluyong-groups-oath-taking/
   title: GSP-MANDALUYONG GROUPS OATH TAKING
@@ -223,3 +268,8 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260607073453/https://mandaluyong.gov.ph/gsp-mandaluyong-groups-oath-taking/
+    requested_at: 2026-12-07T11:19:21+08:00
+    attempts: 0
