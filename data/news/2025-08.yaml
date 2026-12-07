@@ -6,6 +6,11 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260410120159/https://mandaluyong.gov.ph/selebrasyon-ng-buwan-ng-wikang-pambansa-sa-mandaluyong/
+    requested_at: 2026-12-07T11:19:21+08:00
+    attempts: 0
 - id: 51448
   url: https://mandaluyong.gov.ph/philippine-councilors-league-mandaluyong-chapter-2025-2028/
   title: PHILIPPINE COUNCILOR’S LEAGUE MANDALUYONG CHAPTER 2025-2028
@@ -13,6 +18,11 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260512163733/https://mandaluyong.gov.ph/philippine-councilors-league-mandaluyong-chapter-2025-2028/
+    requested_at: 2026-12-07T11:19:21+08:00
+    attempts: 0
 - id: 51445
   url: https://mandaluyong.gov.ph/tuberculin-skin-test-readers-pinarangalan-ng-mandaluyong-lgu/
   title: TUBERCULIN SKIN TEST READERS PINARANGALAN NG MANDALUYONG LGU
@@ -21,6 +31,11 @@
     - Health
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260512060505/https://mandaluyong.gov.ph/tuberculin-skin-test-readers-pinarangalan-ng-mandaluyong-lgu/
+    requested_at: 2026-12-07T11:19:21+08:00
+    attempts: 0
 - id: 51328
   url: https://mandaluyong.gov.ph/kabataang-mandaleno-muling-nag-uwi-ng-karangalan-sa-isports/
   title: KABATAANG MANDALEÑO, MULING NAG-UWI NG KARANGALAN SA ISPORTS
@@ -28,6 +43,11 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260512155127/https://mandaluyong.gov.ph/kabataang-mandaleno-muling-nag-uwi-ng-karangalan-sa-isports/
+    requested_at: 2026-12-07T11:19:21+08:00
+    attempts: 0
 - id: 51325
   url: https://mandaluyong.gov.ph/mayor-menchie-abalos-pinangunahan-ang-panunumpa-ng-dalawang-youth-club/
   title: MAYOR MENCHIE ABALOS, PINANGUNAHAN ANG PANUNUMPA NG DALAWANG YOUTH CLUB
@@ -35,6 +55,11 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260810230840/https://mandaluyong.gov.ph/mayor-menchie-abalos-pinangunahan-ang-panunumpa-ng-dalawang-youth-club/
+    requested_at: 2026-12-07T11:19:21+08:00
+    attempts: 0
 - id: 51319
   url: https://mandaluyong.gov.ph/mga-sk-chairman-at-kagawad-kinilala-ng-mandaluyong-lgu/
   title: MGA SK CHAIRMAN AT KAGAWAD, KINILALA NG MANDALUYONG LGU
@@ -42,6 +67,11 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260714093757/https://mandaluyong.gov.ph/mga-sk-chairman-at-kagawad-kinilala-ng-mandaluyong-lgu/
+    requested_at: 2026-12-07T11:19:21+08:00
+    attempts: 0
 - id: 51167
   url: https://mandaluyong.gov.ph/mandaluyong-lgu-pinarangalan-ang-mga-barangay-risk-reduction-management-committee/
   title: MANDALUYONG LGU PINARANGALAN ANG MGA BARANGAY RISK REDUCTION MANAGEMENT COMMITTEE
@@ -49,6 +79,11 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260512070825/https://mandaluyong.gov.ph/mandaluyong-lgu-pinarangalan-ang-mga-barangay-risk-reduction-management-committee/
+    requested_at: 2026-12-07T11:19:21+08:00
+    attempts: 0
 - id: 51164
   url: https://mandaluyong.gov.ph/mga-volunteer-at-national-agencies-kinilala-ng-mandaluyong-lgu/
   title: MGA VOLUNTEER AT NATIONAL AGENCIES KINILALA NG MANDALUYONG LGU
@@ -56,6 +91,11 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260607143706/https://mandaluyong.gov.ph/mga-volunteer-at-national-agencies-kinilala-ng-mandaluyong-lgu/
+    requested_at: 2026-12-07T11:19:21+08:00
+    attempts: 0
 - id: 51157
   url: https://mandaluyong.gov.ph/west-sector-team-wagi-sa-2nd-ocd-rescuelympics/
   title: WEST SECTOR TEAM WAGI SA 2ND OCD RESCUELYMPICS
@@ -63,6 +103,11 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260607143135/https://mandaluyong.gov.ph/west-sector-team-wagi-sa-2nd-ocd-rescuelympics/
+    requested_at: 2026-12-07T11:19:21+08:00
+    attempts: 0
 - id: 51152
   url: https://mandaluyong.gov.ph/in-photos-paglilinis-sa-buhangin-creek/
   title: IN PHOTOS | PAGLILINIS SA BUHANGIN CREEK
@@ -70,6 +115,11 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260412135123/https://mandaluyong.gov.ph/in-photos-paglilinis-sa-buhangin-creek/
+    requested_at: 2026-12-07T11:19:21+08:00
+    attempts: 0
 - id: 51148
   url: https://mandaluyong.gov.ph/appreciation-night-for-nutrition-partners/
   title: APPRECIATION NIGHT FOR NUTRITION PARTNERS
@@ -78,3 +128,8 @@
     - Health
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260607015928/https://mandaluyong.gov.ph/appreciation-night-for-nutrition-partners/
+    requested_at: 2026-12-07T11:19:21+08:00
+    attempts: 0

@@ -8,6 +8,11 @@
     - News
     - Sports
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260809041852/https://mandaluyong.gov.ph/mandaleno-sa-larangan-ng-palakasan/
+    requested_at: 2026-12-07T11:19:21+08:00
+    attempts: 0
 - id: 52011
   url: https://mandaluyong.gov.ph/8-prestihiyosong-pagkilala-sa-nutrisyon-tinanggap-ng-mandaluyong/
   title: 8 PRESTIHIYOSONG PAGKILALA SA NUTRISYON, TINANGGAP NG MANDALUYONG
@@ -16,6 +21,11 @@
     - Awards
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260607015329/https://mandaluyong.gov.ph/8-prestihiyosong-pagkilala-sa-nutrisyon-tinanggap-ng-mandaluyong/
+    requested_at: 2026-12-07T11:19:21+08:00
+    attempts: 0
 - id: 52008
   url: https://mandaluyong.gov.ph/mandaluyong-lgu-ibinida-ang-mga-nagsipagtapos-sa-project-teach/
   title: MANDALUYONG LGU IBINIDA ANG MGA NAGSIPAGTAPOS SA PROJECT TEACH
@@ -23,6 +33,11 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260410122341/https://mandaluyong.gov.ph/mandaluyong-lgu-ibinida-ang-mga-nagsipagtapos-sa-project-teach/
+    requested_at: 2026-12-07T11:19:21+08:00
+    attempts: 0
 - id: 51986
   url: https://mandaluyong.gov.ph/mandaluyong-lgu-naglabas-ng-bagong-pwd-id/
   title: MANDALUYONG LGU NAGLABAS NG BAGONG PWD ID
@@ -30,6 +45,11 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260809045945/https://mandaluyong.gov.ph/mandaluyong-lgu-naglabas-ng-bagong-pwd-id/
+    requested_at: 2026-12-07T11:19:21+08:00
+    attempts: 0
 - id: 51977
   url: https://mandaluyong.gov.ph/parangal-para-sa-mga-kawani-ng-project-teach/
   title: PARANGAL PARA SA MGA KAWANI NG PROJECT TEACH
@@ -37,6 +57,11 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260809035546/https://mandaluyong.gov.ph/parangal-para-sa-mga-kawani-ng-project-teach/
+    requested_at: 2026-12-07T11:19:21+08:00
+    attempts: 0
 - id: 51822
   url: https://mandaluyong.gov.ph/11-barangay-ng-mandaluyong-pinarangalan-sa-sglgb-2024/
   title: 11 BARANGAY NG MANDALUYONG, PINARANGALAN SA SGLGB 2024
@@ -44,6 +69,11 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260512073603/https://mandaluyong.gov.ph/11-barangay-ng-mandaluyong-pinarangalan-sa-sglgb-2024/
+    requested_at: 2026-12-07T11:19:21+08:00
+    attempts: 0
 - id: 51819
   url: https://mandaluyong.gov.ph/turnover-of-approved-ordinances/
   title: TURNOVER OF APPROVED ORDINANCES
@@ -51,3 +81,8 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260714095442/https://mandaluyong.gov.ph/turnover-of-approved-ordinances/
+    requested_at: 2026-12-07T11:19:21+08:00
+    attempts: 0

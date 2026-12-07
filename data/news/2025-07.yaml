@@ -7,6 +7,11 @@
     - Education
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260607081412/https://mandaluyong.gov.ph/mcst-nagpahayag-ng-pasasalamat/
+    requested_at: 2026-12-07T11:19:21+08:00
+    attempts: 0
 - id: 51001
   url: https://mandaluyong.gov.ph/bs-nursing-kabilang-sa-mga-bagong-kurso-ng-lokal-na-kolehiyo-ng-mandaluyong/
   title: BS NURSING, KABILANG SA MGA BAGONG KURSO NG LOKAL NA KOLEHIYO NG MANDALUYONG
@@ -15,6 +20,11 @@
     - Education
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260607015113/https://mandaluyong.gov.ph/bs-nursing-kabilang-sa-mga-bagong-kurso-ng-lokal-na-kolehiyo-ng-mandaluyong/
+    requested_at: 2026-12-07T11:19:21+08:00
+    attempts: 0
 - id: 50862
   url: https://mandaluyong.gov.ph/atletang-mandaleno-kampeonato/
   title: ATLETANG MANDALEÑO, KAMPEONATO!
@@ -22,6 +32,11 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260712061854/https://mandaluyong.gov.ph/atletang-mandaleno-kampeonato/
+    requested_at: 2026-12-07T11:19:21+08:00
+    attempts: 0
 - id: 50794
   url: https://mandaluyong.gov.ph/listo-si-kap-inilunsad-ng-mandaluyong-lgu/
   title: LISTO SI KAP INILUNSAD NG MANDALUYONG LGU
@@ -29,6 +44,11 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260410115449/https://mandaluyong.gov.ph/listo-si-kap-inilunsad-ng-mandaluyong-lgu/
+    requested_at: 2026-12-07T11:19:21+08:00
+    attempts: 0
 - id: 50788
   url: https://mandaluyong.gov.ph/little-miss-nutrition-2025/
   title: LITTLE MISS NUTRITION 2025
@@ -36,6 +56,11 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260714105056/https://mandaluyong.gov.ph/little-miss-nutrition-2025/
+    requested_at: 2026-12-07T11:19:21+08:00
+    attempts: 0
 - id: 50614
   url: https://mandaluyong.gov.ph/bagong-gusali-ng-pdad-binuksan-na/
   title: BAGONG GUSALI NG PDAD, BINUKSAN NA!
@@ -43,6 +68,11 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260410122806/https://mandaluyong.gov.ph/bagong-gusali-ng-pdad-binuksan-na/
+    requested_at: 2026-12-07T11:19:21+08:00
+    attempts: 0
 - id: 50607
   url: https://mandaluyong.gov.ph/karagdagang-apartment-niches-cremation-equipment-sa-garden-of-life-park/
   title: KARAGDAGANG APARTMENT NICHES, CREMATION EQUIPMENT SA GARDEN OF LIFE PARK
@@ -50,6 +80,11 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260714220721/https://mandaluyong.gov.ph/karagdagang-apartment-niches-cremation-equipment-sa-garden-of-life-park/
+    requested_at: 2026-12-07T11:19:21+08:00
+    attempts: 0
 - id: 50604
   url: https://mandaluyong.gov.ph/bagong-neuroscience-center-binuksan-sa-mandaluyong-city-medical-center/
   title: BAGONG NEUROSCIENCE CENTER BINUKSAN SA MANDALUYONG CITY MEDICAL CENTER
@@ -58,6 +93,11 @@
     - Health
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260809050639/https://mandaluyong.gov.ph/bagong-neuroscience-center-binuksan-sa-mandaluyong-city-medical-center/
+    requested_at: 2026-12-07T11:19:21+08:00
+    attempts: 0
 - id: 50555
   url: https://mandaluyong.gov.ph/panunumpa-ng-ika-13-konseho-ng-mandaluyong/
   title: PANUNUMPA NG IKA-13 KONSEHO NG MANDALUYONG
@@ -65,6 +105,11 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260615232354/https://mandaluyong.gov.ph/panunumpa-ng-ika-13-konseho-ng-mandaluyong/
+    requested_at: 2026-12-07T11:19:21+08:00
+    attempts: 0
 - id: 50552
   url: https://mandaluyong.gov.ph/congresswoman-elect-queenie-gonzales-bagong-kinatawan-ng-mandaluyong-sa-kongreso/
   title: CONGRESSWOMAN-ELECT QUEENIE GONZALES, BAGONG KINATAWAN NG MANDALUYONG SA KONGRESO
@@ -72,6 +117,11 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260714213111/https://mandaluyong.gov.ph/congresswoman-elect-queenie-gonzales-bagong-kinatawan-ng-mandaluyong-sa-kongreso/
+    requested_at: 2026-12-07T11:19:21+08:00
+    attempts: 0
 - id: 50542
   url: https://mandaluyong.gov.ph/vice-mayor-elect-anthony-suva-nanumpa-sa-tungkulin/
   title: VICE MAYOR-ELECT ANTHONY SUVA NANUMPA SA TUNGKULIN
@@ -79,6 +129,11 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260607012856/https://mandaluyong.gov.ph/vice-mayor-elect-anthony-suva-nanumpa-sa-tungkulin/
+    requested_at: 2026-12-07T11:19:21+08:00
+    attempts: 0
 - id: 50530
   url: https://mandaluyong.gov.ph/mayor-elect-menchie-abalos-pormal-nang-nanumpa-sa-tungkulin-bilang-mayor-ng-mandaluyong/
   title: MAYOR-ELECT MENCHIE ABALOS PORMAL NANG NANUMPA SA TUNGKULIN BILANG MAYOR NG MANDALUYONG
@@ -86,3 +141,8 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260518161803/https://mandaluyong.gov.ph/mayor-elect-menchie-abalos-pormal-nang-nanumpa-sa-tungkulin-bilang-mayor-ng-mandaluyong/
+    requested_at: 2026-12-07T11:19:21+08:00
+    attempts: 0
