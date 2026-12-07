@@ -1,4 +1,70 @@
 # City bid notices (links only). Written by scripts/notices_refresh.ts; see DEPLOYMENT.md.
+- id: 59101
+  url: https://mandaluyong.gov.ph/download/itb-epa-security-services/
+  title: ITB EPA Security Services
+  kind: itb
+  published_at: 2026-12-07T10:26:18+08:00
+  first_seen_at: 2026-12-07T11:47:02+08:00
+- id: 59099
+  url: https://mandaluyong.gov.ph/download/itb-epa-roofing-of-evacuation-center/
+  title: ITB EPA Roofing of Evacuation Center
+  kind: itb
+  published_at: 2026-12-07T10:24:48+08:00
+  first_seen_at: 2026-12-07T11:47:02+08:00
+- id: 59097
+  url: https://mandaluyong.gov.ph/download/itb-epa-pest-control/
+  title: ITB EPA Pest Control
+  kind: itb
+  published_at: 2026-12-07T10:22:56+08:00
+  first_seen_at: 2026-12-07T11:47:02+08:00
+- id: 59095
+  url: https://mandaluyong.gov.ph/download/itb-epa-medical-oxygen/
+  title: ITB EPA Medical Oxygen
+  kind: itb
+  published_at: 2026-12-07T10:21:51+08:00
+  first_seen_at: 2026-12-07T11:47:02+08:00
+- id: 59093
+  url: https://mandaluyong.gov.ph/download/itb-epa-janitorial-services/
+  title: ITB EPA Janitorial Services
+  kind: itb
+  published_at: 2026-12-07T10:19:51+08:00
+  first_seen_at: 2026-12-07T11:47:02+08:00
+- id: 59091
+  url: https://mandaluyong.gov.ph/download/itb-epa-hospital-waste/
+  title: ITB EPA Hospital Waste
+  kind: itb
+  published_at: 2026-12-07T10:18:48+08:00
+  first_seen_at: 2026-12-07T11:47:02+08:00
+- id: 59089
+  url: https://mandaluyong.gov.ph/download/itb-epa-garbage-hauling/
+  title: ITB EPA Garbage Hauling
+  kind: itb
+  published_at: 2026-12-07T10:17:01+08:00
+  first_seen_at: 2026-12-07T11:47:02+08:00
+- id: 59087
+  url: https://mandaluyong.gov.ph/download/itb-epa-endpoint/
+  title: ITB EPA Endpoint
+  kind: itb
+  published_at: 2026-12-07T10:12:55+08:00
+  first_seen_at: 2026-12-07T11:47:02+08:00
+- id: 59085
+  url: https://mandaluyong.gov.ph/download/itb-epa-bed-elevator/
+  title: ITB EPA Bed Elevator
+  kind: itb
+  published_at: 2026-12-07T10:11:34+08:00
+  first_seen_at: 2026-12-07T11:47:02+08:00
+- id: 59083
+  url: https://mandaluyong.gov.ph/download/itb-epa-asphalt-san-francisco-st/
+  title: ITB EPA Asphalt San Francisco St
+  kind: itb
+  published_at: 2026-12-07T10:08:21+08:00
+  first_seen_at: 2026-12-07T11:47:02+08:00
+- id: 59081
+  url: https://mandaluyong.gov.ph/download/itb-epa-asphalt-martinez-st/
+  title: ITB EPA Asphalt Martinez St
+  kind: itb
+  published_at: 2026-12-07T10:05:50+08:00
+  first_seen_at: 2026-12-07T11:47:02+08:00
 - id: 58965
   url: https://mandaluyong.gov.ph/download/sbb-no-9-dated-11-25-2026/
   title: SBB No. 9 dated 11.25.2026
