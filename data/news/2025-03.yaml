@@ -7,6 +7,11 @@
     - Culture
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260809035517/https://mandaluyong.gov.ph/mandaluyong-at-bombon-camarines-sur-lumagda-sa-sisterhood-agreement/
+    requested_at: 2026-12-08T15:34:02+08:00
+    attempts: 0
 - id: 48932
   url: https://mandaluyong.gov.ph/mandaluyong-at-mabitac-laguna-lumagda-sa-isang-sisterhood-agreement/
   title: MANDALUYONG AT MABITAC, LAGUNA LUMAGDA SA ISANG SISTERHOOD AGREEMENT
@@ -15,6 +20,11 @@
     - Culture
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260810233601/https://mandaluyong.gov.ph/mandaluyong-at-mabitac-laguna-lumagda-sa-isang-sisterhood-agreement/
+    requested_at: 2026-12-08T15:34:02+08:00
+    attempts: 0
 - id: 48891
   url: https://mandaluyong.gov.ph/mandalenong-boksingero-kampyeon-sa-blow-by-blow/
   title: MANDALEÑONG BOKSINGERO, KAMPYEON SA BLOW BY BLOW
@@ -22,6 +32,11 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260615230633/https://mandaluyong.gov.ph/mandalenong-boksingero-kampyeon-sa-blow-by-blow/
+    requested_at: 2026-12-08T15:34:02+08:00
+    attempts: 0
 - id: 48894
   url: https://mandaluyong.gov.ph/barangay-san-roque-mercedes-camarines-norte-gad-benchmarking/
   title: BARANGAY SAN ROQUE, MERCEDES, CAMARINES NORTE GAD BENCHMARKING
@@ -29,6 +44,11 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260615233651/https://mandaluyong.gov.ph/barangay-san-roque-mercedes-camarines-norte-gad-benchmarking/
+    requested_at: 2026-12-08T15:34:02+08:00
+    attempts: 0
 - id: 48888
   url: https://mandaluyong.gov.ph/hepe-ng-pulisya-guro-sa-mandaluyong-nominado-sa-outstanding-filipino/
   title: HEPE NG PULISYA, GURO SA MANDALUYONG NOMINADO SA OUTSTANDING FILIPINO
@@ -36,6 +56,11 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260607021234/https://mandaluyong.gov.ph/hepe-ng-pulisya-guro-sa-mandaluyong-nominado-sa-outstanding-filipino/
+    requested_at: 2026-12-08T15:34:02+08:00
+    attempts: 0
 - id: 48832
   url: https://mandaluyong.gov.ph/mandaluyong-at-allacapan-lumagda-sa-sisterhood-agreement/
   title: MANDALUYONG AT ALLACAPAN, LUMAGDA SA SISTERHOOD AGREEMENT
@@ -44,6 +69,11 @@
     - Culture
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260512162630/https://mandaluyong.gov.ph/mandaluyong-at-allacapan-lumagda-sa-sisterhood-agreement/
+    requested_at: 2026-12-08T15:34:02+08:00
+    attempts: 0
 - id: 48569
   url: https://mandaluyong.gov.ph/2-mandalenong-paddler-kampeon/
   title: 2 MANDALEÑONG PADDLER, KAMPEON!
@@ -51,6 +81,11 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260607084230/https://mandaluyong.gov.ph/2-mandalenong-paddler-kampeon/
+    requested_at: 2026-12-08T15:34:02+08:00
+    attempts: 0
 - id: 47677
   url: https://mandaluyong.gov.ph/20-medalya-inuwi-ng-atletang-mandaleno/
   title: 20 MEDALYA INUWI NG ATLETANG MANDALEÑO
@@ -58,6 +93,11 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260511081510/https://mandaluyong.gov.ph/20-medalya-inuwi-ng-atletang-mandaleno/
+    requested_at: 2026-12-08T15:34:02+08:00
+    attempts: 0
 - id: 46629
   url: https://mandaluyong.gov.ph/mandaluyong-nakibahagi-sa-fire-prevention-month/
   title: MANDALUYONG, NAKIBAHAGI SA FIRE PREVENTION MONTH
@@ -65,6 +105,11 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260512064444/https://mandaluyong.gov.ph/mandaluyong-nakibahagi-sa-fire-prevention-month/
+    requested_at: 2026-12-08T15:34:02+08:00
+    attempts: 0
 - id: 46627
   url: https://mandaluyong.gov.ph/mandaluyong-lgu-nakiisa-sa-2025-fire-prevention-month/
   title: MANDALUYONG LGU, NAKIISA SA 2025 FIRE PREVENTION MONTH
@@ -72,6 +117,11 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260607014537/https://mandaluyong.gov.ph/mandaluyong-lgu-nakiisa-sa-2025-fire-prevention-month/
+    requested_at: 2026-12-08T15:34:02+08:00
+    attempts: 0
 - id: 46551
   url: https://mandaluyong.gov.ph/capt-pilot-zaplan-cleared-for-takeoff/
   title: “CAPT. PILOT ZAPLAN, CLEARED FOR TAKEOFF!”
@@ -79,6 +129,11 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260809035707/https://mandaluyong.gov.ph/capt-pilot-zaplan-cleared-for-takeoff/
+    requested_at: 2026-12-08T15:34:02+08:00
+    attempts: 0
 - id: 46548
   url: https://mandaluyong.gov.ph/atletang-mandaleno-muling-namayagpag-sa-karatedo/
   title: ATLETANG MANDALEÑO, MULING NAMAYAGPAG SA KARATEDO!
