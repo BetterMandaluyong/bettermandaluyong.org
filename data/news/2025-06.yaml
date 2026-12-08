@@ -6,6 +6,11 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260607134910/https://mandaluyong.gov.ph/sangguniang-panlungsod-ng-mandaluyong-binigyan-ng-pagkilala-si-mayor-ben-abalos/
+    requested_at: 2026-12-08T15:34:02+08:00
+    attempts: 0
 - id: 50447
   url: https://mandaluyong.gov.ph/pagpupugay-ng-mandaluyong-kay-vice-mayor-at-mayor-elect-menchie-abalos/
   title: PAGPUPUGAY NG MANDALUYONG KAY VICE MAYOR AT MAYOR-ELECT MENCHIE ABALOS
@@ -13,6 +18,11 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260607133801/https://mandaluyong.gov.ph/pagpupugay-ng-mandaluyong-kay-vice-mayor-at-mayor-elect-menchie-abalos/
+    requested_at: 2026-12-08T15:34:02+08:00
+    attempts: 0
 - id: 50444
   url: https://mandaluyong.gov.ph/councilors-suva-at-posadas-binigyang-pasasalamat-ng-mandaluyong/
   title: COUNCILORS SUVA AT POSADAS, BINIGYANG-PASASALAMAT NG MANDALUYONG
@@ -20,6 +30,11 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260512061242/https://mandaluyong.gov.ph/councilors-suva-at-posadas-binigyang-pasasalamat-ng-mandaluyong/
+    requested_at: 2026-12-08T15:34:02+08:00
+    attempts: 0
 - id: 50436
   url: https://mandaluyong.gov.ph/4ps-partylist-representatives-nanumpa-sa-lungsod-ng-mandaluyong/
   title: 4PS PARTYLIST REPRESENTATIVES, NANUMPA SA LUNGSOD NG MANDALUYONG
@@ -27,6 +42,11 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260607013143/https://mandaluyong.gov.ph/4ps-partylist-representatives-nanumpa-sa-lungsod-ng-mandaluyong/
+    requested_at: 2026-12-08T15:34:02+08:00
+    attempts: 0
 - id: 50333
   url: https://mandaluyong.gov.ph/atletang-mandaleno-kade-kadenang-ginto-ang-iniuwi/
   title: ATLETANG MANDALEÑO, KADE-KADENANG GINTO ANG INIUWI!
@@ -35,6 +55,11 @@
     - News
     - Sports
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260714223437/https://mandaluyong.gov.ph/atletang-mandaleno-kade-kadenang-ginto-ang-iniuwi/
+    requested_at: 2026-12-08T15:34:02+08:00
+    attempts: 0
 - id: 50330
   url: https://mandaluyong.gov.ph/natatanging-social-workers-pinarangalan-ng-mandaluyong/
   title: NATATANGING SOCIAL WORKERS, PINARANGALAN NG MANDALUYONG
@@ -42,6 +67,11 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260518160438/https://mandaluyong.gov.ph/natatanging-social-workers-pinarangalan-ng-mandaluyong/
+    requested_at: 2026-12-08T15:34:02+08:00
+    attempts: 0
 - id: 50321
   url: https://mandaluyong.gov.ph/mayor-elect-ng-dolores-eastern-samar-nanumpa-sa-mandaluyong-city/
   title: MAYOR-ELECT NG DOLORES, EASTERN SAMAR, NANUMPA SA MANDALUYONG CITY
@@ -49,6 +79,11 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260712062335/https://mandaluyong.gov.ph/mayor-elect-ng-dolores-eastern-samar-nanumpa-sa-mandaluyong-city/
+    requested_at: 2026-12-08T15:34:02+08:00
+    attempts: 0
 - id: 50318
   url: https://mandaluyong.gov.ph/mandaluyong-sdo-umani-ng-prime-hrm-bronze-award-maturity-level-ii-mula-sa-csc-ncr/
   title: MANDALUYONG SDO UMANI NG PRIME HRM BRONZE AWARD MATURITY LEVEL II MULA SA CSC NCR
@@ -58,6 +93,11 @@
     - Education
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260714094224/https://mandaluyong.gov.ph/mandaluyong-sdo-umani-ng-prime-hrm-bronze-award-maturity-level-ii-mula-sa-csc-ncr/
+    requested_at: 2026-12-08T15:34:02+08:00
+    attempts: 0
 - id: 50295
   url: https://mandaluyong.gov.ph/pma-graduate-kinilala-ng-mandaluyong-lgu/
   title: PMA GRADUATE, KINILALA NG MANDALUYONG LGU
@@ -65,6 +105,11 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260816201137/https://mandaluyong.gov.ph/pma-graduate-kinilala-ng-mandaluyong-lgu/
+    requested_at: 2026-12-08T15:34:02+08:00
+    attempts: 0
 - id: 50298
   url: https://mandaluyong.gov.ph/kabataang-mandaleno-wagi-sa-palarong-pambansa-at-nspc-2025/
   title: KABATAANG MANDALEÑO, WAGI SA PALARONG PAMBANSA AT NSPC 2025
@@ -72,6 +117,11 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260607012325/https://mandaluyong.gov.ph/kabataang-mandaleno-wagi-sa-palarong-pambansa-at-nspc-2025/
+    requested_at: 2026-12-08T15:34:02+08:00
+    attempts: 0
 - id: 50150
   url: https://mandaluyong.gov.ph/mga-aklat-bag-notebook-uniporme-go-bag-hygiene-kit-ibinahagi-ng-mandaluyong-lgu-sa-brigada-eskwela-2025/
   title: MGA AKLAT, BAG, NOTEBOOK, UNIPORME, GO BAG, HYGIENE KIT IBINAHAGI NG MANDALUYONG LGU SA BRIGADA ESKWELA 2025
@@ -80,6 +130,11 @@
     - Education
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260607015408/https://mandaluyong.gov.ph/mga-aklat-bag-notebook-uniporme-go-bag-hygiene-kit-ibinahagi-ng-mandaluyong-lgu-sa-brigada-eskwela-2025/
+    requested_at: 2026-12-08T15:34:02+08:00
+    attempts: 0
 - id: 50115
   url: https://mandaluyong.gov.ph/mandaluyong-lgu-tesda-ncr-ipinagdiwang-ang-mmtvtc-day/
   title: MANDALUYONG LGU, TESDA-NCR IPINAGDIWANG ANG MMTVTC DAY
@@ -87,6 +142,11 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260607013734/https://mandaluyong.gov.ph/mandaluyong-lgu-tesda-ncr-ipinagdiwang-ang-mmtvtc-day/
+    requested_at: 2026-12-08T15:34:02+08:00
+    attempts: 0
 - id: 50112
   url: https://mandaluyong.gov.ph/outstanding-students-at-student-leaders-mula-sa-mmtvtc-pinarangalan-ng-mandaluyong/
   title: OUTSTANDING STUDENTS AT STUDENT LEADERS MULA SA MMTVTC, PINARANGALAN NG MANDALUYONG
@@ -94,3 +154,8 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260712055145/https://mandaluyong.gov.ph/outstanding-students-at-student-leaders-mula-sa-mmtvtc-pinarangalan-ng-mandaluyong/
+    requested_at: 2026-12-08T15:34:02+08:00
+    attempts: 0
