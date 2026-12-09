@@ -6,6 +6,11 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260607144942/https://mandaluyong.gov.ph/mandaluyong-kinilala-ang-mga-nagwagi-sa-advocacy-video-making-contest/
+    requested_at: 2026-12-09T14:38:01+08:00
+    attempts: 0
 - id: 45375
   url: https://mandaluyong.gov.ph/lcpc-children-representatives-nanumpa-sa-mandaluyong/
   title: LCPC CHILDREN REPRESENTATIVES, NANUMPA SA MANDALUYONG
@@ -13,6 +18,11 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260712060309/https://mandaluyong.gov.ph/lcpc-children-representatives-nanumpa-sa-mandaluyong/
+    requested_at: 2026-12-09T14:38:01+08:00
+    attempts: 0
 - id: 45350
   url: https://mandaluyong.gov.ph/nagwagi-sa-eco-fashionista-at-baile-kinilala-ng-mandaluyong/
   title: NAGWAGI SA ECO FASHIONISTA AT BAILE, KINILALA NG MANDALUYONG
@@ -20,6 +30,11 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260809040950/https://mandaluyong.gov.ph/nagwagi-sa-eco-fashionista-at-baile-kinilala-ng-mandaluyong/
+    requested_at: 2026-12-09T14:38:01+08:00
+    attempts: 0
 - id: 42469
   url: https://mandaluyong.gov.ph/mandaluyong-lgu-nakamit-ang-100-rating-sa-child-friendly-local-governance-audit/
   title: MANDALUYONG LGU NAKAMIT ANG 100% RATING SA CHILD FRIENDLY LOCAL GOVERNANCE AUDIT
@@ -27,3 +42,8 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260518162636/https://mandaluyong.gov.ph/mandaluyong-lgu-nakamit-ang-100-rating-sa-child-friendly-local-governance-audit/
+    requested_at: 2026-12-09T14:38:01+08:00
+    attempts: 0
