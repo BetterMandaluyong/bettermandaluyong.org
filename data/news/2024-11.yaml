@@ -6,6 +6,11 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260616000749/https://mandaluyong.gov.ph/mandaluyong-kinilala-ang-vawc-desk-officers/
+    requested_at: 2026-12-09T14:38:01+08:00
+    attempts: 0
 - id: 42220
   url: https://mandaluyong.gov.ph/mandaluyong-nakiisa-sa-kampanya-laban-sa-karahasan-sa-kababaihan/
   title: MANDALUYONG, NAKIISA SA KAMPANYA LABAN SA KARAHASAN SA KABABAIHAN
@@ -13,6 +18,11 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260816104759/https://mandaluyong.gov.ph/mandaluyong-nakiisa-sa-kampanya-laban-sa-karahasan-sa-kababaihan/
+    requested_at: 2026-12-09T14:38:01+08:00
+    attempts: 0
 - id: 42152
   url: https://mandaluyong.gov.ph/mandaluyong-lgu-ibinahagi-ang-mga-bagong-motorsiklo-sa-tpmd/
   title: MANDALUYONG LGU IBINAHAGI ANG MGA BAGONG MOTORSIKLO SA TPMD
@@ -21,6 +31,11 @@
     - News
     - Trafic & Parking
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260512062043/https://mandaluyong.gov.ph/mandaluyong-lgu-ibinahagi-ang-mga-bagong-motorsiklo-sa-tpmd/
+    requested_at: 2026-12-09T14:38:01+08:00
+    attempts: 0
 - id: 42148
   url: https://mandaluyong.gov.ph/drug-cleared-barangay/
   title: DRUG-CLEARED BARANGAY
@@ -28,6 +43,11 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260714212751/https://mandaluyong.gov.ph/drug-cleared-barangay/
+    requested_at: 2026-12-09T14:38:01+08:00
+    attempts: 0
 - id: 42145
   url: https://mandaluyong.gov.ph/mga-opisyal-ng-lungsod-ng-mandaluyong-lumagda-ng-pledge-of-commitment-to-stay-drug-free/
   title: MGA OPISYAL NG LUNGSOD NG MANDALUYONG, LUMAGDA NG PLEDGE OF COMMITMENT TO STAY DRUG-FREE
@@ -35,6 +55,11 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260714104550/https://mandaluyong.gov.ph/mga-opisyal-ng-lungsod-ng-mandaluyong-lumagda-ng-pledge-of-commitment-to-stay-drug-free/
+    requested_at: 2026-12-09T14:38:01+08:00
+    attempts: 0
 - id: 42051
   url: https://mandaluyong.gov.ph/mandaluyong-manpower-pinarangalan-ng-tesda/
   title: MANDALUYONG MANPOWER PINARANGALAN NG TESDA
@@ -43,6 +68,11 @@
     - Awards
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260616003156/https://mandaluyong.gov.ph/mandaluyong-manpower-pinarangalan-ng-tesda/
+    requested_at: 2026-12-09T14:38:01+08:00
+    attempts: 0
 - id: 42048
   url: https://mandaluyong.gov.ph/mandaluyong-lgu-umani-ng-parangal-mula-sa-dswd/
   title: MANDALUYONG LGU UMANI NG PARANGAL MULA SA DSWD
@@ -51,6 +81,11 @@
     - Awards
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260607072902/https://mandaluyong.gov.ph/mandaluyong-lgu-umani-ng-parangal-mula-sa-dswd/
+    requested_at: 2026-12-09T14:38:01+08:00
+    attempts: 0
 - id: 42036
   url: https://mandaluyong.gov.ph/11-barangay-sa-mandaluyong-ginawaran-ng-seal-of-good-local-governance-for-barangays/
   title: 11 BARANGAY SA MANDALUYONG GINAWARAN NG SEAL OF  GOOD LOCAL GOVERNANCE FOR BARANGAYS
@@ -59,6 +94,11 @@
     - Awards
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260816093827/https://mandaluyong.gov.ph/11-barangay-sa-mandaluyong-ginawaran-ng-seal-of-good-local-governance-for-barangays/
+    requested_at: 2026-12-09T14:38:01+08:00
+    attempts: 0
 - id: 42016
   url: https://mandaluyong.gov.ph/ilang-barangay-sa-mandaluyong-ginawaran-ng-pagkilala-ng-dilg/
   title: ILANG BARANGAY SA MANDALUYONG, GINAWARAN NG PAGKILALA NG DILG
@@ -67,6 +107,11 @@
     - Awards
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260607084604/https://mandaluyong.gov.ph/ilang-barangay-sa-mandaluyong-ginawaran-ng-pagkilala-ng-dilg/
+    requested_at: 2026-12-09T14:38:01+08:00
+    attempts: 0
 - id: 42013
   url: https://mandaluyong.gov.ph/wack-wack-nanguna-sa-kalinisan-sa-mga-barangay-sa-mandaluyong/
   title: WACK-WACK, NANGUNA SA KALINISAN SA MGA BARANGAY SA MANDALUYONG
@@ -75,6 +120,11 @@
     - Awards
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260712063302/https://mandaluyong.gov.ph/wack-wack-nanguna-sa-kalinisan-sa-mga-barangay-sa-mandaluyong/
+    requested_at: 2026-12-09T14:38:01+08:00
+    attempts: 0
 - id: 42010
   url: https://mandaluyong.gov.ph/mga-barangay-sa-mandaluyong-kinilala-sa-pagtatanim-ng-prutas-at-gulay/
   title: MGA BARANGAY SA MANDALUYONG KINILALA SA PAGTATANIM NG PRUTAS AT GULAY
@@ -83,6 +133,11 @@
     - Awards
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260816191233/https://mandaluyong.gov.ph/mga-barangay-sa-mandaluyong-kinilala-sa-pagtatanim-ng-prutas-at-gulay/
+    requested_at: 2026-12-09T14:38:01+08:00
+    attempts: 0
 - id: 42007
   url: https://mandaluyong.gov.ph/limang-barangay-sa-mandaluyong-pinarangalan-sa-mahusay-na-clearing-operations/
   title: LIMANG BARANGAY SA MANDALUYONG PINARANGALAN SA MAHUSAY NA CLEARING OPERATIONS
@@ -91,6 +146,11 @@
     - Awards
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260810234238/https://mandaluyong.gov.ph/limang-barangay-sa-mandaluyong-pinarangalan-sa-mahusay-na-clearing-operations/
+    requested_at: 2026-12-09T14:38:01+08:00
+    attempts: 0
 - id: 42004
   url: https://mandaluyong.gov.ph/lokal-na-pamahalaan-ng-mandaluyong-at-larena-pumirma-sa-sisterhood-program/
   title: LOKAL NA PAMAHALAAN NG MANDALUYONG AT LARENA, PUMIRMA SA SISTERHOOD PROGRAM
@@ -99,6 +159,11 @@
     - Culture
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260607083328/https://mandaluyong.gov.ph/lokal-na-pamahalaan-ng-mandaluyong-at-larena-pumirma-sa-sisterhood-program/
+    requested_at: 2026-12-09T14:38:01+08:00
+    attempts: 0
 - id: 37003
   url: https://mandaluyong.gov.ph/mandaluyong-nakiisa-sa-pagdiriwang-ng-midwifery-week/
   title: MANDALUYONG, NAKIISA SA PAGDIRIWANG NG MIDWIFERY WEEK
@@ -107,6 +172,11 @@
     - Health
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260512153554/https://mandaluyong.gov.ph/mandaluyong-nakiisa-sa-pagdiriwang-ng-midwifery-week/
+    requested_at: 2026-12-09T14:38:01+08:00
+    attempts: 0
 - id: 37000
   url: https://mandaluyong.gov.ph/mandaluyong-pinarangalan-ang-natatanging-nurses-ng-lungsod/
   title: MANDALUYONG, PINARANGALAN ANG NATATANGING NURSES NG LUNGSOD
@@ -115,3 +185,8 @@
     - Health
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260607011816/https://mandaluyong.gov.ph/mandaluyong-pinarangalan-ang-natatanging-nurses-ng-lungsod/
+    requested_at: 2026-12-09T14:38:01+08:00
+    attempts: 0

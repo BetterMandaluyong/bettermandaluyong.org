@@ -6,6 +6,11 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260816190554/https://mandaluyong.gov.ph/sdo-mandaluyong-at-ahis-wagi-bilang-outstanding-sbfp-implementers/
+    requested_at: 2026-12-09T14:38:01+08:00
+    attempts: 0
 - id: 36793
   url: https://mandaluyong.gov.ph/bsp-city-of-mandaluyong-council-chairman-binigyang-pagkilala-ng-bsp-ncr/
   title: BSP-CITY OF MANDALUYONG COUNCIL CHAIRMAN, BINIGYANG PAGKILALA NG BSP-NCR
@@ -14,6 +19,11 @@
     - Awards
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260518160507/https://mandaluyong.gov.ph/bsp-city-of-mandaluyong-council-chairman-binigyang-pagkilala-ng-bsp-ncr/
+    requested_at: 2026-12-09T14:38:01+08:00
+    attempts: 0
 - id: 36790
   url: https://mandaluyong.gov.ph/natatanging-bsp-scouters-pinarangalan-ng-mandaluyong/
   title: NATATANGING BSP SCOUTERS, PINARANGALAN NG MANDALUYONG

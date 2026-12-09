@@ -141,6 +141,11 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260816102648/https://mandaluyong.gov.ph/atletang-mandaleno-muling-namayagpag-sa-karatedo/
+    requested_at: 2026-12-09T14:38:01+08:00
+    attempts: 0
 - id: 46545
   url: https://mandaluyong.gov.ph/mandaluyong-nagdiwang-ng-grandparents-week/
   title: MANDALUYONG, NAGDIWANG NG GRANDPARENTS’ WEEK
@@ -148,6 +153,11 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260810233828/https://mandaluyong.gov.ph/mandaluyong-nagdiwang-ng-grandparents-week/
+    requested_at: 2026-12-09T14:38:01+08:00
+    attempts: 0
 - id: 46466
   url: https://mandaluyong.gov.ph/dbyes-kampeon-sa-field-demonstration/
   title: DBYES, KAMPEON SA FIELD DEMONSTRATION
@@ -156,6 +166,11 @@
     - Education
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260607022438/https://mandaluyong.gov.ph/dbyes-kampeon-sa-field-demonstration/
+    requested_at: 2026-12-09T14:38:01+08:00
+    attempts: 0
 - id: 46439
   url: https://mandaluyong.gov.ph/kahanga-hangang-kababaihan-ng-2025-pinarangalan-sa-mandaluyong/
   title: “KAHANGA-HANGANG KABABAIHAN NG 2025” PINARANGALAN SA MANDALUYONG
@@ -163,3 +178,8 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260714215338/https://mandaluyong.gov.ph/kahanga-hangang-kababaihan-ng-2025-pinarangalan-sa-mandaluyong/
+    requested_at: 2026-12-09T14:38:01+08:00
+    attempts: 0

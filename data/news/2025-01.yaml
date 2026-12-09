@@ -7,6 +7,11 @@
     - Awards
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260816195009/https://mandaluyong.gov.ph/mandaluyong-lgu-muling-ginawaran-ng-seal-of-good-local-governance-gawad-kalasag-iso-certification/
+    requested_at: 2026-12-09T14:38:01+08:00
+    attempts: 0
 - id: 45741
   url: https://mandaluyong.gov.ph/lungsod-ng-mandaluyong-at-bayan-ng-gasan-marinduque-lumagda-sa-sisterhood-agreement/
   title: LUNGSOD NG MANDALUYONG AT BAYAN NG GASAN, MARINDUQUE LUMAGDA SA SISTERHOOD AGREEMENT
@@ -14,6 +19,11 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260714104202/https://mandaluyong.gov.ph/lungsod-ng-mandaluyong-at-bayan-ng-gasan-marinduque-lumagda-sa-sisterhood-agreement/
+    requested_at: 2026-12-09T14:38:01+08:00
+    attempts: 0
 - id: 45639
   url: https://mandaluyong.gov.ph/mga-natatanging-educators-at-employees-pinarangalan-ng-mandaluyong/
   title: MGA NATATANGING EDUCATORS AT EMPLOYEES, PINARANGALAN NG MANDALUYONG
@@ -22,6 +32,11 @@
     - Education
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260607080619/https://mandaluyong.gov.ph/mga-natatanging-educators-at-employees-pinarangalan-ng-mandaluyong/
+    requested_at: 2026-12-09T14:38:01+08:00
+    attempts: 0
 - id: 45636
   url: https://mandaluyong.gov.ph/82-medalya-inuwi-ng-mga-atletang-mandaleno/
   title: 82 MEDALYA, INUWI NG MGA ATLETANG MANDALEÑO
@@ -31,3 +46,8 @@
     - Education
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260714215036/https://mandaluyong.gov.ph/82-medalya-inuwi-ng-mga-atletang-mandaleno/
+    requested_at: 2026-12-09T14:38:01+08:00
+    attempts: 0
