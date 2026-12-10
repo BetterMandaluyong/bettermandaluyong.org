@@ -8,6 +8,11 @@
     - Education
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260809044219/https://mandaluyong.gov.ph/kabataang-mandaleno-wagi-sa-palarong-pambansa-2024/
+    requested_at: 2026-12-10T18:19:27+08:00
+    attempts: 0
 - id: 27810
   url: https://mandaluyong.gov.ph/mandaluyong-binigyang-pagkilala-ang-mga-estudyante-at-guro-na-nagwagi-sa-2024-nspc/
   title: MANDALUYONG BINIGYANG PAGKILALA ANG MGA ESTUDYANTE AT GURO NA NAGWAGI SA 2024 NSPC
@@ -17,6 +22,11 @@
     - Education
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260607142822/https://mandaluyong.gov.ph/mandaluyong-binigyang-pagkilala-ang-mga-estudyante-at-guro-na-nagwagi-sa-2024-nspc/
+    requested_at: 2026-12-10T18:19:27+08:00
+    attempts: 0
 - id: 27783
   url: https://mandaluyong.gov.ph/brigada-eskwela-2024-sa-mandaluyong/
   title: BRIGADA ESKWELA 2024 SA MANDALUYONG
@@ -25,6 +35,11 @@
     - Education
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260712060003/https://mandaluyong.gov.ph/brigada-eskwela-2024-sa-mandaluyong/
+    requested_at: 2026-12-10T18:19:27+08:00
+    attempts: 0
 - id: 27781
   url: https://mandaluyong.gov.ph/mandaluyong-lgu-nakiisa-sa-brigada-eskwela-2024-ng-deped/
   title: MANDALUYONG LGU NAKIISA SA BRIGADA ESKWELA 2024 NG DEPED
@@ -33,6 +48,11 @@
     - Education
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260714224442/https://mandaluyong.gov.ph/mandaluyong-lgu-nakiisa-sa-brigada-eskwela-2024-ng-deped/
+    requested_at: 2026-12-10T18:19:27+08:00
+    attempts: 0
 - id: 27778
   url: https://mandaluyong.gov.ph/mandaluyong-lgu-namahagi-ng-mga-gamit-rubber-shoes-at-uniporme-para-sa-balik-eskwela-2024-2025/
   title: MANDALUYONG LGU NAMAHAGI NG MGA GAMIT, RUBBER SHOES, AT UNIPORME PARA SA BALIK ESKWELA 2024-2025
@@ -41,6 +61,11 @@
     - Education
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260810222704/https://mandaluyong.gov.ph/mandaluyong-lgu-namahagi-ng-mga-gamit-rubber-shoes-at-uniporme-para-sa-balik-eskwela-2024-2025/
+    requested_at: 2026-12-10T18:19:27+08:00
+    attempts: 0
 - id: 27776
   url: https://mandaluyong.gov.ph/rubber-shoes-school-supplies-mga-uniporme-ibinahagi-ng-mandaluyong-lgu-para-sa-balik-eskwela-2024-2025/
   title: RUBBER SHOES, SCHOOL SUPPLIES, MGA UNIPORME IBINAHAGI NG MANDALUYONG LGU PARA SA BALIK ESKWELA 2024-2025
@@ -49,6 +74,11 @@
     - Education
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260512062933/https://mandaluyong.gov.ph/rubber-shoes-school-supplies-mga-uniporme-ibinahagi-ng-mandaluyong-lgu-para-sa-balik-eskwela-2024-2025/
+    requested_at: 2026-12-10T18:19:27+08:00
+    attempts: 0
 - id: 21626
   url: https://mandaluyong.gov.ph/mandaluyong-at-bacuag-lgus-lumagda-sa-sisterhood-agreement-2/
   title: MANDALUYONG AT BACUAG LGUs LUMAGDA SA SISTERHOOD AGREEMENT.
@@ -57,6 +87,11 @@
     - Culture
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260809035448/https://mandaluyong.gov.ph/mandaluyong-at-bacuag-lgus-lumagda-sa-sisterhood-agreement-2/
+    requested_at: 2026-12-10T18:19:27+08:00
+    attempts: 0
 - id: 21624
   url: https://mandaluyong.gov.ph/mandaluyong-at-bacuag-lgus-lumagda-sa-sisterhood-agreement/
   title: MANDALUYONG AT BACUAG LGUS LUMAGDA SA SISTERHOOD AGREEMENT
@@ -64,6 +99,11 @@
   categories:
     - Uncategorized
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260512160544/https://mandaluyong.gov.ph/mandaluyong-at-bacuag-lgus-lumagda-sa-sisterhood-agreement/
+    requested_at: 2026-12-10T18:19:27+08:00
+    attempts: 0
 - id: 21603
   url: https://mandaluyong.gov.ph/ala-stress-habit-itinanghal-sa-city-hall/
   title: ALA-STRESS HABIT ITINANGHAL SA CITY HALL
@@ -71,6 +111,11 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260714101227/https://mandaluyong.gov.ph/ala-stress-habit-itinanghal-sa-city-hall/
+    requested_at: 2026-12-10T18:19:27+08:00
+    attempts: 0
 - id: 21597
   url: https://mandaluyong.gov.ph/pnp-napcos-fto-nakatalaga-sa-mandaluyong/
   title: PNP NAPCOS, FTO NAKATALAGA SA MANDALUYONG
@@ -78,6 +123,11 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260809045720/https://mandaluyong.gov.ph/pnp-napcos-fto-nakatalaga-sa-mandaluyong/
+    requested_at: 2026-12-10T18:19:27+08:00
+    attempts: 0
 - id: 21392
   url: https://mandaluyong.gov.ph/protection-center-para-sa-mga-kababaihan-kabataan-at-lgbtqia-binuksan-ng-mandaluyong-lgu/
   title: PROTECTION CENTER PARA SA MGA KABABAIHAN, KABATAAN, AT LGBTQIA+ BINUKSAN NG MANDALUYONG LGU.
@@ -85,6 +135,11 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260714213718/https://mandaluyong.gov.ph/protection-center-para-sa-mga-kababaihan-kabataan-at-lgbtqia-binuksan-ng-mandaluyong-lgu/
+    requested_at: 2026-12-10T18:19:27+08:00
+    attempts: 0
 - id: 21390
   url: https://mandaluyong.gov.ph/mandaluyong-lgu-nagbukas-ng-bagong-pasilidad-para-sa-mga-kababaihan-kabataan-at-lgbtqia/
   title: MANDALUYONG LGU NAGBUKAS NG BAGONG PASILIDAD PARA SA MGA KABABAIHAN, KABATAAN, AT LGBTQIA+
@@ -92,6 +147,11 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260816101502/https://mandaluyong.gov.ph/mandaluyong-lgu-nagbukas-ng-bagong-pasilidad-para-sa-mga-kababaihan-kabataan-at-lgbtqia/
+    requested_at: 2026-12-10T18:19:27+08:00
+    attempts: 0
 - id: 21337
   url: https://mandaluyong.gov.ph/mandaluyong-lgu-evacuation-center/
   title: MANDALUYONG LGU EVACUATION CENTER
@@ -99,6 +159,11 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260607083422/https://mandaluyong.gov.ph/mandaluyong-lgu-evacuation-center/
+    requested_at: 2026-12-10T18:19:27+08:00
+    attempts: 0
 - id: 21335
   url: https://mandaluyong.gov.ph/bagong-evacuation-center-binuksan-ng-mandaluyong-lgu/
   title: BAGONG EVACUATION CENTER BINUKSAN NG MANDALUYONG LGU
