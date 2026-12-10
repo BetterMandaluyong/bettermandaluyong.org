@@ -7,6 +7,11 @@
     - Education
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260714213638/https://mandaluyong.gov.ph/mandaluyong-pinarangalan-ang-mga-estudyanteng-4ps-na-nagtapos-ng-may-latin-honors/
+    requested_at: 2026-12-10T18:19:27+08:00
+    attempts: 0
 - id: 29619
   url: https://mandaluyong.gov.ph/mandaluyong-lgu-humakot-ng-parangal-sa-rnac-2024/
   title: MANDALUYONG LGU HUMAKOT NG PARANGAL SA RNAC 2024
@@ -14,6 +19,11 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260712061804/https://mandaluyong.gov.ph/mandaluyong-lgu-humakot-ng-parangal-sa-rnac-2024/
+    requested_at: 2026-12-10T18:19:27+08:00
+    attempts: 0
 - id: 29577
   url: https://mandaluyong.gov.ph/makulay-na-fun-run-idinaos-ng-mandaluyong-lgu/
   title: MAKULAY NA FUN RUN IDINAOS NG MANDALUYONG LGU
@@ -22,6 +32,11 @@
     - Health
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260511084603/https://mandaluyong.gov.ph/makulay-na-fun-run-idinaos-ng-mandaluyong-lgu/
+    requested_at: 2026-12-10T18:19:27+08:00
+    attempts: 0
 - id: 29372
   url: https://mandaluyong.gov.ph/mandaluyong-binigyang-pugay-si-peso-head-emma-javier/
   title: MANDALUYONG, BINIGYANG PUGAY SI PESO HEAD EMMA JAVIER
@@ -29,6 +44,11 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260714225819/https://mandaluyong.gov.ph/mandaluyong-binigyang-pugay-si-peso-head-emma-javier/
+    requested_at: 2026-12-10T18:19:27+08:00
+    attempts: 0
 - id: 29369
   url: https://mandaluyong.gov.ph/panunumpa-ng-apsa-m-tampok-sa-lingguhang-programa-ng-lungsod/
   title: PANUNUMPA NG APSA-M TAMPOK SA LINGGUHANG PROGRAMA NG LUNGSOD
@@ -36,6 +56,10 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    requested_at: 2026-12-10T18:19:27+08:00
+    attempts: 0
 - id: 29352
   url: https://mandaluyong.gov.ph/paggunita-ng-mandaluyong-sa-buwan-ng-wika-kasama-ang-stwf/
   title: PAGGUNITA NG MANDALUYONG SA BUWAN NG WIKA KASAMA ANG STWF
@@ -43,6 +67,11 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260816185518/https://mandaluyong.gov.ph/paggunita-ng-mandaluyong-sa-buwan-ng-wika-kasama-ang-stwf/
+    requested_at: 2026-12-10T18:19:27+08:00
+    attempts: 0
 - id: 29284
   url: https://mandaluyong.gov.ph/mandaluyong-donsol-lumagda-sa-sisterhood-agreement/
   title: Mandaluyong-Donsol lumagda sa sisterhood agreement
@@ -51,6 +80,11 @@
     - Culture
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260607142116/https://mandaluyong.gov.ph/mandaluyong-donsol-lumagda-sa-sisterhood-agreement/
+    requested_at: 2026-12-10T18:19:27+08:00
+    attempts: 0
 - id: 29132
   url: https://mandaluyong.gov.ph/mandaluyong-tinanggap-ang-tulong-mula-sa-shopee/
   title: MANDALUYONG, TINANGGAP ANG TULONG MULA SA SHOPEE
@@ -58,6 +92,11 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260512064635/https://mandaluyong.gov.ph/mandaluyong-tinanggap-ang-tulong-mula-sa-shopee/
+    requested_at: 2026-12-10T18:19:27+08:00
+    attempts: 0
 - id: 29035
   url: https://mandaluyong.gov.ph/national-hospital-week-ipinagdiriwang-ng-mandaluyong-lgu/
   title: NATIONAL HOSPITAL WEEK IPINAGDIRIWANG NG MANDALUYONG LGU
@@ -65,3 +104,8 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260518154254/https://mandaluyong.gov.ph/national-hospital-week-ipinagdiriwang-ng-mandaluyong-lgu/
+    requested_at: 2026-12-10T18:19:27+08:00
+    attempts: 0

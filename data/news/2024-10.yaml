@@ -31,6 +31,11 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260607014855/https://mandaluyong.gov.ph/natatanging-bsp-scouters-pinarangalan-ng-mandaluyong/
+    requested_at: 2026-12-10T18:19:27+08:00
+    attempts: 0
 - id: 36730
   url: https://mandaluyong.gov.ph/iuws-groundbreaking-ceremony/
   title: IUWS GROUNDBREAKING CEREMONY
@@ -38,6 +43,11 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260714102815/https://mandaluyong.gov.ph/iuws-groundbreaking-ceremony/
+    requested_at: 2026-12-10T18:19:27+08:00
+    attempts: 0
 - id: 36661
   url: https://mandaluyong.gov.ph/mandaluyong-lgu-nakikiisa-sa-mental-health-awareness-month/
   title: MANDALUYONG LGU NAKIKIISA SA MENTAL HEALTH AWARENESS MONTH
@@ -45,6 +55,11 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260512055840/https://mandaluyong.gov.ph/mandaluyong-lgu-nakikiisa-sa-mental-health-awareness-month/
+    requested_at: 2026-12-10T18:19:27+08:00
+    attempts: 0
 - id: 36648
   url: https://mandaluyong.gov.ph/mandaluyong-lgu-pinarangalan-ng-blgf-sa-kahusayan-sa-pananalapi/
   title: MANDALUYONG LGU PINARANGALAN NG BLGF SA KAHUSAYAN SA PANANALAPI
@@ -53,6 +68,11 @@
     - Awards
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260816103247/https://mandaluyong.gov.ph/mandaluyong-lgu-pinarangalan-ng-blgf-sa-kahusayan-sa-pananalapi/
+    requested_at: 2026-12-10T18:19:27+08:00
+    attempts: 0
 - id: 30526
   url: https://mandaluyong.gov.ph/mobile-legends-tournament-matagumpay-na-isinagawa-sa-mandaluyong/
   title: MOBILE LEGENDS TOURNAMENT, MATAGUMPAY NA ISINAGAWA SA MANDALUYONG
@@ -60,6 +80,11 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260816200651/https://mandaluyong.gov.ph/mobile-legends-tournament-matagumpay-na-isinagawa-sa-mandaluyong/
+    requested_at: 2026-12-10T18:19:27+08:00
+    attempts: 0
 - id: 30503
   url: https://mandaluyong.gov.ph/mandaluyong-lgu-tinanggap-ang-listahanan-database-mula-sa-dswd-ncr/
   title: MANDALUYONG LGU TINANGGAP ANG LISTAHANAN DATABASE MULA SA DSWD-NCR
@@ -67,6 +92,11 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260714214151/https://mandaluyong.gov.ph/mandaluyong-lgu-tinanggap-ang-listahanan-database-mula-sa-dswd-ncr/
+    requested_at: 2026-12-10T18:19:27+08:00
+    attempts: 0
 - id: 30465
   url: https://mandaluyong.gov.ph/service-vehicles-ipinamahagi-sa-ilang-tanggapan-ng-mandaluyong-lgu/
   title: SERVICE VEHICLES, IPINAMAHAGI SA ILANG TANGGAPAN NG MANDALUYONG LGU
@@ -74,3 +104,8 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260712052524/https://mandaluyong.gov.ph/service-vehicles-ipinamahagi-sa-ilang-tanggapan-ng-mandaluyong-lgu/
+    requested_at: 2026-12-10T18:19:27+08:00
+    attempts: 0
