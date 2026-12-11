@@ -6,6 +6,11 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260714103803/https://mandaluyong.gov.ph/vendors-association-sa-marketplace-1-muling-itinatag-ng-mandaluyong-lgu/
+    requested_at: 2026-12-11T19:31:35+08:00
+    attempts: 0
 - id: 20371
   url: https://mandaluyong.gov.ph/mandaluyong-lalahok-sa-mmda-cup-2024/
   title: MANDALUYONG, LALAHOK SA MMDA CUP 2024
@@ -13,6 +18,11 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260607075318/https://mandaluyong.gov.ph/mandaluyong-lalahok-sa-mmda-cup-2024/
+    requested_at: 2026-12-11T19:31:35+08:00
+    attempts: 0
 - id: 20402
   url: https://mandaluyong.gov.ph/mandaluyong-binigyang-parangal-ang-dalawang-traffic-enforcers/
   title: MANDALUYONG, BINIGYANG PARANGAL ANG DALAWANG TRAFFIC ENFORCERS
@@ -20,6 +30,11 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260607143444/https://mandaluyong.gov.ph/mandaluyong-binigyang-parangal-ang-dalawang-traffic-enforcers/
+    requested_at: 2026-12-11T19:31:35+08:00
+    attempts: 0
 - id: 20374
   url: https://mandaluyong.gov.ph/mandaluyong-lgu-nagbigay-ng-karagdagang-uniporme-ng-mga-traffic-enforcer-para-sa-tag-init/
   title: MANDALUYONG LGU, NAGBIGAY NG KARAGDAGANG UNIPORME NG MGA TRAFFIC ENFORCER PARA SA TAG-INIT
@@ -27,6 +42,11 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260512064538/https://mandaluyong.gov.ph/mandaluyong-lgu-nagbigay-ng-karagdagang-uniporme-ng-mga-traffic-enforcer-para-sa-tag-init/
+    requested_at: 2026-12-11T19:31:35+08:00
+    attempts: 0
 - id: 20355
   url: https://mandaluyong.gov.ph/boksingerong-mandaleno-wagi-sa-engkwentro-13/
   title: BOKSINGERONG MANDALEÑO, WAGI SA ENGKWENTRO 13
@@ -34,6 +54,11 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260714093547/https://mandaluyong.gov.ph/boksingerong-mandaleno-wagi-sa-engkwentro-13/
+    requested_at: 2026-12-11T19:31:35+08:00
+    attempts: 0
 - id: 20368
   url: https://mandaluyong.gov.ph/mandaluyong-kinilala-ang-atletang-nagwagi-sa-uaap-season-85/
   title: MANDALUYONG, KINILALA ANG ATLETANG NAGWAGI SA UAAP SEASON 85
@@ -41,6 +66,11 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260607014451/https://mandaluyong.gov.ph/mandaluyong-kinilala-ang-atletang-nagwagi-sa-uaap-season-85/
+    requested_at: 2026-12-11T19:31:35+08:00
+    attempts: 0
 - id: 20358
   url: https://mandaluyong.gov.ph/mandaleno-wagi-sa-philippine-open-international-dart-tournament-2024/
   title: MANDALEÑO, WAGI SA PHILIPPINE OPEN INTERNATIONAL DART TOURNAMENT 2024
@@ -48,6 +78,11 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260615230059/https://mandaluyong.gov.ph/mandaleno-wagi-sa-philippine-open-international-dart-tournament-2024/
+    requested_at: 2026-12-11T19:31:35+08:00
+    attempts: 0
 - id: 20361
   url: https://mandaluyong.gov.ph/mandaluyong-karatedo-team-inuwi-ang-kampeonato/
   title: MANDALUYONG KARATEDO TEAM, INUWI ANG KAMPEONATO
@@ -55,6 +90,11 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260712060137/https://mandaluyong.gov.ph/mandaluyong-karatedo-team-inuwi-ang-kampeonato/
+    requested_at: 2026-12-11T19:31:35+08:00
+    attempts: 0
 - id: 20365
   url: https://mandaluyong.gov.ph/mandaluyong-lgu-sinimulan-ang-pagbigay-ng-tdap-vaccine-sa-mga-inang-buntis/
   title: MANDALUYONG LGU, SINIMULAN ANG PAGBIGAY NG TDAP VACCINE SA MGA INANG BUNTIS
@@ -62,3 +102,8 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260714220304/https://mandaluyong.gov.ph/mandaluyong-lgu-sinimulan-ang-pagbigay-ng-tdap-vaccine-sa-mga-inang-buntis/
+    requested_at: 2026-12-11T19:31:35+08:00
+    attempts: 0

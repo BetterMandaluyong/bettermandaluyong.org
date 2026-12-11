@@ -6,6 +6,11 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260712053337/https://mandaluyong.gov.ph/mandaluyong-table-tennis-team-winners/
+    requested_at: 2026-12-11T19:31:35+08:00
+    attempts: 0
 - id: 20190
   url: https://mandaluyong.gov.ph/mandaluyong-karatedo-team-wins-okazaki-cup-2024/
   title: MANDALUYONG KARATEDO TEAM WINS OKAZAKI CUP 2024.
