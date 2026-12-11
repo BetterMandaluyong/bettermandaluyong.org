@@ -171,6 +171,11 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260816105003/https://mandaluyong.gov.ph/bagong-evacuation-center-binuksan-ng-mandaluyong-lgu/
+    requested_at: 2026-12-11T19:31:35+08:00
+    attempts: 0
 - id: 21221
   url: https://mandaluyong.gov.ph/mandaluyong-lgu-at-sultan-kudarat-lumagda-sa-isang-sisterhood-agreement/
   title: MANDALUYONG LGU AT SULTAN KUDARAT LUMAGDA SA ISANG SISTERHOOD AGREEMENT
@@ -178,6 +183,11 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260714223819/https://mandaluyong.gov.ph/mandaluyong-lgu-at-sultan-kudarat-lumagda-sa-isang-sisterhood-agreement/
+    requested_at: 2026-12-11T19:31:35+08:00
+    attempts: 0
 - id: 21211
   url: https://mandaluyong.gov.ph/mandaluyong-lgu-at-sultan-kudarat-province-lumagda-sa-isang-sisterhood-agreement/
   title: MANDALUYONG LGU AT SULTAN KUDARAT PROVINCE LUMAGDA SA ISANG SISTERHOOD AGREEMENT
@@ -185,6 +195,11 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260714225614/https://mandaluyong.gov.ph/mandaluyong-lgu-at-sultan-kudarat-province-lumagda-sa-isang-sisterhood-agreement/
+    requested_at: 2026-12-11T19:31:35+08:00
+    attempts: 0
 - id: 21151
   url: https://mandaluyong.gov.ph/mandaluyong-nagbigay-ng-goodies-at-food-supplementation-sa-mga-piling-mandaleno/
   title: MANDALUYONG, NAGBIGAY NG GOODIES AT FOOD SUPPLEMENTATION SA MGA PILING MANDALEÑO
@@ -192,3 +207,8 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260607085238/https://mandaluyong.gov.ph/mandaluyong-nagbigay-ng-goodies-at-food-supplementation-sa-mga-piling-mandaleno/
+    requested_at: 2026-12-11T19:31:35+08:00
+    attempts: 0

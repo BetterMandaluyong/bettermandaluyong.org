@@ -6,6 +6,11 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260714221720/https://mandaluyong.gov.ph/mandaluyong-tumanggap-ng-dalawang-sasakyan-mula-sa-dilg/
+    requested_at: 2026-12-11T19:31:35+08:00
+    attempts: 0
 - id: 20396
   url: https://mandaluyong.gov.ph/pagkilala-sa-1st-at-2nd-municipal-council-ng-mandaluyong-iginawad/
   title: PAGKILALA SA 1ST AT 2ND MUNICIPAL COUNCIL NG MANDALUYONG IGINAWAD
@@ -13,6 +18,11 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260810235204/https://mandaluyong.gov.ph/pagkilala-sa-1st-at-2nd-municipal-council-ng-mandaluyong-iginawad/
+    requested_at: 2026-12-11T19:31:35+08:00
+    attempts: 0
 - id: 20346
   url: https://mandaluyong.gov.ph/pagkilala-sa-mga-bantay-bayan-kaugnay-sa-programa-kontra-droga/
   title: PAGKILALA SA MGA BANTAY BAYAN KAUGNAY SA PROGRAMA KONTRA DROGA
@@ -20,6 +30,11 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260512161554/https://mandaluyong.gov.ph/pagkilala-sa-mga-bantay-bayan-kaugnay-sa-programa-kontra-droga/
+    requested_at: 2026-12-11T19:31:35+08:00
+    attempts: 0
 - id: 20349
   url: https://mandaluyong.gov.ph/piling-estudyante-sa-mandaluyong-nagpakitang-gilas-sa-buwan-ng-panitikan/
   title: PILING ESTUDYANTE SA MANDALUYONG NAGPAKITANG GILAS SA BUWAN NG PANITIKAN
@@ -27,6 +42,11 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260712155146/https://mandaluyong.gov.ph/piling-estudyante-sa-mandaluyong-nagpakitang-gilas-sa-buwan-ng-panitikan/
+    requested_at: 2026-12-11T19:31:35+08:00
+    attempts: 0
 - id: 20352
   url: https://mandaluyong.gov.ph/la-salle-green-hills-basketball-team-lalahok-sa-ncr-meet-2024-bilang-kinatawan-ng-mandaluyong-city/
   title: LA SALLE GREEN HILLS BASKETBALL TEAM LALAHOK SA NCR MEET 2024 BILANG KINATAWAN NG MANDALUYONG CITY
@@ -34,6 +54,11 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260607082556/https://mandaluyong.gov.ph/la-salle-green-hills-basketball-team-lalahok-sa-ncr-meet-2024-bilang-kinatawan-ng-mandaluyong-city/
+    requested_at: 2026-12-11T19:31:35+08:00
+    attempts: 0
 - id: 20343
   url: https://mandaluyong.gov.ph/mandaluyong-binigyang-parangal-ng-bir/
   title: MANDALUYONG, BINIGYANG PARANGAL NG BIR
@@ -41,6 +66,11 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260615235523/https://mandaluyong.gov.ph/mandaluyong-binigyang-parangal-ng-bir/
+    requested_at: 2026-12-11T19:31:35+08:00
+    attempts: 0
 - id: 20340
   url: https://mandaluyong.gov.ph/mandaluyong-pinarangalan-ang-ilang-barangay-para-sa-epektibong-programa-kontra-droga/
   title: MANDALUYONG, PINARANGALAN ANG ILANG BARANGAY PARA SA EPEKTIBONG PROGRAMA KONTRA DROGA
@@ -48,6 +78,11 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260714223340/https://mandaluyong.gov.ph/mandaluyong-pinarangalan-ang-ilang-barangay-para-sa-epektibong-programa-kontra-droga/
+    requested_at: 2026-12-11T19:31:35+08:00
+    attempts: 0
 - id: 20214
   url: https://mandaluyong.gov.ph/pinalakas-pa-na-barangay-vaw-ash-at-main-desk-officers-sa-mandaluyong/
   title: PINALAKAS PA NA BARANGAY VAW, ASH AT MAIN DESK OFFICERS SA MANDALUYONG
@@ -55,6 +90,11 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260816105455/https://mandaluyong.gov.ph/pinalakas-pa-na-barangay-vaw-ash-at-main-desk-officers-sa-mandaluyong/
+    requested_at: 2026-12-11T19:31:35+08:00
+    attempts: 0
 - id: 20217
   url: https://mandaluyong.gov.ph/samakaba-34-taon-na/
   title: SAMAKABA, 34 TAON NA
@@ -62,3 +102,8 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260712053428/https://mandaluyong.gov.ph/samakaba-34-taon-na/
+    requested_at: 2026-12-11T19:31:35+08:00
+    attempts: 0
