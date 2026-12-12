@@ -7,6 +7,11 @@
     - Departments
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260712053037/https://mandaluyong.gov.ph/mayor-ben-abalos-city-officials-hold-first-meeting-for-the-year-2024/
+    requested_at: 2026-12-12T19:49:20+08:00
+    attempts: 0
 - id: 20087
   url: https://mandaluyong.gov.ph/mandaluyong-city-bags-2nd-place-in-philippine-national-games-2023/
   title: MANDALUYONG CITY BAGS 2ND PLACE IN PHILIPPINE NATIONAL GAMES 2023.
@@ -14,6 +19,11 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260616001511/https://mandaluyong.gov.ph/mandaluyong-city-bags-2nd-place-in-philippine-national-games-2023/
+    requested_at: 2026-12-12T19:49:20+08:00
+    attempts: 0
 - id: 20116
   url: https://mandaluyong.gov.ph/mandaluyong-city-bags-2nd-place-in-philippine-national-games-2023-2/
   title: MANDALUYONG CITY BAGS 2ND PLACE IN PHILIPPINE NATIONAL GAMES 2023.
@@ -21,6 +31,11 @@
   categories:
     - Uncategorized
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260816094716/https://mandaluyong.gov.ph/mandaluyong-city-bags-2nd-place-in-philippine-national-games-2023-2/
+    requested_at: 2026-12-12T19:49:20+08:00
+    attempts: 0
 - id: 20075
   url: https://mandaluyong.gov.ph/mandaluyong-contingent-wins-61-medals-in-batang-pinoy-2023-games/
   title: MANDALUYONG CONTINGENT WINS 61 MEDALS IN BATANG PINOY 2023 GAMES.
@@ -28,6 +43,11 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260511084900/https://mandaluyong.gov.ph/mandaluyong-contingent-wins-61-medals-in-batang-pinoy-2023-games/
+    requested_at: 2026-12-12T19:49:20+08:00
+    attempts: 0
 - id: 20092
   url: https://mandaluyong.gov.ph/mandaluyong-contingent-wins-61-medals-in-batang-pinoy-2023-games-2/
   title: MANDALUYONG CONTINGENT WINS 61 MEDALS IN BATANG PINOY 2023 GAMES.
@@ -35,6 +55,11 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260816104246/https://mandaluyong.gov.ph/mandaluyong-contingent-wins-61-medals-in-batang-pinoy-2023-games-2/
+    requested_at: 2026-12-12T19:49:20+08:00
+    attempts: 0
 - id: 20090
   url: https://mandaluyong.gov.ph/mandaluyong-city-recognizes-the-immaculate-conception-as-its-patroness-2/
   title: MANDALUYONG CITY RECOGNIZES THE IMMACULATE CONCEPTION AS ITS PATRONESS.
@@ -43,6 +68,11 @@
     - Culture
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260714225946/https://mandaluyong.gov.ph/mandaluyong-city-recognizes-the-immaculate-conception-as-its-patroness-2/
+    requested_at: 2026-12-12T19:49:20+08:00
+    attempts: 0
 - id: 20066
   url: https://mandaluyong.gov.ph/mandaluyong-city-recognizes-the-immaculate-conception-as-its-patroness/
   title: MANDALUYONG CITY RECOGNIZES THE IMMACULATE CONCEPTION AS ITS PATRONESS.
@@ -51,3 +81,8 @@
     - Culture
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260512062853/https://mandaluyong.gov.ph/mandaluyong-city-recognizes-the-immaculate-conception-as-its-patroness/
+    requested_at: 2026-12-12T19:49:20+08:00
+    attempts: 0

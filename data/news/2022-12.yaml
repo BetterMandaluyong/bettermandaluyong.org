@@ -7,6 +7,11 @@
     - Awards
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260615234933/https://mandaluyong.gov.ph/mandaluyong-city-bags-6th-sglg-award-from-dilg-2/
+    requested_at: 2026-12-12T19:49:20+08:00
+    attempts: 0
 - id: 10437
   url: https://mandaluyong.gov.ph/mandaluyong-city-bags-6th-sglg-award-from-dilg/
   title: MANDALUYONG CITY BAGS 6TH SGLG AWARD FROM DILG
@@ -15,6 +20,11 @@
     - Awards
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260714224028/https://mandaluyong.gov.ph/mandaluyong-city-bags-6th-sglg-award-from-dilg/
+    requested_at: 2026-12-12T19:49:20+08:00
+    attempts: 0
 - id: 10649
   url: https://mandaluyong.gov.ph/mandaluyong-lgu-continues-house-to-house-distribution-of-pamaskong-handog-this-year/
   title: MANDALUYONG LGU CONTINUES HOUSE-TO-HOUSE DISTRIBUTION OF PAMASKONG HANDOG THIS YEAR
@@ -22,3 +32,8 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260607142019/https://mandaluyong.gov.ph/mandaluyong-lgu-continues-house-to-house-distribution-of-pamaskong-handog-this-year/
+    requested_at: 2026-12-12T19:49:20+08:00
+    attempts: 0
