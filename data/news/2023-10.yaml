@@ -6,6 +6,11 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260512160603/https://mandaluyong.gov.ph/mga-nurse-binigyang-papuri-at-pasasalamat-ng-mandaluyong-city/
+    requested_at: 2026-12-12T19:49:20+08:00
+    attempts: 0
 - id: 15934
   url: https://mandaluyong.gov.ph/mandaluyong-city-at-municipality-of-quezon-lumagda-sa-sisterhood-agreement/
   title: MANDALUYONG CITY AT MUNICIPALITY OF QUEZON LUMAGDA SA SISTERHOOD AGREEMENT
@@ -14,6 +19,11 @@
     - Culture
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260512061901/https://mandaluyong.gov.ph/mandaluyong-city-at-municipality-of-quezon-lumagda-sa-sisterhood-agreement/
+    requested_at: 2026-12-12T19:49:20+08:00
+    attempts: 0
 - id: 15700
   url: https://mandaluyong.gov.ph/mandaluyong-city-government-to-implement-underground-wiring-and-cabling-sysytem/
   title: MANDALUYONG CITY GOVERNMENT TO IMPLEMENT UNDERGROUND WIRING AND CABLING SYSYTEM
@@ -21,6 +31,11 @@
   categories:
     - Uncategorized
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260512070103/https://mandaluyong.gov.ph/mandaluyong-city-government-to-implement-underground-wiring-and-cabling-sysytem/
+    requested_at: 2026-12-12T19:49:20+08:00
+    attempts: 0
 - id: 15697
   url: https://mandaluyong.gov.ph/public-hearing-hinggil-sa-underground-wiring-at-cabling-system/
   title: PUBLIC HEARING HINGGIL SA UNDERGROUND WIRING AT CABLING SYSTEM
@@ -28,6 +43,11 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260816110112/https://mandaluyong.gov.ph/public-hearing-hinggil-sa-underground-wiring-at-cabling-system/
+    requested_at: 2026-12-12T19:49:20+08:00
+    attempts: 0
 - id: 15630
   url: https://mandaluyong.gov.ph/six-barangays-in-mandaluyong-get-sglgb-from-dilg/
   title: SIX BARANGAYS IN MANDALUYONG GET SGLGB FROM DILG
@@ -35,6 +55,11 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260712053313/https://mandaluyong.gov.ph/six-barangays-in-mandaluyong-get-sglgb-from-dilg/
+    requested_at: 2026-12-12T19:49:20+08:00
+    attempts: 0
 - id: 15666
   url: https://mandaluyong.gov.ph/local-chief-executives-ng-barmm-para-sa-fellowship-program-on-social-cohesion-and-resilience-sa-mandaluyong/
   title: LOCAL CHIEF EXECUTIVES NG BARMM PARA SA FELLOWSHIP PROGRAM ON SOCIAL COHESION AND RESILIENCE SA MANDALUYONG
@@ -42,3 +67,8 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260512054708/https://mandaluyong.gov.ph/local-chief-executives-ng-barmm-para-sa-fellowship-program-on-social-cohesion-and-resilience-sa-mandaluyong/
+    requested_at: 2026-12-12T19:49:20+08:00
+    attempts: 0
