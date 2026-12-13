@@ -6,6 +6,11 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260714104848/https://mandaluyong.gov.ph/mayor-abalos-issues-order-banning-firecrackers-and-other-pyrotechnic-devices/
+    requested_at: 2026-12-13T17:35:09+08:00
+    attempts: 0
 - id: 8878
   url: https://mandaluyong.gov.ph/mandaluyongs-traditional-gift-giving-shifts-to-ayuda-style-of-distribution-this-year-annual-christmas-gifts-of-mandaluyong-lgu-to-be-sent-directly-to-households-due-to-ongoing-pandemic/
   title: MANDALUYONG’S TRADITIONAL GIFT-GIVING SHIFTS TO “AYUDA-STYLE” OF DISTRIBUTION THIS YEAR  annual christmas gifts of mandaluyong LGU to be sent directly to households due to ongoing pandemic
@@ -13,6 +18,11 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260518161919/https://mandaluyong.gov.ph/mandaluyongs-traditional-gift-giving-shifts-to-ayuda-style-of-distribution-this-year-annual-christmas-gifts-of-mandaluyong-lgu-to-be-sent-directly-to-households-due-to-ongoing-pandemic/
+    requested_at: 2026-12-13T17:35:09+08:00
+    attempts: 0
 - id: 8875
   url: https://mandaluyong.gov.ph/ayuda-ng-pasasalamat-2020/
   title: AYUDA NG PASASALAMAT 2020.
@@ -20,3 +30,8 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260816102538/https://mandaluyong.gov.ph/ayuda-ng-pasasalamat-2020/
+    requested_at: 2026-12-13T17:35:09+08:00
+    attempts: 0

@@ -6,6 +6,11 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260607140133/https://mandaluyong.gov.ph/mandaluyong-is-2019-national-outstanding-volunteer-awardee-lgu-category/
+    requested_at: 2026-12-13T17:35:09+08:00
+    attempts: 0
 - id: 2204
   url: https://mandaluyong.gov.ph/mandaluyong-receives-highest-rating-in-ncr-in-disability-inclusive-governance/
   title: Mandaluyong Receives Highest Rating in NCR in Disability Inclusive Governance
@@ -13,6 +18,11 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260816101528/https://mandaluyong.gov.ph/mandaluyong-receives-highest-rating-in-ncr-in-disability-inclusive-governance/
+    requested_at: 2026-12-13T17:35:09+08:00
+    attempts: 0
 - id: 2199
   url: https://mandaluyong.gov.ph/retiring-city-hall-employee-honored/
   title: Retiring City Hall Employee Honored.
@@ -20,3 +30,8 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260714222724/https://mandaluyong.gov.ph/retiring-city-hall-employee-honored/
+    requested_at: 2026-12-13T17:35:09+08:00
+    attempts: 0
