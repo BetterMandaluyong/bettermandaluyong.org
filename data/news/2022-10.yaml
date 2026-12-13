@@ -6,6 +6,11 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260608211706/https://mandaluyong.gov.ph/mandaluyong-government-set-to-celebrate-undas/
+    requested_at: 2026-12-13T17:35:09+08:00
+    attempts: 0
 - id: 9023
   url: https://mandaluyong.gov.ph/mandaluyong-day-care-kids-get-school-kits-from-qatar/
   title: MANDALUYONG DAY CARE KIDS GET SCHOOL KITS FROM QATAR.
@@ -13,6 +18,11 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260809041957/https://mandaluyong.gov.ph/mandaluyong-day-care-kids-get-school-kits-from-qatar/
+    requested_at: 2026-12-13T17:35:09+08:00
+    attempts: 0
 - id: 9026
   url: https://mandaluyong.gov.ph/mandaluyong-day-care-kids-get-school-supplies-from-qatar/
   title: MANDALUYONG DAY CARE KIDS GET SCHOOL SUPPLIES FROM QATAR
@@ -21,3 +31,8 @@
     - Education
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260714095607/https://mandaluyong.gov.ph/mandaluyong-day-care-kids-get-school-supplies-from-qatar/
+    requested_at: 2026-12-13T17:35:09+08:00
+    attempts: 0

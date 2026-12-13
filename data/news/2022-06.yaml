@@ -6,6 +6,11 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260608204628/https://mandaluyong.gov.ph/mandaluyong-receives-highest-coa-audit-mark-for-year-2021/
+    requested_at: 2026-12-13T17:35:09+08:00
+    attempts: 0
 - id: 8897
   url: https://mandaluyong.gov.ph/booklet-for-solo-parents/
   title: BOOKLET FOR SOLO PARENTS.
@@ -13,6 +18,11 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260607021300/https://mandaluyong.gov.ph/booklet-for-solo-parents/
+    requested_at: 2026-12-13T17:35:09+08:00
+    attempts: 0
 - id: 8892
   url: https://mandaluyong.gov.ph/functional-bags-from-election-tarps/
   title: FUNCTIONAL BAGS FROM ELECTION TARPS
@@ -20,3 +30,8 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260714101953/https://mandaluyong.gov.ph/functional-bags-from-election-tarps/
+    requested_at: 2026-12-13T17:35:09+08:00
+    attempts: 0

@@ -7,6 +7,11 @@
     - COVID-19
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260816110247/https://mandaluyong.gov.ph/mandaluyong-government-sets-up-vax-sites-in-schools/
+    requested_at: 2026-12-13T17:35:09+08:00
+    attempts: 0
 - id: 9001
   url: https://mandaluyong.gov.ph/mandaluyong-city-government-raises-salaries-of-job-order-employees-2/
   title: MANDALUYONG CITY GOVERNMENT RAISES SALARIES OF JOB ORDER EMPLOYEES
@@ -14,6 +19,11 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260607013020/https://mandaluyong.gov.ph/mandaluyong-city-government-raises-salaries-of-job-order-employees-2/
+    requested_at: 2026-12-13T17:35:09+08:00
+    attempts: 0
 - id: 8996
   url: https://mandaluyong.gov.ph/job-order-employees-to-get-10k-salary/
   title: JOB ORDER EMPLOYEES TO GET 10K SALARY.
@@ -21,6 +31,11 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260714214234/https://mandaluyong.gov.ph/job-order-employees-to-get-10k-salary/
+    requested_at: 2026-12-13T17:35:09+08:00
+    attempts: 0
 - id: 8890
   url: https://mandaluyong.gov.ph/mandaluyong-city-government-raises-salaries-of-job-order-employees/
   title: MANDALUYONG CITY GOVERNMENT RAISES SALARIES OF JOB ORDER EMPLOYEES
@@ -28,3 +43,8 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260714222853/https://mandaluyong.gov.ph/mandaluyong-city-government-raises-salaries-of-job-order-employees/
+    requested_at: 2026-12-13T17:35:09+08:00
+    attempts: 0

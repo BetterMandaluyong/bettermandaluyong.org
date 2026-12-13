@@ -6,6 +6,11 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260607081513/https://mandaluyong.gov.ph/mandaluyong-govt-launches-gbest-online-service-for-property-developers/
+    requested_at: 2026-12-13T17:35:09+08:00
+    attempts: 0
 - id: 8870
   url: https://mandaluyong.gov.ph/mandaluyong-city-green-building-self-assessment-tool-gbest-launched/
   title: Mandaluyong City Green Building Self-assessment Tool (GBEST) launched
@@ -13,6 +18,11 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260616002946/https://mandaluyong.gov.ph/mandaluyong-city-green-building-self-assessment-tool-gbest-launched/
+    requested_at: 2026-12-13T17:35:09+08:00
+    attempts: 0
 - id: 8880
   url: https://mandaluyong.gov.ph/mayor-abalos-addresses-commercial-establishments-on-preventive-measures-against-coronavirus/
   title: MAYOR ABALOS ADDRESSES COMMERCIAL ESTABLISHMENTS ON PREVENTIVE MEASURES AGAINST CORONAVIRUS
@@ -21,6 +31,11 @@
     - COVID-19
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260714102226/https://mandaluyong.gov.ph/mayor-abalos-addresses-commercial-establishments-on-preventive-measures-against-coronavirus/
+    requested_at: 2026-12-13T17:35:09+08:00
+    attempts: 0
 - id: 8872
   url: https://mandaluyong.gov.ph/mandaluyong-govt-private-sector-address-2019-ncov/
   title: MANDALUYONG GOV’T, PRIVATE SECTOR ADDRESS 2019 nCoV.

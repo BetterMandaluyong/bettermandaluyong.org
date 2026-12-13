@@ -7,6 +7,11 @@
     - COVID-19
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260616002042/https://mandaluyong.gov.ph/mandaluyong-govt-holds-vaccination-drive-for-transport-groups-at-starmall-edsa-shaw-terminal/
+    requested_at: 2026-12-13T17:35:09+08:00
+    attempts: 0
 - id: 9036
   url: https://mandaluyong.gov.ph/vax-drive-for-transport-group-at-starmall/
   title: VAX DRIVE FOR TRANSPORT GROUP AT STARMALL.
@@ -15,6 +20,11 @@
     - COVID-19
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260615230327/https://mandaluyong.gov.ph/vax-drive-for-transport-group-at-starmall/
+    requested_at: 2026-12-13T17:35:09+08:00
+    attempts: 0
 - id: 9041
   url: https://mandaluyong.gov.ph/mandaluyong-vaccination-drive-resumes-as-typhoon-karding-weakens/
   title: MANDALUYONG VACCINATION DRIVE RESUMES AS TYPHOON KARDING WEAKENS
@@ -22,6 +32,11 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260607141549/https://mandaluyong.gov.ph/mandaluyong-vaccination-drive-resumes-as-typhoon-karding-weakens/
+    requested_at: 2026-12-13T17:35:09+08:00
+    attempts: 0
 - id: 8991
   url: https://mandaluyong.gov.ph/mandaluyong-city-launches-1namayan-barangay-mobile-app/
   title: MANDALUYONG CITY LAUNCHES  1NAMAYAN BARANGAY MOBILE APP
@@ -29,6 +44,11 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260809044406/https://mandaluyong.gov.ph/mandaluyong-city-launches-1namayan-barangay-mobile-app/
+    requested_at: 2026-12-13T17:35:09+08:00
+    attempts: 0
 - id: 8985
   url: https://mandaluyong.gov.ph/first-barangay-mobile-app-launched-in-namayan-mandaluyong-city-digitization-of-basic-barangay-services-made-possible-through-namayan-mobile-app/
   title: First barangay mobile app launched in Namayan, Mandaluyong City. Digitization of basic barangay services made possible through Namayan mobile app
@@ -36,6 +56,11 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260714225904/https://mandaluyong.gov.ph/first-barangay-mobile-app-launched-in-namayan-mandaluyong-city-digitization-of-basic-barangay-services-made-possible-through-namayan-mobile-app/
+    requested_at: 2026-12-13T17:35:09+08:00
+    attempts: 0
 - id: 9012
   url: https://mandaluyong.gov.ph/mandaluyong-city-inks-sisterhood-agreement-with-municipality-of-san-andres-catanduanes/
   title: MANDALUYONG CITY INKS SISTERHOOD AGREEMENT WITH MUNICIPALITY OF SAN ANDRES, CATANDUANES
@@ -44,6 +69,11 @@
     - Culture
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260714213751/https://mandaluyong.gov.ph/mandaluyong-city-inks-sisterhood-agreement-with-municipality-of-san-andres-catanduanes/
+    requested_at: 2026-12-13T17:35:09+08:00
+    attempts: 0
 - id: 9004
   url: https://mandaluyong.gov.ph/signing-of-sisterhood-bet-mandaluyong-and-municipality-of-san-andres-catanduanes/
   title: SIGNING OF SISTERHOOD BET MANDALUYONG AND MUNICIPALITY OF SAN ANDRES, CATANDUANES.
@@ -52,6 +82,11 @@
     - Culture
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260714104433/https://mandaluyong.gov.ph/signing-of-sisterhood-bet-mandaluyong-and-municipality-of-san-andres-catanduanes/
+    requested_at: 2026-12-13T17:35:09+08:00
+    attempts: 0
 - id: 10654
   url: https://mandaluyong.gov.ph/free-medical-care-at-the-chinese-general-hospital-for-pnp-personnel/
   title: FREE MEDICAL CARE AT THE CHINESE GENERAL HOSPITAL FOR PNP PERSONNEL
@@ -59,6 +94,11 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260816102135/https://mandaluyong.gov.ph/free-medical-care-at-the-chinese-general-hospital-for-pnp-personnel/
+    requested_at: 2026-12-13T17:35:09+08:00
+    attempts: 0
 - id: 10435
   url: https://mandaluyong.gov.ph/mandaluyong-government-receives-dangal-ng-selyo-ng-kahusayan-sa-serbisyo-publiko/
   title: MANDALUYONG GOVERNMENT RECEIVES DANGAL NG SELYO NG KAHUSAYAN SA SERBISYO PUBLIKO
@@ -67,6 +107,11 @@
     - Awards
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260816185327/https://mandaluyong.gov.ph/mandaluyong-government-receives-dangal-ng-selyo-ng-kahusayan-sa-serbisyo-publiko/
+    requested_at: 2026-12-13T17:35:09+08:00
+    attempts: 0
 - id: 8887
   url: https://mandaluyong.gov.ph/mandaluyong-bags-dangal-ng-selyo-ng-kahusayan-sa-serbisyo-publiko/
   title: MANDALUYONG BAGS DANGAL NG SELYO NG KAHUSAYAN SA SERBISYO PUBLIKO.
@@ -74,3 +119,8 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260816095941/https://mandaluyong.gov.ph/mandaluyong-bags-dangal-ng-selyo-ng-kahusayan-sa-serbisyo-publiko/
+    requested_at: 2026-12-13T17:35:09+08:00
+    attempts: 0

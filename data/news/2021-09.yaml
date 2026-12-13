@@ -7,3 +7,8 @@
     - Awards
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260712051947/https://mandaluyong.gov.ph/2021-national-exemplar-people-program-of-the-year-ppy-in-public-sector-award/
+    requested_at: 2026-12-13T17:35:09+08:00
+    attempts: 0

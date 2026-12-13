@@ -6,6 +6,11 @@
   categories:
     - COVID-19
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260816105259/https://mandaluyong.gov.ph/pagpulong-sa-mga-mall-administration-representatives-ukol-sa-paghahanda-sa-darating-na-pagbubukas-ng-mga-malls/
+    requested_at: 2026-12-13T17:35:09+08:00
+    attempts: 0
 - id: 3776
   url: https://mandaluyong.gov.ph/bagong-isolation-facilities-para-sa-mga-suspected-at-positive-covid-19-patients-ng-lungsod/
   title: BAGONG ISOLATION FACILITIES PARA SA MGA SUSPECTED AT POSITIVE COVID-19 PATIENTS NG LUNGSOD
@@ -13,6 +18,11 @@
   categories:
     - COVID-19
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260809043019/https://mandaluyong.gov.ph/bagong-isolation-facilities-para-sa-mga-suspected-at-positive-covid-19-patients-ng-lungsod/
+    requested_at: 2026-12-13T17:35:09+08:00
+    attempts: 0
 - id: 3773
   url: https://mandaluyong.gov.ph/pag-spray-ng-disinfectant-sa-mga-lugar-sa-barangay-addition-hills-na-isinailalim-sa-lockdown/
   title: PAG-SPRAY NG DISINFECTANT SA MGA LUGAR SA BARANGAY ADDITION HILLS NA ISINAILALIM SA LOCKDOWN
@@ -20,6 +30,11 @@
   categories:
     - COVID-19
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260412140416/https://mandaluyong.gov.ph/pag-spray-ng-disinfectant-sa-mga-lugar-sa-barangay-addition-hills-na-isinailalim-sa-lockdown/
+    requested_at: 2026-12-13T17:35:09+08:00
+    attempts: 0
 - id: 3769
   url: https://mandaluyong.gov.ph/mayora-menchie-abalos-nagpasalamat-sa-donations-mula-sa-abs-cbn/
   title: MAYORA MENCHIE ABALOS NAGPASALAMAT SA DONATIONS MULA SA ABS-CBN
@@ -27,6 +42,11 @@
   categories:
     - COVID-19
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260511081751/https://mandaluyong.gov.ph/mayora-menchie-abalos-nagpasalamat-sa-donations-mula-sa-abs-cbn/
+    requested_at: 2026-12-13T17:35:09+08:00
+    attempts: 0
 - id: 3764
   url: https://mandaluyong.gov.ph/total-lockdown-sa-welfareville-barangay-addition-hills/
   title: TOTAL LOCKDOWN SA WELFAREVILLE, BARANGAY ADDITION HILLS
@@ -34,3 +54,8 @@
   categories:
     - COVID-19
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260816094442/https://mandaluyong.gov.ph/total-lockdown-sa-welfareville-barangay-addition-hills/
+    requested_at: 2026-12-13T17:35:09+08:00
+    attempts: 0
