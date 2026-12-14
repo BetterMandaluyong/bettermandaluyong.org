@@ -43,3 +43,8 @@
   categories:
     - COVID-19
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260607135317/https://mandaluyong.gov.ph/mandaluyong-govt-private-sector-address-2019-ncov/
+    requested_at: 2026-12-14T17:57:09+08:00
+    attempts: 0

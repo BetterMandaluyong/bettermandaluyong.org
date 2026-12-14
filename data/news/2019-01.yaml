@@ -6,6 +6,11 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260607143333/https://mandaluyong.gov.ph/drainage-and-street-improvements-2/
+    requested_at: 2026-12-14T17:57:09+08:00
+    attempts: 0
 - id: 8052
   url: https://mandaluyong.gov.ph/road-improvement/
   title: ROAD IMPROVEMENT
