@@ -6,6 +6,11 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260607020445/https://mandaluyong.gov.ph/mandaluyong-honors-centenarians/
+    requested_at: 2026-12-14T17:57:09+08:00
+    attempts: 0
 - id: 7965
   url: https://mandaluyong.gov.ph/city-scholarship-program-produces-4-more-engineers/
   title: CITY SCHOLARSHIP PROGRAM PRODUCES 4 MORE ENGINEERS
@@ -13,6 +18,11 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260420005406/https://mandaluyong.gov.ph/city-scholarship-program-produces-4-more-engineers/
+    requested_at: 2026-12-14T17:57:09+08:00
+    attempts: 0
 - id: 8040
   url: https://mandaluyong.gov.ph/batang-mandaleno-sports-medalists/
   title: BATANG MANDALEÑO SPORTS MEDALISTS
@@ -20,6 +30,11 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260607144802/https://mandaluyong.gov.ph/batang-mandaleno-sports-medalists/
+    requested_at: 2026-12-14T17:57:09+08:00
+    attempts: 0
 - id: 7933
   url: https://mandaluyong.gov.ph/early-balik-eskwela-treat/
   title: EARLY BALIK ESKWELA TREAT
@@ -27,6 +42,11 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260816100830/https://mandaluyong.gov.ph/early-balik-eskwela-treat/
+    requested_at: 2026-12-14T17:57:09+08:00
+    attempts: 0
 - id: 8090
   url: https://mandaluyong.gov.ph/mandaluyong-still-for-mayor-menchie/
   title: MANDALUYONG STILL FOR MAYOR MENCHIE
@@ -34,3 +54,8 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260816193529/https://mandaluyong.gov.ph/mandaluyong-still-for-mayor-menchie/
+    requested_at: 2026-12-14T17:57:09+08:00
+    attempts: 0

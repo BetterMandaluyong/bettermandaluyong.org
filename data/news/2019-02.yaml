@@ -6,6 +6,11 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260518162659/https://mandaluyong.gov.ph/drainage-and-street-improvements/
+    requested_at: 2026-12-14T17:57:09+08:00
+    attempts: 0
 - id: 8094
   url: https://mandaluyong.gov.ph/ulirang-mandaleno-awardees/
   title: ULIRANG MANDALEÑO AWARDEES
@@ -13,6 +18,11 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260712154215/https://mandaluyong.gov.ph/ulirang-mandaleno-awardees/
+    requested_at: 2026-12-14T17:57:09+08:00
+    attempts: 0
 - id: 7973
   url: https://mandaluyong.gov.ph/school-covered-walkway/
   title: SCHOOL COVERED WALKWAY
@@ -20,6 +30,11 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260816104824/https://mandaluyong.gov.ph/school-covered-walkway/
+    requested_at: 2026-12-14T17:57:09+08:00
+    attempts: 0
 - id: 8098
   url: https://mandaluyong.gov.ph/2019-tiger-citys-top-ten-tax-payers/
   title: 2019 TIGER CITY’S TOP TEN TAX PAYERS
@@ -27,6 +42,11 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260512162554/https://mandaluyong.gov.ph/2019-tiger-citys-top-ten-tax-payers/
+    requested_at: 2026-12-14T17:57:09+08:00
+    attempts: 0
 - id: 8005
   url: https://mandaluyong.gov.ph/mandaluyong-tops-other-provinces-cities-and-municipalities-in-fiscal-transparency/
   title: Mandaluyong tops other provinces, cities, and municipalities in fiscal transparency
@@ -34,6 +54,11 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260615231456/https://mandaluyong.gov.ph/mandaluyong-tops-other-provinces-cities-and-municipalities-in-fiscal-transparency/
+    requested_at: 2026-12-14T17:57:09+08:00
+    attempts: 0
 - id: 7925
   url: https://mandaluyong.gov.ph/cityhood-initiators-honored/
   title: CITYHOOD INITIATORS HONORED
@@ -41,6 +66,11 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260511091253/https://mandaluyong.gov.ph/cityhood-initiators-honored/
+    requested_at: 2026-12-14T17:57:09+08:00
+    attempts: 0
 - id: 7937
   url: https://mandaluyong.gov.ph/annual-bantay-bayan-night/
   title: ANNUAL BANTAY BAYAN NIGHT
@@ -48,6 +78,11 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260712061623/https://mandaluyong.gov.ph/annual-bantay-bayan-night/
+    requested_at: 2026-12-14T17:57:09+08:00
+    attempts: 0
 - id: 7945
   url: https://mandaluyong.gov.ph/bilbiling-mandaluyong-2019/
   title: BILBILING MANDALUYONG 2019
@@ -55,6 +90,11 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260714093619/https://mandaluyong.gov.ph/bilbiling-mandaluyong-2019/
+    requested_at: 2026-12-14T17:57:09+08:00
+    attempts: 0
 - id: 8032
   url: https://mandaluyong.gov.ph/miss-mandaluyong-2019/
   title: MISS MANDALUYONG 2019
@@ -62,6 +102,11 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260512153900/https://mandaluyong.gov.ph/miss-mandaluyong-2019/
+    requested_at: 2026-12-14T17:57:09+08:00
+    attempts: 0
 - id: 8077
   url: https://mandaluyong.gov.ph/environment-friendly-transport-for-mandaluyong/
   title: ENVIRONMENT-FRIENDLY TRANSPORT FOR MANDALUYONG
@@ -69,3 +114,8 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260712062226/https://mandaluyong.gov.ph/environment-friendly-transport-for-mandaluyong/
+    requested_at: 2026-12-14T17:57:09+08:00
+    attempts: 0

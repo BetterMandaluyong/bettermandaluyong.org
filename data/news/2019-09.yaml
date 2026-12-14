@@ -6,6 +6,11 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260616001041/https://mandaluyong.gov.ph/mandaleno-thats-my-boy-winner-honored/
+    requested_at: 2026-12-14T17:57:09+08:00
+    attempts: 0
 - id: 7997
   url: https://mandaluyong.gov.ph/young-scout-achievers-honored-at-girl-scouts-week/
   title: YOUNG SCOUT ACHIEVERS HONORED AT GIRL SCOUTS WEEK
@@ -13,6 +18,11 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260714104759/https://mandaluyong.gov.ph/young-scout-achievers-honored-at-girl-scouts-week/
+    requested_at: 2026-12-14T17:57:09+08:00
+    attempts: 0
 - id: 7949
   url: https://mandaluyong.gov.ph/mandaluyong-aspiring-for-zero-criminality-for-the-city-mandaleno-displinado-gawa-hindi-salita/
   title: MANDALUYONG ASPIRING FOR  ZERO CRIMINALITY FOR THE CITY “MANDALEÑO DISPLINADO…GAWA HINDI SALITA”
@@ -20,6 +30,11 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260607142906/https://mandaluyong.gov.ph/mandaluyong-aspiring-for-zero-criminality-for-the-city-mandaleno-displinado-gawa-hindi-salita/
+    requested_at: 2026-12-14T17:57:09+08:00
+    attempts: 0
 - id: 8019
   url: https://mandaluyong.gov.ph/mandaluyong-senior-citizens-get-livelihood-support/
   title: MANDALUYONG SENIOR CITIZENS GET LIVELIHOOD SUPPORT
@@ -27,6 +42,11 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260714104316/https://mandaluyong.gov.ph/mandaluyong-senior-citizens-get-livelihood-support/
+    requested_at: 2026-12-14T17:57:09+08:00
+    attempts: 0
 - id: 8015
   url: https://mandaluyong.gov.ph/barangay-kagawad-and-kagawad-organizations-oathtaking/
   title: BARANGAY KAGAWAD AND KAGAWAD ORGANIZATIONS OATHTAKING
@@ -34,6 +54,11 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260512061501/https://mandaluyong.gov.ph/barangay-kagawad-and-kagawad-organizations-oathtaking/
+    requested_at: 2026-12-14T17:57:09+08:00
+    attempts: 0
 - id: 7941
   url: https://mandaluyong.gov.ph/batang-pinoy-medalists/
   title: BATANG PINOY MEDALISTS
@@ -41,6 +66,11 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260607131821/https://mandaluyong.gov.ph/batang-pinoy-medalists/
+    requested_at: 2026-12-14T17:57:09+08:00
+    attempts: 0
 - id: 8023
   url: https://mandaluyong.gov.ph/fight-obesity-live-healthy/
   title: FIGHT OBESITY, LIVE HEALTHY
@@ -48,6 +78,11 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260607014653/https://mandaluyong.gov.ph/fight-obesity-live-healthy/
+    requested_at: 2026-12-14T17:57:09+08:00
+    attempts: 0
 - id: 7977
   url: https://mandaluyong.gov.ph/mandaleno-is-international-dart-champ/
   title: MANDALEÑO IS INTERNATIONAL DART CHAMP
@@ -55,6 +90,11 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260714102655/https://mandaluyong.gov.ph/mandaleno-is-international-dart-champ/
+    requested_at: 2026-12-14T17:57:09+08:00
+    attempts: 0
 - id: 8036
   url: https://mandaluyong.gov.ph/mandaluyong-bet-to-compete-in-miss-philippines/
   title: MANDALUYONG BET TO COMPETE IN MISS PHILIPPINES
@@ -62,6 +102,11 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260616002914/https://mandaluyong.gov.ph/mandaluyong-bet-to-compete-in-miss-philippines/
+    requested_at: 2026-12-14T17:57:09+08:00
+    attempts: 0
 - id: 8011
   url: https://mandaluyong.gov.ph/tesda-honors-mandaluyong-city-with-kabalikat-award/
   title: TESDA HONORS MANDALUYONG CITY WITH KABALIKAT AWARD
@@ -69,6 +114,11 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260714223021/https://mandaluyong.gov.ph/tesda-honors-mandaluyong-city-with-kabalikat-award/
+    requested_at: 2026-12-14T17:57:09+08:00
+    attempts: 0
 - id: 8007
   url: https://mandaluyong.gov.ph/mandaluyong-bags-national-kabalikat-award-2019-from-tesda/
   title: MANDALUYONG BAGS NATIONAL KABALIKAT AWARD 2019 FROM TESDA
@@ -76,6 +126,11 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260712153935/https://mandaluyong.gov.ph/mandaluyong-bags-national-kabalikat-award-2019-from-tesda/
+    requested_at: 2026-12-14T17:57:09+08:00
+    attempts: 0
 - id: 8028
   url: https://mandaluyong.gov.ph/mandaluyongs-pride-first-female-police-general/
   title: "MANDALUYONG’S PRIDE: FIRST FEMALE POLICE GENERAL"
@@ -83,6 +138,11 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260714213931/https://mandaluyong.gov.ph/mandaluyongs-pride-first-female-police-general/
+    requested_at: 2026-12-14T17:57:09+08:00
+    attempts: 0
 - id: 7969
   url: https://mandaluyong.gov.ph/councilors-week-2019/
   title: COUNCILORS’ WEEK 2019
@@ -90,6 +150,11 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260816190942/https://mandaluyong.gov.ph/councilors-week-2019/
+    requested_at: 2026-12-14T17:57:09+08:00
+    attempts: 0
 - id: 8060
   url: https://mandaluyong.gov.ph/ikatlong-selyo-ng-kahusayan-iginawad-sa-mandaluyong/
   title: IKATLONG SELYO NG KAHUSAYAN IGINAWAD SA MANDALUYONG
@@ -97,6 +162,11 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260816101143/https://mandaluyong.gov.ph/ikatlong-selyo-ng-kahusayan-iginawad-sa-mandaluyong/
+    requested_at: 2026-12-14T17:57:09+08:00
+    attempts: 0
 - id: 8064
   url: https://mandaluyong.gov.ph/kwf-seal-of-excellence-awarded-to-mandaluyong-city/
   title: KWF SEAL OF EXCELLENCE AWARDED TO MANDALUYONG CITY
@@ -104,3 +174,8 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260616001801/https://mandaluyong.gov.ph/kwf-seal-of-excellence-awarded-to-mandaluyong-city/
+    requested_at: 2026-12-14T17:57:09+08:00
+    attempts: 0

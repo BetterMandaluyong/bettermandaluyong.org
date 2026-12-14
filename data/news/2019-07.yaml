@@ -6,6 +6,11 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260712052236/https://mandaluyong.gov.ph/mandaluyong-honors-centenarian/
+    requested_at: 2026-12-14T17:57:09+08:00
+    attempts: 0
 - id: 7957
   url: https://mandaluyong.gov.ph/mandaluyong-honors-centenarians-2/
   title: MANDALUYONG HONORS CENTENARIANS
@@ -13,6 +18,11 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260810225429/https://mandaluyong.gov.ph/mandaluyong-honors-centenarians-2/
+    requested_at: 2026-12-14T17:57:09+08:00
+    attempts: 0
 - id: 7993
   url: https://mandaluyong.gov.ph/food-processing-training-graduates/
   title: Food processing training graduates
@@ -20,6 +30,11 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260512152103/https://mandaluyong.gov.ph/food-processing-training-graduates/
+    requested_at: 2026-12-14T17:57:09+08:00
+    attempts: 0
 - id: 8001
   url: https://mandaluyong.gov.ph/ndrm-launch-national-disaster-resilience-month/
   title: NDRM launch National Disaster Resilience Month
@@ -27,3 +42,8 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260607144046/https://mandaluyong.gov.ph/ndrm-launch-national-disaster-resilience-month/
+    requested_at: 2026-12-14T17:57:09+08:00
+    attempts: 0
