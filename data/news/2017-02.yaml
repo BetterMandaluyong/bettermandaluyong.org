@@ -6,6 +6,11 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260714095539/https://mandaluyong.gov.ph/2017-ulirang-mandaleno-awards/
+    requested_at: 2026-12-15T23:59:38+08:00
+    attempts: 0
 - id: 8233
   url: https://mandaluyong.gov.ph/plus-size-beauties-of-mandaluyong-city/
   title: PLUS-SIZE BEAUTIES OF MANDALUYONG CITY.
@@ -13,6 +18,11 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260712051047/https://mandaluyong.gov.ph/plus-size-beauties-of-mandaluyong-city/
+    requested_at: 2026-12-15T23:59:38+08:00
+    attempts: 0
 - id: 8269
   url: https://mandaluyong.gov.ph/tiger-citys-top-10-taxpayers-2/
   title: TIGER CITY’S TOP 10 TAXPAYERS
