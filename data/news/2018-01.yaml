@@ -6,6 +6,11 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260607072713/https://mandaluyong.gov.ph/gabi-ng-pasasalamat-bantay-bayan-night/
+    requested_at: 2026-12-15T23:59:38+08:00
+    attempts: 0
 - id: 8102
   url: https://mandaluyong.gov.ph/ninos-de-mandalenos/
   title: NIÑOS DE MANDALEÑOS
@@ -13,6 +18,11 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260607084249/https://mandaluyong.gov.ph/ninos-de-mandalenos/
+    requested_at: 2026-12-15T23:59:38+08:00
+    attempts: 0
 - id: 8148
   url: https://mandaluyong.gov.ph/liberation-fun-run/
   title: LIBERATION FUN RUN
@@ -20,6 +30,11 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260809042233/https://mandaluyong.gov.ph/liberation-fun-run/
+    requested_at: 2026-12-15T23:59:38+08:00
+    attempts: 0
 - id: 8164
   url: https://mandaluyong.gov.ph/mega-job-fair/
   title: MEGA JOB FAIR
@@ -27,6 +42,11 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260607082618/https://mandaluyong.gov.ph/mega-job-fair/
+    requested_at: 2026-12-15T23:59:38+08:00
+    attempts: 0
 - id: 8130
   url: https://mandaluyong.gov.ph/dugong-mandaleno-award/
   title: DUGONG MANDALEÑO AWARD
@@ -34,6 +54,11 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260607143247/https://mandaluyong.gov.ph/dugong-mandaleno-award/
+    requested_at: 2026-12-15T23:59:38+08:00
+    attempts: 0
 - id: 8152
   url: https://mandaluyong.gov.ph/liberation-day-trade-fair/
   title: LIBERATION DAY TRADE FAIR
@@ -41,3 +66,8 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260511093113/https://mandaluyong.gov.ph/liberation-day-trade-fair/
+    requested_at: 2026-12-15T23:59:38+08:00
+    attempts: 0

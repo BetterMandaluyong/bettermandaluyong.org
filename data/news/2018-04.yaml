@@ -6,6 +6,11 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260607140622/https://mandaluyong.gov.ph/honoring-veterans/
+    requested_at: 2026-12-15T23:59:38+08:00
+    attempts: 0
 - id: 8194
   url: https://mandaluyong.gov.ph/honoring-veterans-2/
   title: HONORING VETERANS
@@ -13,6 +18,11 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260712060530/https://mandaluyong.gov.ph/honoring-veterans-2/
+    requested_at: 2026-12-15T23:59:38+08:00
+    attempts: 0
 - id: 8177
   url: https://mandaluyong.gov.ph/visitor-from-taiwan/
   title: VISITOR FROM TAIWAN
@@ -20,6 +30,11 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260809040857/https://mandaluyong.gov.ph/visitor-from-taiwan/
+    requested_at: 2026-12-15T23:59:38+08:00
+    attempts: 0
 - id: 8160
   url: https://mandaluyong.gov.ph/math-achievers/
   title: MATH ACHIEVERS
@@ -27,3 +42,8 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260816101726/https://mandaluyong.gov.ph/math-achievers/
+    requested_at: 2026-12-15T23:59:38+08:00
+    attempts: 0
