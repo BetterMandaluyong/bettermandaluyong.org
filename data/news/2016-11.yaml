@@ -6,6 +6,11 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260810223133/https://mandaluyong.gov.ph/mandaluyong-commits-to-dilgs-masa-masid/
+    requested_at: 2026-12-16T17:46:29+08:00
+    attempts: 0
 - id: 8373
   url: https://mandaluyong.gov.ph/mandaluyong-milk-letting-program/
   title: Mandaluyong Milk-letting Program
@@ -13,3 +18,8 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260608202514/https://mandaluyong.gov.ph/mandaluyong-milk-letting-program/
+    requested_at: 2026-12-16T17:46:29+08:00
+    attempts: 0
