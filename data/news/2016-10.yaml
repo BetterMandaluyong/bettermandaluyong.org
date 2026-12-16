@@ -6,6 +6,11 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260512061113/https://mandaluyong.gov.ph/mandaluyong-city-columbarium-phase-2-now-open/
+    requested_at: 2026-12-16T17:46:29+08:00
+    attempts: 0
 - id: 8385
   url: https://mandaluyong.gov.ph/mandaluyong-sglg-awardee/
   title: MANDALUYONG, SGLG AWARDEE
@@ -13,6 +18,11 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260714225718/https://mandaluyong.gov.ph/mandaluyong-sglg-awardee/
+    requested_at: 2026-12-16T17:46:29+08:00
+    attempts: 0
 - id: 8349
   url: https://mandaluyong.gov.ph/abalos-leads-seminar-on-drug-surrenderers/
   title: Abalos leads seminar on drug surrenderers
@@ -20,3 +30,8 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260714092857/https://mandaluyong.gov.ph/abalos-leads-seminar-on-drug-surrenderers/
+    requested_at: 2026-12-16T17:46:29+08:00
+    attempts: 0

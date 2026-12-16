@@ -6,6 +6,11 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260816192427/https://mandaluyong.gov.ph/mandaluyong-is-k-to-12-ready/
+    requested_at: 2026-12-16T17:46:29+08:00
+    attempts: 0
 - id: 8352
   url: https://mandaluyong.gov.ph/mayor-menchie-abalos-receives-the-seal-of-excellence-award-from-eastern-police-district/
   title: Mayor Menchie Abalos receives the Seal of Excellence award from Eastern Police District
@@ -13,6 +18,11 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260512065428/https://mandaluyong.gov.ph/mayor-menchie-abalos-receives-the-seal-of-excellence-award-from-eastern-police-district/
+    requested_at: 2026-12-16T17:46:29+08:00
+    attempts: 0
 - id: 8333
   url: https://mandaluyong.gov.ph/mandaluyong-is-k-to-12-ready-2/
   title: MANDALUYONG IS K TO 12 READY
@@ -20,6 +30,11 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260607141237/https://mandaluyong.gov.ph/mandaluyong-is-k-to-12-ready-2/
+    requested_at: 2026-12-16T17:46:29+08:00
+    attempts: 0
 - id: 8345
   url: https://mandaluyong.gov.ph/mandaluyong-is-k-to-12-ready-3/
   title: MANDALUYONG IS K TO 12 READY
@@ -27,6 +42,11 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260714102748/https://mandaluyong.gov.ph/mandaluyong-is-k-to-12-ready-3/
+    requested_at: 2026-12-16T17:46:29+08:00
+    attempts: 0
 - id: 8337
   url: https://mandaluyong.gov.ph/mandaluyong-intensifies-campaign-against-illegal-drugs/
   title: MANDALUYONG INTENSIFIES CAMPAIGN AGAINST ILLEGAL DRUGS
@@ -34,3 +54,8 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260514133012/https://mandaluyong.gov.ph/mandaluyong-intensifies-campaign-against-illegal-drugs/
+    requested_at: 2026-12-16T17:46:29+08:00
+    attempts: 0
