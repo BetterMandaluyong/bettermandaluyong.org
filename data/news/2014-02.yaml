@@ -6,6 +6,11 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260607013518/https://mandaluyong.gov.ph/ulirang-mandaleno-awardees-4/
+    requested_at: 2026-12-17T10:13:46+08:00
+    attempts: 0
 - id: 8932
   url: https://mandaluyong.gov.ph/tiger-citys-top-10-taxpayers-5/
   title: TIGER CITY’S TOP 10 TAXPAYERS
@@ -13,6 +18,11 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260816101703/https://mandaluyong.gov.ph/tiger-citys-top-10-taxpayers-5/
+    requested_at: 2026-12-17T10:13:46+08:00
+    attempts: 0
 - id: 8855
   url: https://mandaluyong.gov.ph/coronation-night-for-miss-mandaluyong-and-bilbiling-beautiesslated-in-mandaluyong-on-feb-1-2/
   title: Coronation Night for Miss Mandaluyong and Bilbiling Beautiesslated in Mandaluyong on Feb. 1 & 2
@@ -20,3 +30,8 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260816191943/https://mandaluyong.gov.ph/coronation-night-for-miss-mandaluyong-and-bilbiling-beautiesslated-in-mandaluyong-on-feb-1-2/
+    requested_at: 2026-12-17T10:13:46+08:00
+    attempts: 0

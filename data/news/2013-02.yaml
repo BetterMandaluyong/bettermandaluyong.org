@@ -6,6 +6,11 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260512152225/https://mandaluyong.gov.ph/tiger-citys-top-10-taxpayers-4/
+    requested_at: 2026-12-17T10:13:46+08:00
+    attempts: 0
 - id: 8765
   url: https://mandaluyong.gov.ph/palarong-panrehiyon-in-full-swing-in-mandaluyong/
   title: Palarong Panrehiyon in full swing in Mandaluyong
@@ -13,6 +18,11 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260712152419/https://mandaluyong.gov.ph/palarong-panrehiyon-in-full-swing-in-mandaluyong/
+    requested_at: 2026-12-17T10:13:46+08:00
+    attempts: 0
 - id: 8755
   url: https://mandaluyong.gov.ph/newly-inaugurated-manpower/
   title: NEWLY INAUGURATED MANPOWER
@@ -20,6 +30,11 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260816104313/https://mandaluyong.gov.ph/newly-inaugurated-manpower/
+    requested_at: 2026-12-17T10:13:46+08:00
+    attempts: 0
 - id: 8777
   url: https://mandaluyong.gov.ph/ulirang-mandaleno-awardees-3/
   title: ULIRANG MANDALEÑO AWARDEES
@@ -27,6 +42,11 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260712051410/https://mandaluyong.gov.ph/ulirang-mandaleno-awardees-3/
+    requested_at: 2026-12-17T10:13:46+08:00
+    attempts: 0
 - id: 8798
   url: https://mandaluyong.gov.ph/newly-renovated-barangay-hall-inaugurated/
   title: NEWLY RENOVATED BARANGAY HALL INAUGURATED
@@ -34,6 +54,11 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260809040628/https://mandaluyong.gov.ph/newly-renovated-barangay-hall-inaugurated/
+    requested_at: 2026-12-17T10:13:46+08:00
+    attempts: 0
 - id: 8806
   url: https://mandaluyong.gov.ph/youth-development-center-inaugurated/
   title: YOUTH DEVELOPMENT CENTER INAUGURATED
@@ -41,6 +66,11 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260607143810/https://mandaluyong.gov.ph/youth-development-center-inaugurated/
+    requested_at: 2026-12-17T10:13:46+08:00
+    attempts: 0
 - id: 8802
   url: https://mandaluyong.gov.ph/sports-complex-inaugurated/
   title: SPORTS COMPLEX INAUGURATED
