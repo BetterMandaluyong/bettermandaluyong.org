@@ -6,6 +6,11 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260511095300/https://mandaluyong.gov.ph/global-development-debate/
+    requested_at: 2026-12-18T09:24:29+08:00
+    attempts: 0
 - id: 8749
   url: https://mandaluyong.gov.ph/ulirang-mandaleno-awardees-2/
   title: ULIRANG MANDALEÑO AWARDEES
@@ -13,6 +18,11 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260712063219/https://mandaluyong.gov.ph/ulirang-mandaleno-awardees-2/
+    requested_at: 2026-12-18T09:24:29+08:00
+    attempts: 0
 - id: 8741
   url: https://mandaluyong.gov.ph/mandaluyongs-top-ten-taxpayers-2012/
   title: MANDALUYONG’S TOP TEN TAXPAYERS 2012
@@ -20,6 +30,11 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260607072347/https://mandaluyong.gov.ph/mandaluyongs-top-ten-taxpayers-2012/
+    requested_at: 2026-12-18T09:24:29+08:00
+    attempts: 0
 - id: 8627
   url: https://mandaluyong.gov.ph/2-storey-day-care-center-multi-purpose-hall-in-mandaluyong-inaugurated/
   title: 2-STOREY DAY CARE CENTER & MULTI-PURPOSE HALL IN MANDALUYONG INAUGURATED
@@ -27,6 +42,11 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260607024343/https://mandaluyong.gov.ph/2-storey-day-care-center-multi-purpose-hall-in-mandaluyong-inaugurated/
+    requested_at: 2026-12-18T09:24:29+08:00
+    attempts: 0
 - id: 8695
   url: https://mandaluyong.gov.ph/new-road-opens-at-fabella/
   title: NEW ROAD OPENS AT FABELLA
@@ -34,6 +54,11 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260712052751/https://mandaluyong.gov.ph/new-road-opens-at-fabella/
+    requested_at: 2026-12-18T09:24:29+08:00
+    attempts: 0
 - id: 8712
   url: https://mandaluyong.gov.ph/mandaluyong-new-public-market-opens/
   title: MANDALUYONG NEW PUBLIC MARKET OPENS
@@ -41,6 +66,11 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260607011041/https://mandaluyong.gov.ph/mandaluyong-new-public-market-opens/
+    requested_at: 2026-12-18T09:24:29+08:00
+    attempts: 0
 - id: 8693
   url: https://mandaluyong.gov.ph/34-bets-vie-for-miss-mandaluyong-2012-tilt-over-p-1m-prize-at-stake-for-winners/
   title: 34 BETS VIE FOR MISS MANDALUYONG 2012 TILT; OVER P 1M PRIZE AT STAKE FOR WINNERS
@@ -48,3 +78,8 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260810224055/https://mandaluyong.gov.ph/34-bets-vie-for-miss-mandaluyong-2012-tilt-over-p-1m-prize-at-stake-for-winners/
+    requested_at: 2026-12-18T09:24:29+08:00
+    attempts: 0

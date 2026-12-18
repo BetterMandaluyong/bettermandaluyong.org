@@ -78,6 +78,11 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260816105826/https://mandaluyong.gov.ph/sports-complex-inaugurated/
+    requested_at: 2026-12-18T09:24:29+08:00
+    attempts: 0
 - id: 8794
   url: https://mandaluyong.gov.ph/multi-purpose-building-inaugurated/
   title: MULTI-PURPOSE BUILDING INAUGURATED
@@ -85,6 +90,11 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260712051514/https://mandaluyong.gov.ph/multi-purpose-building-inaugurated/
+    requested_at: 2026-12-18T09:24:29+08:00
+    attempts: 0
 - id: 8789
   url: https://mandaluyong.gov.ph/multi-purpose-building-with-basketball-court-inaugurated-2/
   title: MULTI-PURPOSE BUILDING WITH BASKETBALL COURT INAUGURATED
@@ -92,6 +102,11 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260714093222/https://mandaluyong.gov.ph/multi-purpose-building-with-basketball-court-inaugurated-2/
+    requested_at: 2026-12-18T09:24:29+08:00
+    attempts: 0
 - id: 8761
   url: https://mandaluyong.gov.ph/bilbiling-mandaluyong-2013/
   title: BILBILING MANDALUYONG 2013
@@ -99,3 +114,8 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260712062705/https://mandaluyong.gov.ph/bilbiling-mandaluyong-2013/
+    requested_at: 2026-12-18T09:24:29+08:00
+    attempts: 0

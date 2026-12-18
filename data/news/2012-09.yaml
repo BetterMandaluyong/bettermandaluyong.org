@@ -6,6 +6,11 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260615233608/https://mandaluyong.gov.ph/memorandum-of-agreement/
+    requested_at: 2026-12-18T09:24:29+08:00
+    attempts: 0
 - id: 8667
   url: https://mandaluyong.gov.ph/mandaluyongs-two-timer-awardee-of-green-banner/
   title: MANDALUYONG’S TWO-TIMER AWARDEE OF GREEN BANNER
@@ -13,3 +18,8 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260714214040/https://mandaluyong.gov.ph/mandaluyongs-two-timer-awardee-of-green-banner/
+    requested_at: 2026-12-18T09:24:29+08:00
+    attempts: 0
