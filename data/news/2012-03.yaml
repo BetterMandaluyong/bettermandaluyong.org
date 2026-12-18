@@ -6,3 +6,8 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260809050505/https://mandaluyong.gov.ph/inaugural-blessing-2/
+    requested_at: 2026-12-18T09:24:29+08:00
+    attempts: 0

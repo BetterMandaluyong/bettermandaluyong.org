@@ -6,6 +6,11 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260712063030/https://mandaluyong.gov.ph/multi-purpose-building-with-playground-inaugurated/
+    requested_at: 2026-12-18T09:24:29+08:00
+    attempts: 0
 - id: 8759
   url: https://mandaluyong.gov.ph/mandaluyong-lines-up-16-day-activities-for-liberation-and-cityhood-celebration/
   title: Mandaluyong lines-up 16-day activities for Liberation and Cityhood celebration
@@ -13,3 +18,8 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260616002257/https://mandaluyong.gov.ph/mandaluyong-lines-up-16-day-activities-for-liberation-and-cityhood-celebration/
+    requested_at: 2026-12-18T09:24:29+08:00
+    attempts: 0

@@ -6,6 +6,11 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260714225843/https://mandaluyong.gov.ph/sapatos-sa-musmos/
+    requested_at: 2026-12-18T09:24:29+08:00
+    attempts: 0
 - id: 8648
   url: https://mandaluyong.gov.ph/mandaluyong-dengue-warrior-brigades/
   title: Mandaluyong Dengue Warrior Brigades
@@ -13,6 +18,11 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260616002150/https://mandaluyong.gov.ph/mandaluyong-dengue-warrior-brigades/
+    requested_at: 2026-12-18T09:24:29+08:00
+    attempts: 0
 - id: 8644
   url: https://mandaluyong.gov.ph/mandaluyong-collegiate-scholarship-memorandum-of-agreement-renewed/
   title: MANDALUYONG COLLEGIATE SCHOLARSHIP  MEMORANDUM OF AGREEMENT RENEWED.
@@ -20,3 +30,8 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260810234636/https://mandaluyong.gov.ph/mandaluyong-collegiate-scholarship-memorandum-of-agreement-renewed/
+    requested_at: 2026-12-18T09:24:29+08:00
+    attempts: 0

@@ -6,6 +6,11 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260712053629/https://mandaluyong.gov.ph/manda-mayor-eyes-rtu-as-home-of-planned-college-for-deaf-mutes/
+    requested_at: 2026-12-18T09:24:29+08:00
+    attempts: 0
 - id: 8708
   url: https://mandaluyong.gov.ph/mandaluyong-philippine-table-tennis-academy-medalists/
   title: MANDALUYONG-PHILIPPINE TABLE TENNIS ACADEMY MEDALISTS
@@ -13,6 +18,11 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260607082350/https://mandaluyong.gov.ph/mandaluyong-philippine-table-tennis-academy-medalists/
+    requested_at: 2026-12-18T09:24:29+08:00
+    attempts: 0
 - id: 8679
   url: https://mandaluyong.gov.ph/mandaluyong-city-employees-to-get-their-13th-month-pay-on-friday/
   title: Mandaluyong City employees to get their 13th month pay on Friday
@@ -20,6 +30,11 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260607140929/https://mandaluyong.gov.ph/mandaluyong-city-employees-to-get-their-13th-month-pay-on-friday/
+    requested_at: 2026-12-18T09:24:29+08:00
+    attempts: 0
 - id: 8700
   url: https://mandaluyong.gov.ph/media-invitation/
   title: MEDIA INVITATION
@@ -27,3 +42,8 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260712054715/https://mandaluyong.gov.ph/media-invitation/
+    requested_at: 2026-12-18T09:24:29+08:00
+    attempts: 0
