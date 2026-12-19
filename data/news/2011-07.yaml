@@ -6,6 +6,11 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260410120325/https://mandaluyong.gov.ph/civility-star-award/
+    requested_at: 2026-12-19T09:10:55+08:00
+    attempts: 0
 - id: 8615
   url: https://mandaluyong.gov.ph/mandaluyong-tiger-command-and-control-center-inaugurated/
   title: MANDALUYONG TIGER COMMAND AND CONTROL CENTER INAUGURATED
@@ -13,6 +18,11 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260714225950/https://mandaluyong.gov.ph/mandaluyong-tiger-command-and-control-center-inaugurated/
+    requested_at: 2026-12-19T09:10:55+08:00
+    attempts: 0
 - id: 8550
   url: https://mandaluyong.gov.ph/mandaluyong-city-funeral-service-building-inaugurated/
   title: MANDALUYONG CITY FUNERAL SERVICE BUILDING INAUGURATED
@@ -20,6 +30,11 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260809042351/https://mandaluyong.gov.ph/mandaluyong-city-funeral-service-building-inaugurated/
+    requested_at: 2026-12-19T09:10:55+08:00
+    attempts: 0
 - id: 8533
   url: https://mandaluyong.gov.ph/mandaluyong-anti-drug-billiard-tournament-open/
   title: MANDALUYONG ANTI-DRUG BILLIARD TOURNAMENT OPEN
@@ -27,6 +42,11 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260607084312/https://mandaluyong.gov.ph/mandaluyong-anti-drug-billiard-tournament-open/
+    requested_at: 2026-12-19T09:10:55+08:00
+    attempts: 0
 - id: 8607
   url: https://mandaluyong.gov.ph/mandaluyong-collegiate-scholarship-memorandum-of-agreement/
   title: MANDALUYONG COLLEGIATE SCHOLARSHIP MEMORANDUM OF AGREEMENT
@@ -34,6 +54,11 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260810234300/https://mandaluyong.gov.ph/mandaluyong-collegiate-scholarship-memorandum-of-agreement/
+    requested_at: 2026-12-19T09:10:55+08:00
+    attempts: 0
 - id: 8593
   url: https://mandaluyong.gov.ph/mandaluyong-celebrates-nutrition-month/
   title: MANDALUYONG CELEBRATES NUTRITION MONTH
@@ -41,6 +66,11 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260714225807/https://mandaluyong.gov.ph/mandaluyong-celebrates-nutrition-month/
+    requested_at: 2026-12-19T09:10:55+08:00
+    attempts: 0
 - id: 8542
   url: https://mandaluyong.gov.ph/intensified-campaign-on-breastfeeding/
   title: INTENSIFIED CAMPAIGN ON BREASTFEEDING
@@ -48,3 +78,8 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260607023542/https://mandaluyong.gov.ph/intensified-campaign-on-breastfeeding/
+    requested_at: 2026-12-19T09:10:55+08:00
+    attempts: 0

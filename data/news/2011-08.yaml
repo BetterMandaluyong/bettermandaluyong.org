@@ -6,6 +6,11 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260607011917/https://mandaluyong.gov.ph/mandaluyong-city-is-tesda-kabalikat-awardee-for-lgu/
+    requested_at: 2026-12-19T09:10:55+08:00
+    attempts: 0
 - id: 8589
   url: https://mandaluyong.gov.ph/mandaluyong-is-now-the-holder-of-the-green-banner-award/
   title: MANDALUYONG IS NOW THE HOLDER OF THE GREEN BANNER AWARD
@@ -13,6 +18,11 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260616001824/https://mandaluyong.gov.ph/mandaluyong-is-now-the-holder-of-the-green-banner-award/
+    requested_at: 2026-12-19T09:10:55+08:00
+    attempts: 0
 - id: 8585
   url: https://mandaluyong.gov.ph/mandaluyong-elementary-school-phase-3-building-inaugurated/
   title: MANDALUYONG ELEMENTARY SCHOOL PHASE-3 BUILDING INAUGURATED
@@ -20,6 +30,11 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260607073325/https://mandaluyong.gov.ph/mandaluyong-elementary-school-phase-3-building-inaugurated/
+    requested_at: 2026-12-19T09:10:55+08:00
+    attempts: 0
 - id: 8537
   url: https://mandaluyong.gov.ph/mandaluyong-inter-department-bowling-tournament/
   title: MANDALUYONG INTER-DEPARTMENT BOWLING TOURNAMENT
@@ -27,3 +42,8 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260714095632/https://mandaluyong.gov.ph/mandaluyong-inter-department-bowling-tournament/
+    requested_at: 2026-12-19T09:10:55+08:00
+    attempts: 0

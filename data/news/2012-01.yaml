@@ -30,3 +30,8 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260511093557/https://mandaluyong.gov.ph/abalos-receives-topleap-awardee-in-public-governance/
+    requested_at: 2026-12-19T09:10:55+08:00
+    attempts: 0

@@ -6,6 +6,11 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260714103558/https://mandaluyong.gov.ph/mandaluyong-bags-another-award/
+    requested_at: 2026-12-19T09:10:55+08:00
+    attempts: 0
 - id: 8546
   url: https://mandaluyong.gov.ph/mandaluyong-is-now-ncrs-most-child-friendly-city/
   title: MANDALUYONG IS NOW NCR’S MOST CHILD FRIENDLY CITY
@@ -13,3 +18,8 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260714225137/https://mandaluyong.gov.ph/mandaluyong-is-now-ncrs-most-child-friendly-city/
+    requested_at: 2026-12-19T09:10:55+08:00
+    attempts: 0
