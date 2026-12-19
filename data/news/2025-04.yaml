@@ -6,6 +6,11 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260816194218/https://mandaluyong.gov.ph/6-day-care-graduates-kinilala-ng-mandaluyong/
+    requested_at: 2026-12-08T15:34:02+08:00
+    attempts: 0
 - id: 49414
   url: https://mandaluyong.gov.ph/mandaluyong-pinarangalan-ang-mga-natatanging-day-care-workers/
   title: MANDALUYONG, PINARANGALAN ANG MGA NATATANGING DAY CARE WORKERS
@@ -13,6 +18,11 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260512165345/https://mandaluyong.gov.ph/mandaluyong-pinarangalan-ang-mga-natatanging-day-care-workers/
+    requested_at: 2026-12-08T15:34:02+08:00
+    attempts: 0
 - id: 49340
   url: https://mandaluyong.gov.ph/mandaluyong-lgu-nagbigay-pugay-sa-mga-pamilyang-sumailalim-sa-4ps/
   title: MANDALUYONG LGU NAGBIGAY PUGAY SA MGA PAMILYANG SUMAILALIM SA 4Ps
@@ -20,6 +30,11 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260607083122/https://mandaluyong.gov.ph/mandaluyong-lgu-nagbigay-pugay-sa-mga-pamilyang-sumailalim-sa-4ps/
+    requested_at: 2026-12-08T15:34:02+08:00
+    attempts: 0
 - id: 49294
   url: https://mandaluyong.gov.ph/mga-senakulista-mandaluyong-lgu-nagkaisa-sa-paggunita-ng-semana-santa/
   title: MGA SENAKULISTA, MANDALUYONG LGU, NAGKAISA SA PAGGUNITA NG SEMANA SANTA.
@@ -28,6 +43,11 @@
     - Culture
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260607084935/https://mandaluyong.gov.ph/mga-senakulista-mandaluyong-lgu-nagkaisa-sa-paggunita-ng-semana-santa/
+    requested_at: 2026-12-08T15:34:02+08:00
+    attempts: 0
 - id: 49235
   url: https://mandaluyong.gov.ph/mandaluyong-nakiisa-sa-bhw-week/
   title: MANDALUYONG, NAKIISA SA BHW WEEK
@@ -35,6 +55,11 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260607135917/https://mandaluyong.gov.ph/mandaluyong-nakiisa-sa-bhw-week/
+    requested_at: 2026-12-08T15:34:02+08:00
+    attempts: 0
 - id: 49232
   url: https://mandaluyong.gov.ph/foundever-kinilala-ng-mandaluyong/
   title: FOUNDEVER, KINILALA NG MANDALUYONG
@@ -42,6 +67,11 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260816191523/https://mandaluyong.gov.ph/foundever-kinilala-ng-mandaluyong/
+    requested_at: 2026-12-08T15:34:02+08:00
+    attempts: 0
 - id: 49229
   url: https://mandaluyong.gov.ph/10-refrigerated-water-fountain-tinanggap-ng-mandaluyong/
   title: 10 REFRIGERATED WATER FOUNTAIN, TINANGGAP NG MANDALUYONG
@@ -49,6 +79,11 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260607134515/https://mandaluyong.gov.ph/10-refrigerated-water-fountain-tinanggap-ng-mandaluyong/
+    requested_at: 2026-12-08T15:34:02+08:00
+    attempts: 0
 - id: 49185
   url: https://mandaluyong.gov.ph/barangay-new-zaniga-kampyeon-sa-bfp-fire-olympics-2025/
   title: BARANGAY NEW ZANIGA, KAMPYEON SA BFP FIRE OLYMPICS 2025
@@ -56,6 +91,11 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260714224601/https://mandaluyong.gov.ph/barangay-new-zaniga-kampyeon-sa-bfp-fire-olympics-2025/
+    requested_at: 2026-12-08T15:34:02+08:00
+    attempts: 0
 - id: 49182
   url: https://mandaluyong.gov.ph/mandaluyong-lgu-kinilala-ang-mga-estudyanteng-nagwagi-sa-2025-national-schools-press-conference/
   title: MANDALUYONG LGU, KINILALA ANG MGA ESTUDYANTENG NAGWAGI SA 2025 NATIONAL SCHOOLS PRESS CONFERENCE
@@ -63,6 +103,11 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260816105236/https://mandaluyong.gov.ph/mandaluyong-lgu-kinilala-ang-mga-estudyanteng-nagwagi-sa-2025-national-schools-press-conference/
+    requested_at: 2026-12-08T15:34:02+08:00
+    attempts: 0
 - id: 49179
   url: https://mandaluyong.gov.ph/mga-estudyanteng-mandaleno-panalo-sa-regional-festival-of-talents/
   title: MGA ESTUDYANTENG MANDALEÑO, PANALO SA REGIONAL FESTIVAL OF TALENTS
@@ -70,6 +115,11 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260615235020/https://mandaluyong.gov.ph/mga-estudyanteng-mandaleno-panalo-sa-regional-festival-of-talents/
+    requested_at: 2026-12-08T15:34:02+08:00
+    attempts: 0
 - id: 49176
   url: https://mandaluyong.gov.ph/mandaluyong-fencing-team-humakot-ng-medalya/
   title: MANDALUYONG FENCING TEAM HUMAKOT NG MEDALYA
@@ -77,6 +127,11 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260809040250/https://mandaluyong.gov.ph/mandaluyong-fencing-team-humakot-ng-medalya/
+    requested_at: 2026-12-08T15:34:02+08:00
+    attempts: 0
 - id: 49173
   url: https://mandaluyong.gov.ph/mga-estudyanteng-atleta-humakot-ng-medalya-sa-ncr-palaro-2025/
   title: MGA ESTUDYANTENG ATLETA, HUMAKOT NG MEDALYA SA NCR PALARO 2025
@@ -84,3 +139,8 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260607080819/https://mandaluyong.gov.ph/mga-estudyanteng-atleta-humakot-ng-medalya-sa-ncr-palaro-2025/
+    requested_at: 2026-12-08T15:34:02+08:00
+    attempts: 0

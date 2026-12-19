@@ -7,6 +7,11 @@
     - Awards
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260607023732/https://mandaluyong.gov.ph/mga-batang-mandaleno-humakot-ng-medalya/
+    requested_at: 2026-12-08T15:34:02+08:00
+    attempts: 0
 - id: 49675
   url: https://mandaluyong.gov.ph/team-performance-wins-in-the-2025-elections/
   title: TEAM PERFORMANCE IN MANDALUYONG WINS 2025 ELECTIONS
@@ -14,6 +19,11 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260816095630/https://mandaluyong.gov.ph/team-performance-wins-in-the-2025-elections/
+    requested_at: 2026-12-08T15:34:02+08:00
+    attempts: 0
 - id: 49672
   url: https://mandaluyong.gov.ph/abalos-wins-mandaluyong-race/
   title: ABALOS WINS MANDALUYONG RACE.
@@ -21,6 +31,11 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260809035018/https://mandaluyong.gov.ph/abalos-wins-mandaluyong-race/
+    requested_at: 2026-12-08T15:34:02+08:00
+    attempts: 0
 - id: 49420
   url: https://mandaluyong.gov.ph/mandaluyong-suportado-ang-pambato-sa-binibining-pilipinas-2025/
   title: MANDALUYONG, SUPORTADO ANG PAMBATO SA BINIBINING PILIPINAS 2025
@@ -28,3 +43,8 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260518162648/https://mandaluyong.gov.ph/mandaluyong-suportado-ang-pambato-sa-binibining-pilipinas-2025/
+    requested_at: 2026-12-08T15:34:02+08:00
+    attempts: 0

@@ -6,6 +6,11 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260714221359/https://mandaluyong.gov.ph/mandaluyong-ready-for-school-opening/
+    requested_at: 2026-12-18T09:24:29+08:00
+    attempts: 0
 - id: 8685
   url: https://mandaluyong.gov.ph/mandaluyong-city-employees-receive-midyear-bonus/
   title: MANDALUYONG CITY EMPLOYEES RECEIVE MIDYEAR BONUS
@@ -13,6 +18,11 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260607144025/https://mandaluyong.gov.ph/mandaluyong-city-employees-receive-midyear-bonus/
+    requested_at: 2026-12-18T09:24:29+08:00
+    attempts: 0
 - id: 8733
   url: https://mandaluyong.gov.ph/mandaluyong-city-supports-ptta/
   title: MANDALUYONG CITY SUPPORTS PTTA
@@ -20,3 +30,8 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260607075001/https://mandaluyong.gov.ph/mandaluyong-city-supports-ptta/
+    requested_at: 2026-12-18T09:24:29+08:00
+    attempts: 0

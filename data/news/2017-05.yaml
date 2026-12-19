@@ -6,6 +6,11 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260714094356/https://mandaluyong.gov.ph/new-uniforms-and-school-supplies-for-public-school-students/
+    requested_at: 2026-12-15T23:59:38+08:00
+    attempts: 0
 - id: 8277
   url: https://mandaluyong.gov.ph/wealth-center-award/
   title: WEALTH CENTER AWARD
@@ -13,6 +18,11 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260816200157/https://mandaluyong.gov.ph/wealth-center-award/
+    requested_at: 2026-12-15T23:59:38+08:00
+    attempts: 0
 - id: 8251
   url: https://mandaluyong.gov.ph/mandaluyong-mayor-and-former-senate-president-at-the-high-level-forum-2017-leadership-enhancement-and-administrative-development-lead-asia-organized-by-japan-international-cooperation-agency-and-nat/
   title: MANDALUYONG MAYOR AND FORMER SENATE PRESIDENT AT THE HIGH LEVEL FORUM 2017 LEADERSHIP ENHANCEMENT AND ADMINISTRATIVE DEVELOPMENT (LEAD) ASIA ORGANIZED BY JAPAN INTERNATIONAL COOPERATION AGENCY AND NATIONAL GRADUATE RESEARCH INSTITUTE FOR POLICY STUDIES (GRIPS).
@@ -20,3 +30,8 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260607072631/https://mandaluyong.gov.ph/mandaluyong-mayor-and-former-senate-president-at-the-high-level-forum-2017-leadership-enhancement-and-administrative-development-lead-asia-organized-by-japan-international-cooperation-agency-and-nat/
+    requested_at: 2026-12-15T23:59:38+08:00
+    attempts: 0

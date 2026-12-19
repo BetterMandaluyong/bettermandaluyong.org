@@ -6,6 +6,11 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260607143333/https://mandaluyong.gov.ph/drainage-and-street-improvements-2/
+    requested_at: 2026-12-14T17:57:09+08:00
+    attempts: 0
 - id: 8052
   url: https://mandaluyong.gov.ph/road-improvement/
   title: ROAD IMPROVEMENT
@@ -13,6 +18,11 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260809035356/https://mandaluyong.gov.ph/road-improvement/
+    requested_at: 2026-12-15T23:59:38+08:00
+    attempts: 0
 - id: 8056
   url: https://mandaluyong.gov.ph/top-mandaluyong-scholars-recognized/
   title: TOP MANDALUYONG SCHOLARS RECOGNIZED
@@ -20,6 +30,11 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260511090940/https://mandaluyong.gov.ph/top-mandaluyong-scholars-recognized/
+    requested_at: 2026-12-15T23:59:38+08:00
+    attempts: 0
 - id: 8072
   url: https://mandaluyong.gov.ph/mandaluyong-city-one-with-2019-toda-summit/
   title: MANDALUYONG CITY ONE WITH 2019 TODA SUMMIT
@@ -27,6 +42,11 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260714220808/https://mandaluyong.gov.ph/mandaluyong-city-one-with-2019-toda-summit/
+    requested_at: 2026-12-15T23:59:38+08:00
+    attempts: 0
 - id: 7929
   url: https://mandaluyong.gov.ph/one-of-pnp-mandaluyongs-finest/
   title: ONE OF PNP-MANDALUYONG’S FINEST
@@ -34,6 +54,11 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260809045358/https://mandaluyong.gov.ph/one-of-pnp-mandaluyongs-finest/
+    requested_at: 2026-12-15T23:59:38+08:00
+    attempts: 0
 - id: 8081
   url: https://mandaluyong.gov.ph/honoring-young-mandaleno-achievers/
   title: HONORING YOUNG MANDALEÑO ACHIEVERS
@@ -41,6 +66,11 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260518161711/https://mandaluyong.gov.ph/honoring-young-mandaleno-achievers/
+    requested_at: 2026-12-15T23:59:38+08:00
+    attempts: 0
 - id: 7981
   url: https://mandaluyong.gov.ph/award-for-mandaluyong-anti-drug-abuse-council/
   title: AWARD FOR MANDALUYONG ANTI-DRUG ABUSE COUNCIL
@@ -48,3 +78,8 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260714103737/https://mandaluyong.gov.ph/award-for-mandaluyong-anti-drug-abuse-council/
+    requested_at: 2026-12-15T23:59:38+08:00
+    attempts: 0

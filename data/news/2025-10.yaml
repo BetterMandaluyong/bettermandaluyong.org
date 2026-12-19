@@ -7,6 +7,11 @@
     - Health
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260809041553/https://mandaluyong.gov.ph/excellence-award-in-environmental-resilience-iginawad-ng-doh-sa-mcmc/
+    requested_at: 2026-12-06T11:09:50+08:00
+    attempts: 0
 - id: 52495
   url: https://mandaluyong.gov.ph/city-health-department-ng-mandaluyong-lgu-umani-ng-rafael-m-salas-kaunlarang-pantao-award/
   title: CITY HEALTH DEPARTMENT NG MANDALUYONG LGU UMANI NG RAFAEL M. SALAS KAUNLARANG PANTAO AWARD
@@ -15,6 +20,11 @@
     - Health
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260714223621/https://mandaluyong.gov.ph/city-health-department-ng-mandaluyong-lgu-umani-ng-rafael-m-salas-kaunlarang-pantao-award/
+    requested_at: 2026-12-06T11:09:50+08:00
+    attempts: 0
 - id: 52492
   url: https://mandaluyong.gov.ph/mga-midwife-na-35-taon-na-sa-serbisyo-kinilala-ng-mandaluyong-lgu/
   title: MGA MIDWIFE NA 35 TAON NA SA SERBISYO, KINILALA NG MANDALUYONG LGU
@@ -23,6 +33,11 @@
     - Health
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260712055227/https://mandaluyong.gov.ph/mga-midwife-na-35-taon-na-sa-serbisyo-kinilala-ng-mandaluyong-lgu/
+    requested_at: 2026-12-06T11:09:50+08:00
+    attempts: 0
 - id: 52489
   url: https://mandaluyong.gov.ph/mandaluyong-lgu-kinilala-ang-mga-nurses-ng-mcmc-na-may-20-taon-na-sa-serbisyo/
   title: MANDALUYONG LGU KINILALA ANG MGA NURSES NG MCMC NA MAY 20 TAON NA SA SERBISYO
@@ -31,6 +46,11 @@
     - Health
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260616000950/https://mandaluyong.gov.ph/mandaluyong-lgu-kinilala-ang-mga-nurses-ng-mcmc-na-may-20-taon-na-sa-serbisyo/
+    requested_at: 2026-12-06T11:09:50+08:00
+    attempts: 0
 - id: 52455
   url: https://mandaluyong.gov.ph/mandaluyong-kinilala-bilang-global-self-reliant-city-ng-tci-philippines/
   title: MANDALUYONG KINILALA BILANG GLOBAL SELF-RELIANT CITY NG TCI PHILIPPINES
@@ -39,6 +59,11 @@
     - Health
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260616002019/https://mandaluyong.gov.ph/mandaluyong-kinilala-bilang-global-self-reliant-city-ng-tci-philippines/
+    requested_at: 2026-12-06T11:09:50+08:00
+    attempts: 0
 - id: 52399
   url: https://mandaluyong.gov.ph/bagong-talagang-jail-warden-ng-mandaluyong-city-jail/
   title: BAGONG TALAGANG JAIL WARDEN NG MANDALUYONG CITY JAIL
@@ -46,6 +71,11 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260809033139/https://mandaluyong.gov.ph/bagong-talagang-jail-warden-ng-mandaluyong-city-jail/
+    requested_at: 2026-12-06T11:09:50+08:00
+    attempts: 0
 - id: 52393
   url: https://mandaluyong.gov.ph/atletang-mandaleno-umani-ng-parangal-sa-ibat-ibang-kategorya-ng-palakasan/
   title: ATLETANG MANDALEÑO, UMANI NG PARANGAL SA IBA’T IBANG KATEGORYA NG PALAKASAN
@@ -54,6 +84,11 @@
     - News
     - Sports
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260616000309/https://mandaluyong.gov.ph/atletang-mandaleno-umani-ng-parangal-sa-ibat-ibang-kategorya-ng-palakasan/
+    requested_at: 2026-12-06T11:09:50+08:00
+    attempts: 0
 - id: 52387
   url: https://mandaluyong.gov.ph/mga-batang-wagi-sa-scouting-activities-ibinida-ng-mandaluyong-lgu/
   title: MGA BATANG WAGI SA SCOUTING ACTIVITIES, IBINIDA NG MANDALUYONG LGU
@@ -61,6 +96,11 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260511081914/https://mandaluyong.gov.ph/mga-batang-wagi-sa-scouting-activities-ibinida-ng-mandaluyong-lgu/
+    requested_at: 2026-12-06T11:09:50+08:00
+    attempts: 0
 - id: 52384
   url: https://mandaluyong.gov.ph/mandaluyong-lgu-pinagsanay-ang-mga-tauhan-ng-garden-of-life-park-sa-crematory-operation/
   title: MANDALUYONG LGU PINAGSANAY ANG MGA TAUHAN NG GARDEN OF LIFE PARK SA CREMATORY OPERATION
@@ -68,6 +108,11 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260607083731/https://mandaluyong.gov.ph/mandaluyong-lgu-pinagsanay-ang-mga-tauhan-ng-garden-of-life-park-sa-crematory-operation/
+    requested_at: 2026-12-06T11:09:50+08:00
+    attempts: 0
 - id: 52372
   url: https://mandaluyong.gov.ph/mga-bagong-eagle-scouts-mula-sa-mpnag/
   title: MGA BAGONG EAGLE SCOUTS MULA SA MPNAG
@@ -75,6 +120,11 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260512163147/https://mandaluyong.gov.ph/mga-bagong-eagle-scouts-mula-sa-mpnag/
+    requested_at: 2026-12-06T11:09:50+08:00
+    attempts: 0
 - id: 52355
   url: https://mandaluyong.gov.ph/mandaluyong-lgu-ipinakilala-ang-mga-boy-scouts-na-umani-ng-parangal/
   title: MANDALUYONG LGU IPINAKILALA ANG MGA BOY SCOUTS NA UMANI NG PARANGAL
@@ -82,6 +132,11 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260616001131/https://mandaluyong.gov.ph/mandaluyong-lgu-ipinakilala-ang-mga-boy-scouts-na-umani-ng-parangal/
+    requested_at: 2026-12-06T11:09:50+08:00
+    attempts: 0
 - id: 52351
   url: https://mandaluyong.gov.ph/mandaluyong-lgu-binigyan-ng-pagkilala-ang-5-traffic-enforcers/
   title: MANDALUYONG LGU BINIGYAN NG PAGKILALA ANG 5 TRAFFIC ENFORCERS
@@ -89,6 +144,11 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260714224812/https://mandaluyong.gov.ph/mandaluyong-lgu-binigyan-ng-pagkilala-ang-5-traffic-enforcers/
+    requested_at: 2026-12-06T11:09:50+08:00
+    attempts: 0
 - id: 52261
   url: https://mandaluyong.gov.ph/109-empleyado-ng-mandaluyong-lgu-nagsipagtapos-sa-ibat-ibang-skills-training-courses/
   title: 109 EMPLEYADO NG MANDALUYONG LGU NAGSIPAGTAPOS SA IBA’T IBANG SKILLS TRAINING COURSES
@@ -96,6 +156,11 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260714215249/https://mandaluyong.gov.ph/109-empleyado-ng-mandaluyong-lgu-nagsipagtapos-sa-ibat-ibang-skills-training-courses/
+    requested_at: 2026-12-07T11:19:21+08:00
+    attempts: 0
 - id: 52244
   url: https://mandaluyong.gov.ph/kasunduan-sa-pagitan-ng-mandaluyong-at-rtu-pirmado-na/
   title: KASUNDUAN SA PAGITAN NG MANDALUYONG AT RTU, PIRMADO NA
@@ -103,6 +168,11 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260607142931/https://mandaluyong.gov.ph/kasunduan-sa-pagitan-ng-mandaluyong-at-rtu-pirmado-na/
+    requested_at: 2026-12-07T11:19:21+08:00
+    attempts: 0
 - id: 52241
   url: https://mandaluyong.gov.ph/construction-materials-mula-sa-ciara-marie-abalos-foundation/
   title: CONSTRUCTION MATERIALS MULA SA CIARA MARIE ABALOS FOUNDATION
@@ -110,6 +180,11 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260712061510/https://mandaluyong.gov.ph/construction-materials-mula-sa-ciara-marie-abalos-foundation/
+    requested_at: 2026-12-07T11:19:21+08:00
+    attempts: 0
 - id: 52251
   url: https://mandaluyong.gov.ph/mga-barangay-officials-sumailalim-sa-gender-mainstreaming-seminar/
   title: MGA BARANGAY OFFICIALS, SUMAILALIM SA GENDER MAINSTREAMING SEMINAR
@@ -117,6 +192,11 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260712063826/https://mandaluyong.gov.ph/mga-barangay-officials-sumailalim-sa-gender-mainstreaming-seminar/
+    requested_at: 2026-12-07T11:19:21+08:00
+    attempts: 0
 - id: 52235
   url: https://mandaluyong.gov.ph/sagip-balisa-caravan-sa-eris-at-hhis/
   title: SAGIP BALISA CARAVAN SA ERIS AT HHIS
@@ -126,6 +206,11 @@
     - Health
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260607081331/https://mandaluyong.gov.ph/sagip-balisa-caravan-sa-eris-at-hhis/
+    requested_at: 2026-12-07T11:19:21+08:00
+    attempts: 0
 - id: 52232
   url: https://mandaluyong.gov.ph/libreng-konsultasyon-sa-skin-and-bone-clinic/
   title: LIBRENG KONSULTASYON SA SKIN AND BONE CLINIC
@@ -134,6 +219,11 @@
     - Health
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260714223150/https://mandaluyong.gov.ph/libreng-konsultasyon-sa-skin-and-bone-clinic/
+    requested_at: 2026-12-07T11:19:21+08:00
+    attempts: 0
 - id: 52229
   url: https://mandaluyong.gov.ph/philippines-chess-grandmaster-mula-sa-mandaluyong-checkmate/
   title: PHILIPPINES’ CHESS GRANDMASTER MULA SA MANDALUYONG — CHECKMATE!
@@ -142,6 +232,11 @@
     - News
     - Sports
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260714221443/https://mandaluyong.gov.ph/philippines-chess-grandmaster-mula-sa-mandaluyong-checkmate/
+    requested_at: 2026-12-07T11:19:21+08:00
+    attempts: 0
 - id: 52174
   url: https://mandaluyong.gov.ph/18-chief-girl-scouts-awardee-ng-mandaluyong/
   title: 18 CHIEF GIRL SCOUTS AWARDEE NG MANDALUYONG
@@ -149,6 +244,11 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260809050929/https://mandaluyong.gov.ph/18-chief-girl-scouts-awardee-ng-mandaluyong/
+    requested_at: 2026-12-07T11:19:21+08:00
+    attempts: 0
 - id: 52168
   url: https://mandaluyong.gov.ph/karangalang-tinanggap-ng-gsp-mandaluyong-city-council/
   title: KARANGALANG TINANGGAP NG GSP-MANDALUYONG CITY COUNCIL
@@ -156,6 +256,11 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260712060454/https://mandaluyong.gov.ph/karangalang-tinanggap-ng-gsp-mandaluyong-city-council/
+    requested_at: 2026-12-07T11:19:21+08:00
+    attempts: 0
 - id: 52159
   url: https://mandaluyong.gov.ph/gsp-mandaluyong-groups-oath-taking/
   title: GSP-MANDALUYONG GROUPS OATH TAKING
@@ -163,3 +268,8 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260607073453/https://mandaluyong.gov.ph/gsp-mandaluyong-groups-oath-taking/
+    requested_at: 2026-12-07T11:19:21+08:00
+    attempts: 0

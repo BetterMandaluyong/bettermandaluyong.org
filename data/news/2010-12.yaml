@@ -6,6 +6,11 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260512155817/https://mandaluyong.gov.ph/pwds-in-mandaluyong-receives-assisted-devices/
+    requested_at: 2026-12-19T09:10:55+08:00
+    attempts: 0
 - id: 8497
   url: https://mandaluyong.gov.ph/mandaluyong-security-summit/
   title: MANDALUYONG SECURITY SUMMIT
@@ -13,6 +18,11 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260607022948/https://mandaluyong.gov.ph/mandaluyong-security-summit/
+    requested_at: 2026-12-19T09:10:55+08:00
+    attempts: 0
 - id: 8479
   url: https://mandaluyong.gov.ph/mandaluyong-city-barangay-officials-took-oath-of-office/
   title: MANDALUYONG CITY BARANGAY OFFICIALS TOOK OATH OF OFFICE
@@ -20,3 +30,8 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260810233740/https://mandaluyong.gov.ph/mandaluyong-city-barangay-officials-took-oath-of-office/
+    requested_at: 2026-12-19T09:10:55+08:00
+    attempts: 0

@@ -6,6 +6,11 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260712055018/https://mandaluyong.gov.ph/pcg-nagpahayag-ng-pasasalamat-at-pakikiisa-sa-mandaluyong/
+    requested_at: 2026-12-05T11:33:31+08:00
+    attempts: 0
 - id: 54684
   url: https://mandaluyong.gov.ph/kasunduan-ng-mandaluyong-at-sabtang-batanes-bilang-sister-lgu/
   title: KASUNDUAN NG MANDALUYONG AT SABTANG, BATANES BILANG SISTER LGU
@@ -13,6 +18,11 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260714100925/https://mandaluyong.gov.ph/kasunduan-ng-mandaluyong-at-sabtang-batanes-bilang-sister-lgu/
+    requested_at: 2026-12-05T11:33:31+08:00
+    attempts: 0
 - id: 54620
   url: https://mandaluyong.gov.ph/lokal-at-internasyunal-na-karangalan-inuwi-ng-mga-atletang-mandaleno/
   title: LOKAL AT INTERNASYUNAL NA KARANGALAN, INUWI NG MGA ATLETANG MANDALEÑO
@@ -20,6 +30,11 @@
   categories:
     - Sports
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260714095128/https://mandaluyong.gov.ph/lokal-at-internasyunal-na-karangalan-inuwi-ng-mga-atletang-mandaleno/
+    requested_at: 2026-12-05T11:33:31+08:00
+    attempts: 0
 - id: 54617
   url: https://mandaluyong.gov.ph/mandaluyong-ginawaran-ng-pagkilala-ang-mga-kahanga-hangang-kababaihan-ng-lungsod/
   title: MANDALUYONG, GINAWARAN NG PAGKILALA ANG MGA KAHANGA-HANGANG KABABAIHAN NG LUNGSOD
@@ -27,6 +42,11 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260420000116/https://mandaluyong.gov.ph/mandaluyong-ginawaran-ng-pagkilala-ang-mga-kahanga-hangang-kababaihan-ng-lungsod/
+    requested_at: 2026-12-05T11:33:31+08:00
+    attempts: 0
 - id: 54613
   url: https://mandaluyong.gov.ph/mandaluyong-city-at-bautista-pangasinan-opisyal-na-naging-sister-lgu/
   title: MANDALUYONG CITY AT BAUTISTA, PANGASINAN OPISYAL NA NAGING SISTER LGU
@@ -34,6 +54,11 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260712062249/https://mandaluyong.gov.ph/mandaluyong-city-at-bautista-pangasinan-opisyal-na-naging-sister-lgu/
+    requested_at: 2026-12-05T11:33:31+08:00
+    attempts: 0
 - id: 54519
   url: https://mandaluyong.gov.ph/mandaluyong-hakot-parangal-sa-2026-national-congress-ng-pcl/
   title: MANDALUYONG, HAKOT-PARANGAL SA 2026 NATIONAL CONGRESS NG PCL
@@ -41,6 +66,11 @@
   categories:
     - Awards
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260420002735/https://mandaluyong.gov.ph/mandaluyong-hakot-parangal-sa-2026-national-congress-ng-pcl/
+    requested_at: 2026-12-05T11:33:31+08:00
+    attempts: 0
 - id: 54512
   url: https://mandaluyong.gov.ph/mayor-abalos-at-vice-mayor-suva-tumanggap-ng-pagkilala-mula-sa-bfp-mandaluyong/
   title: MAYOR ABALOS AT VICE MAYOR SUVA, TUMANGGAP NG PAGKILALA MULA SA BFP–MANDALUYONG
@@ -48,6 +78,11 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260809043516/https://mandaluyong.gov.ph/mayor-abalos-at-vice-mayor-suva-tumanggap-ng-pagkilala-mula-sa-bfp-mandaluyong/
+    requested_at: 2026-12-05T11:33:31+08:00
+    attempts: 0
 - id: 54509
   url: https://mandaluyong.gov.ph/pagbibigay-pugay-ng-mandaluyong-sa-mga-fire-volunteers/
   title: PAGBIBIGAY-PUGAY NG MANDALUYONG SA MGA FIRE VOLUNTEERS
@@ -55,6 +90,11 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260420003113/https://mandaluyong.gov.ph/pagbibigay-pugay-ng-mandaluyong-sa-mga-fire-volunteers/
+    requested_at: 2026-12-05T11:33:31+08:00
+    attempts: 0
 - id: 54467
   url: https://mandaluyong.gov.ph/kauna-unahang-gawad-galing-lokal-na-batas-award-ng-mandaluyong/
   title: KAUNA-UNAHANG GAWAD GALING LOKAL NA BATAS AWARD NG MANDALUYONG
@@ -63,3 +103,8 @@
     - Awards
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260420001316/https://mandaluyong.gov.ph/kauna-unahang-gawad-galing-lokal-na-batas-award-ng-mandaluyong/
+    requested_at: 2026-12-05T11:33:31+08:00
+    attempts: 0

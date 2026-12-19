@@ -6,6 +6,11 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260714095539/https://mandaluyong.gov.ph/2017-ulirang-mandaleno-awards/
+    requested_at: 2026-12-15T23:59:38+08:00
+    attempts: 0
 - id: 8233
   url: https://mandaluyong.gov.ph/plus-size-beauties-of-mandaluyong-city/
   title: PLUS-SIZE BEAUTIES OF MANDALUYONG CITY.
@@ -13,6 +18,11 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260712051047/https://mandaluyong.gov.ph/plus-size-beauties-of-mandaluyong-city/
+    requested_at: 2026-12-15T23:59:38+08:00
+    attempts: 0
 - id: 8269
   url: https://mandaluyong.gov.ph/tiger-citys-top-10-taxpayers-2/
   title: TIGER CITY’S TOP 10 TAXPAYERS
@@ -20,6 +30,11 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260616002443/https://mandaluyong.gov.ph/tiger-citys-top-10-taxpayers-2/
+    requested_at: 2026-12-16T17:46:29+08:00
+    attempts: 0
 - id: 8261
   url: https://mandaluyong.gov.ph/mandaluyongs-most-beautiful-women/
   title: MANDALUYONG’S MOST BEAUTIFUL WOMEN
@@ -27,6 +42,11 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260810233447/https://mandaluyong.gov.ph/mandaluyongs-most-beautiful-women/
+    requested_at: 2026-12-16T17:46:29+08:00
+    attempts: 0
 - id: 8246
   url: https://mandaluyong.gov.ph/barangay-hagdan-bato-itaas-gets-new-multi-purpose-hall-and-chapel/
   title: BARANGAY HAGDAN BATO ITAAS GETS NEW MULTI-PURPOSE HALL AND CHAPEL
@@ -34,6 +54,11 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260511090641/https://mandaluyong.gov.ph/barangay-hagdan-bato-itaas-gets-new-multi-purpose-hall-and-chapel/
+    requested_at: 2026-12-16T17:46:29+08:00
+    attempts: 0
 - id: 8265
   url: https://mandaluyong.gov.ph/old-zanigas-new-barangay-hall/
   title: OLD ZANIGA’S NEW BARANGAY HALL
@@ -41,3 +66,8 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260810230133/https://mandaluyong.gov.ph/old-zanigas-new-barangay-hall/
+    requested_at: 2026-12-16T17:46:29+08:00
+    attempts: 0

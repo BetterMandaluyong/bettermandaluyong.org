@@ -6,6 +6,11 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260518145316/https://mandaluyong.gov.ph/mandaluyong-starts-bid-for-second-national-most-child-friendly-award/
+    requested_at: 2026-12-16T17:46:29+08:00
+    attempts: 0
 - id: 8405
   url: https://mandaluyong.gov.ph/tiger-citys-top-10-taxpayers-3/
   title: TIGER CITY’S TOP 10 TAXPAYERS
@@ -13,6 +18,11 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260714092744/https://mandaluyong.gov.ph/tiger-citys-top-10-taxpayers-3/
+    requested_at: 2026-12-16T17:46:29+08:00
+    attempts: 0
 - id: 8420
   url: https://mandaluyong.gov.ph/ulirang-mandaleno-awards/
   title: ULIRANG MANDALEÑO AWARDS
@@ -20,3 +30,8 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260714225911/https://mandaluyong.gov.ph/ulirang-mandaleno-awards/
+    requested_at: 2026-12-16T17:46:29+08:00
+    attempts: 0

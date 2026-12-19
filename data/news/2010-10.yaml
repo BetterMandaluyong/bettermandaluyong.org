@@ -6,6 +6,11 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260607024017/https://mandaluyong.gov.ph/mayor-abalos-cited-by-ifc-for-championing-sbrp/
+    requested_at: 2026-12-19T09:10:55+08:00
+    attempts: 0
 - id: 8521
   url: https://mandaluyong.gov.ph/supplemental-feeding-program/
   title: SUPPLEMENTAL FEEDING PROGRAM
@@ -13,3 +18,8 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260816103748/https://mandaluyong.gov.ph/supplemental-feeding-program/
+    requested_at: 2026-12-19T09:10:55+08:00
+    attempts: 0

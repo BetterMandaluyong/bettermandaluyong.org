@@ -6,6 +6,11 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260809035219/https://mandaluyong.gov.ph/2-mandaleno-nagkamit-ng-ani-ng-dangal-national-award/
+    requested_at: 2026-12-11T19:31:35+08:00
+    attempts: 0
 - id: 20205
   url: https://mandaluyong.gov.ph/batang-mandaleno-wagi-sa-singapore-gymnastics-invitational-2024/
   title: BATANG MANDALEÑO WAGI SA SINGAPORE GYMNASTICS INVITATIONAL 2024
@@ -13,6 +18,11 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260714095032/https://mandaluyong.gov.ph/batang-mandaleno-wagi-sa-singapore-gymnastics-invitational-2024/
+    requested_at: 2026-12-11T19:31:35+08:00
+    attempts: 0
 - id: 20211
   url: https://mandaluyong.gov.ph/karagdagang-mga-smart-led-tv-para-sa-mga-silid-aralan-sa-mandaluyong-mula-sa-pamahalaang-lungsod/
   title: KARAGDAGANG MGA SMART LED TV PARA SA MGA SILID ARALAN SA MANDALUYONG MULA SA PAMAHALAANG LUNGSOD
@@ -20,6 +30,11 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260809043641/https://mandaluyong.gov.ph/karagdagang-mga-smart-led-tv-para-sa-mga-silid-aralan-sa-mandaluyong-mula-sa-pamahalaang-lungsod/
+    requested_at: 2026-12-11T19:31:35+08:00
+    attempts: 0
 - id: 20196
   url: https://mandaluyong.gov.ph/programa-para-sa-senior-citizens-nilagdaan-ng-mandaluyong-govt-at-united-bayanihan-foundation/
   title: PROGRAMA PARA SA SENIOR CITIZENS NILAGDAAN NG MANDALUYONG GOV’T AT UNITED BAYANIHAN FOUNDATION
@@ -27,6 +42,11 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260615230825/https://mandaluyong.gov.ph/programa-para-sa-senior-citizens-nilagdaan-ng-mandaluyong-govt-at-united-bayanihan-foundation/
+    requested_at: 2026-12-11T19:31:35+08:00
+    attempts: 0
 - id: 20202
   url: https://mandaluyong.gov.ph/mandaluyong-tumanggap-ng-mga-body-camera-mula-sa-mmda-para-sa-single-ticketing-system/
   title: MANDALUYONG TUMANGGAP NG MGA BODY CAMERA MULA SA MMDA PARA SA SINGLE TICKETING SYSTEM.
@@ -34,6 +54,11 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260714224305/https://mandaluyong.gov.ph/mandaluyong-tumanggap-ng-mga-body-camera-mula-sa-mmda-para-sa-single-ticketing-system/
+    requested_at: 2026-12-11T19:31:35+08:00
+    attempts: 0
 - id: 20199
   url: https://mandaluyong.gov.ph/single-ticketing-system-sa-ncr-inilunsad-sa-mandaluyong-city/
   title: SINGLE TICKETING SYSTEM SA NCR INILUNSAD SA MANDALUYONG CITY
@@ -41,6 +66,11 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260810222441/https://mandaluyong.gov.ph/single-ticketing-system-sa-ncr-inilunsad-sa-mandaluyong-city/
+    requested_at: 2026-12-11T19:31:35+08:00
+    attempts: 0
 - id: 20148
   url: https://mandaluyong.gov.ph/mandalenong-lolo-at-lola-kahanga-hanga/
   title: MANDALEÑONG LOLO AT LOLA, KAHANGA-HANGA!
@@ -48,6 +78,11 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260616000927/https://mandaluyong.gov.ph/mandalenong-lolo-at-lola-kahanga-hanga/
+    requested_at: 2026-12-11T19:31:35+08:00
+    attempts: 0
 - id: 20141
   url: https://mandaluyong.gov.ph/293-jo-employees-ng-mandaluyong-govt-promoted-na/
   title: 293 JO EMPLOYEES NG MANDALUYONG GOV’T PROMOTED NA
@@ -55,6 +90,11 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260518154811/https://mandaluyong.gov.ph/293-jo-employees-ng-mandaluyong-govt-promoted-na/
+    requested_at: 2026-12-11T19:31:35+08:00
+    attempts: 0
 - id: 20138
   url: https://mandaluyong.gov.ph/atletang-mandaleno-inuwi-ang-kampeonato/
   title: ATLETANG MANDALEÑO, INUWI ANG KAMPEONATO
@@ -62,6 +102,11 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260712054500/https://mandaluyong.gov.ph/atletang-mandaleno-inuwi-ang-kampeonato/
+    requested_at: 2026-12-11T19:31:35+08:00
+    attempts: 0
 - id: 20134
   url: https://mandaluyong.gov.ph/donasyon-na-30000-pares-ng-salamin-tinanggap-ng-mandaluyong/
   title: DONASYON NA 30,000 PARES NG SALAMIN, TINANGGAP NG MANDALUYONG
@@ -69,3 +114,8 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260712054955/https://mandaluyong.gov.ph/donasyon-na-30000-pares-ng-salamin-tinanggap-ng-mandaluyong/
+    requested_at: 2026-12-11T19:31:35+08:00
+    attempts: 0

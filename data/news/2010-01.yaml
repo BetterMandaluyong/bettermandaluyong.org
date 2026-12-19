@@ -6,6 +6,11 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260607074613/https://mandaluyong.gov.ph/mandaluyong-marks-65th-liberation-day-and-16th-cityhood-anniversary-on-feb-9/
+    requested_at: 2026-12-19T09:10:55+08:00
+    attempts: 0
 - id: 8525
   url: https://mandaluyong.gov.ph/swimsuit-competition/
   title: SWIMSUIT COMPETITION
@@ -13,3 +18,8 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260512155748/https://mandaluyong.gov.ph/swimsuit-competition/
+    requested_at: 2026-12-19T09:10:55+08:00
+    attempts: 0

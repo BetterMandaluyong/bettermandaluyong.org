@@ -6,6 +6,11 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260714224651/https://mandaluyong.gov.ph/mandaluyong-city-new-road-connection/
+    requested_at: 2026-12-18T09:24:29+08:00
+    attempts: 0
 - id: 8681
   url: https://mandaluyong.gov.ph/new-barangay-hall-in-mauway/
   title: NEW BARANGAY HALL IN MAUWAY
@@ -13,6 +18,11 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260512055111/https://mandaluyong.gov.ph/new-barangay-hall-in-mauway/
+    requested_at: 2026-12-18T09:24:29+08:00
+    attempts: 0
 - id: 8716
   url: https://mandaluyong.gov.ph/new-road-and-streetlights-opens/
   title: NEW ROAD AND STREETLIGHTS OPENS
@@ -20,6 +30,11 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260607021611/https://mandaluyong.gov.ph/new-road-and-streetlights-opens/
+    requested_at: 2026-12-18T09:24:29+08:00
+    attempts: 0
 - id: 8753
   url: https://mandaluyong.gov.ph/various-activities-mark-mayors-golden-celebration/
   title: Various activities mark Mayor’s golden celebration
@@ -27,3 +42,8 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260809050528/https://mandaluyong.gov.ph/various-activities-mark-mayors-golden-celebration/
+    requested_at: 2026-12-18T09:24:29+08:00
+    attempts: 0

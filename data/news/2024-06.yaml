@@ -6,6 +6,11 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260615235933/https://mandaluyong.gov.ph/lab-for-all-pride-edition-sa-mandaluyong/
+    requested_at: 2026-12-11T19:31:35+08:00
+    attempts: 0
 - id: 20819
   url: https://mandaluyong.gov.ph/lab-for-all-pride-edition-idinaos-sa-mandaluyong/
   title: LAB FOR ALL PRIDE EDITION IDINAOS SA MANDALUYONG
@@ -13,6 +18,11 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260714100616/https://mandaluyong.gov.ph/lab-for-all-pride-edition-idinaos-sa-mandaluyong/
+    requested_at: 2026-12-11T19:31:35+08:00
+    attempts: 0
 - id: 20387
   url: https://mandaluyong.gov.ph/kalayaan-sa-malnutrisyon/
   title: KALAYAAN SA MALNUTRISYON
@@ -20,6 +30,11 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260712054850/https://mandaluyong.gov.ph/kalayaan-sa-malnutrisyon/
+    requested_at: 2026-12-11T19:31:35+08:00
+    attempts: 0
 - id: 20385
   url: https://mandaluyong.gov.ph/mandaluyong-lgu-namahagi-ng-micronutrient-fortified-cake-sa-mga-bata-at-inang-buntis/
   title: Mandaluyong LGU namahagi ng micronutrient-fortified cake sa mga bata at inang buntis
@@ -27,6 +42,11 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260615233042/https://mandaluyong.gov.ph/mandaluyong-lgu-namahagi-ng-micronutrient-fortified-cake-sa-mga-bata-at-inang-buntis/
+    requested_at: 2026-12-11T19:31:35+08:00
+    attempts: 0
 - id: 20187
   url: https://mandaluyong.gov.ph/1000-mandalenong-estudyante-makikinabang-sa-spes-ng-mandaluyong-lgu/
   title: 1,000 MANDALEÑONG ESTUDYANTE MAKIKINABANG SA SPES NG MANDALUYONG LGU
@@ -35,6 +55,11 @@
     - Education
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260816095205/https://mandaluyong.gov.ph/1000-mandalenong-estudyante-makikinabang-sa-spes-ng-mandaluyong-lgu/
+    requested_at: 2026-12-11T19:31:35+08:00
+    attempts: 0
 - id: 20179
   url: https://mandaluyong.gov.ph/mandaluyong-childrens-choir-wagi-sa-2024-magnificat/
   title: MANDALUYONG CHILDREN’S CHOIR, WAGI SA 2024 MAGNIFICAT
@@ -42,6 +67,11 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260714214601/https://mandaluyong.gov.ph/mandaluyong-childrens-choir-wagi-sa-2024-magnificat/
+    requested_at: 2026-12-11T19:31:35+08:00
+    attempts: 0
 - id: 20121
   url: https://mandaluyong.gov.ph/mandaluyong-lgu-nakiisa-sa-pagdiriwang-ng-no-smoking-month/
   title: MANDALUYONG LGU NAKIISA SA PAGDIRIWANG NG NO SMOKING MONTH
@@ -49,3 +79,8 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260809040158/https://mandaluyong.gov.ph/mandaluyong-lgu-nakiisa-sa-pagdiriwang-ng-no-smoking-month/
+    requested_at: 2026-12-11T19:31:35+08:00
+    attempts: 0

@@ -6,6 +6,11 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260714103232/https://mandaluyong.gov.ph/first-batch-of-k-12-graduates/
+    requested_at: 2026-12-15T23:59:38+08:00
+    attempts: 0
 - id: 8139
   url: https://mandaluyong.gov.ph/future-journalists/
   title: FUTURE JOURNALISTS
@@ -13,6 +18,11 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260712152447/https://mandaluyong.gov.ph/future-journalists/
+    requested_at: 2026-12-15T23:59:38+08:00
+    attempts: 0
 - id: 8134
   url: https://mandaluyong.gov.ph/inter-barangay-fire-olympics-champ/
   title: INTER-BARANGAY FIRE OLYMPICS CHAMP
@@ -20,6 +30,11 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260607141057/https://mandaluyong.gov.ph/inter-barangay-fire-olympics-champ/
+    requested_at: 2026-12-15T23:59:38+08:00
+    attempts: 0
 - id: 8156
   url: https://mandaluyong.gov.ph/mandaleno-photographers/
   title: MANDALEÑO PHOTOGRAPHERS
@@ -27,6 +42,11 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260512060230/https://mandaluyong.gov.ph/mandaleno-photographers/
+    requested_at: 2026-12-15T23:59:38+08:00
+    attempts: 0
 - id: 8206
   url: https://mandaluyong.gov.ph/young-writers-artists-support-fire-prevention/
   title: YOUNG WRITERS, ARTISTS SUPPORT FIRE-PREVENTION
@@ -34,6 +54,10 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    requested_at: 2026-12-15T23:59:38+08:00
+    attempts: 0
 - id: 8122
   url: https://mandaluyong.gov.ph/bilbiling-mandaluyong-2018-winners/
   title: BILBILING MANDALUYONG 2018 WINNERS
@@ -41,6 +65,11 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260816200829/https://mandaluyong.gov.ph/bilbiling-mandaluyong-2018-winners/
+    requested_at: 2026-12-15T23:59:38+08:00
+    attempts: 0
 - id: 8202
   url: https://mandaluyong.gov.ph/mandaluyongs-women-firefighters/
   title: MANDALUYONG’S WOMEN FIREFIGHTERS
@@ -48,6 +77,11 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260714094904/https://mandaluyong.gov.ph/mandaluyongs-women-firefighters/
+    requested_at: 2026-12-15T23:59:38+08:00
+    attempts: 0
 - id: 8186
   url: https://mandaluyong.gov.ph/uliran-mandaleno-2018/
   title: ULIRAN MANDALEÑO 2018
@@ -55,6 +89,11 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260816103458/https://mandaluyong.gov.ph/uliran-mandaleno-2018/
+    requested_at: 2026-12-15T23:59:38+08:00
+    attempts: 0
 - id: 8173
   url: https://mandaluyong.gov.ph/accounting-for-non-accountants/
   title: ACCOUNTING FOR NON-ACCOUNTANTS
@@ -62,6 +101,11 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260810223221/https://mandaluyong.gov.ph/accounting-for-non-accountants/
+    requested_at: 2026-12-15T23:59:38+08:00
+    attempts: 0
 - id: 8198
   url: https://mandaluyong.gov.ph/women-of-mandaluyong/
   title: WOMEN OF MANDALUYONG
@@ -69,6 +113,11 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260607011611/https://mandaluyong.gov.ph/women-of-mandaluyong/
+    requested_at: 2026-12-15T23:59:38+08:00
+    attempts: 0
 - id: 8183
   url: https://mandaluyong.gov.ph/tiger-citys-top-10-taxpayers/
   title: TIGER CITY’S TOP 10 TAXPAYERS
@@ -76,3 +125,8 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260607143508/https://mandaluyong.gov.ph/tiger-citys-top-10-taxpayers/
+    requested_at: 2026-12-15T23:59:38+08:00
+    attempts: 0

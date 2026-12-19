@@ -6,6 +6,11 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260616000335/https://mandaluyong.gov.ph/effective-and-ethical-good-governance-e2g2-moa-signing/
+    requested_at: 2026-12-17T10:13:46+08:00
+    attempts: 0
 - id: 8859
   url: https://mandaluyong.gov.ph/mandaluyong-mayor-abalos-speak-before-un-public-service-forum-on-innovating-governance/
   title: Mandaluyong Mayor Abalos speak before UN Public Service Forum on Innovating Governance
@@ -13,6 +18,11 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260712062556/https://mandaluyong.gov.ph/mandaluyong-mayor-abalos-speak-before-un-public-service-forum-on-innovating-governance/
+    requested_at: 2026-12-17T10:13:46+08:00
+    attempts: 0
 - id: 8845
   url: https://mandaluyong.gov.ph/mandaluyong-launches-green-building-ordinance/
   title: MANDALUYONG LAUNCHES GREEN BUILDING ORDINANCE
@@ -20,6 +30,11 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260714094542/https://mandaluyong.gov.ph/mandaluyong-launches-green-building-ordinance/
+    requested_at: 2026-12-17T10:13:46+08:00
+    attempts: 0
 - id: 8829
   url: https://mandaluyong.gov.ph/mandaluyong-collegiate-scholarship-memorandum-of-agreement-renewed-2/
   title: MANDALUYONG COLLEGIATE SCHOLARSHIP MEMORANDUM OF AGREEMENT RENEWED
@@ -27,3 +42,8 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260810225802/https://mandaluyong.gov.ph/mandaluyong-collegiate-scholarship-memorandum-of-agreement-renewed-2/
+    requested_at: 2026-12-17T10:13:46+08:00
+    attempts: 0

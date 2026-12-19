@@ -6,6 +6,11 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260512162047/https://mandaluyong.gov.ph/child-friendly-space-at-manpower/
+    requested_at: 2026-12-16T17:46:29+08:00
+    attempts: 0
 - id: 8311
   url: https://mandaluyong.gov.ph/breastfeeding-advocates/
   title: BREASTFEEDING ADVOCATES
@@ -13,3 +18,8 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260809044021/https://mandaluyong.gov.ph/breastfeeding-advocates/
+    requested_at: 2026-12-16T17:46:29+08:00
+    attempts: 0

@@ -6,6 +6,11 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260615234740/https://mandaluyong.gov.ph/senior-citizen-id-insentibo-ibinahagi-ng-pamahalaang-lungsod-ngayong-linggo-ng-katandaang-filipino/
+    requested_at: 2026-12-10T18:19:27+08:00
+    attempts: 0
 - id: 30404
   url: https://mandaluyong.gov.ph/kabataang-mandaleno-nag-uwi-ng-nasyonal-at-internasyonal-na-karangalan/
   title: KABATAANG MANDALEÑO, NAG-UWI NG NASYONAL AT INTERNASYONAL NA KARANGALAN
@@ -13,6 +18,11 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260615233714/https://mandaluyong.gov.ph/kabataang-mandaleno-nag-uwi-ng-nasyonal-at-internasyonal-na-karangalan/
+    requested_at: 2026-12-10T18:19:27+08:00
+    attempts: 0
 - id: 30390
   url: https://mandaluyong.gov.ph/mga-opisyal-ng-lalawigan-ng-siquijor-dumalo-sa-mandaluyong/
   title: MGA OPISYAL NG LALAWIGAN NG SIQUIJOR, DUMALO SA MANDALUYONG
@@ -20,6 +30,11 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260712055742/https://mandaluyong.gov.ph/mga-opisyal-ng-lalawigan-ng-siquijor-dumalo-sa-mandaluyong/
+    requested_at: 2026-12-10T18:19:27+08:00
+    attempts: 0
 - id: 30365
   url: https://mandaluyong.gov.ph/2nd-kasalan-sa-piitan/
   title: 2ND ‘KASALAN SA PIITAN
@@ -27,6 +42,11 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260714222443/https://mandaluyong.gov.ph/2nd-kasalan-sa-piitan/
+    requested_at: 2026-12-10T18:19:27+08:00
+    attempts: 0
 - id: 30363
   url: https://mandaluyong.gov.ph/ikalawang-kasalan-sa-piitan-idinaos-ng-mandaluyong-lgu/
   title: IKALAWANG ‘KASALAN SA PIITAN’ IDINAOS NG MANDALUYONG LGU
@@ -34,6 +54,11 @@
   categories:
     - Uncategorized
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260607083058/https://mandaluyong.gov.ph/ikalawang-kasalan-sa-piitan-idinaos-ng-mandaluyong-lgu/
+    requested_at: 2026-12-10T18:19:27+08:00
+    attempts: 0
 - id: 30278
   url: https://mandaluyong.gov.ph/girl-scouts-month-ipinagdiwang-sa-mandaluyong/
   title: GIRL SCOUTS MONTH, IPINAGDIWANG SA MANDALUYONG
@@ -41,6 +66,11 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260712064024/https://mandaluyong.gov.ph/girl-scouts-month-ipinagdiwang-sa-mandaluyong/
+    requested_at: 2026-12-10T18:19:27+08:00
+    attempts: 0
 - id: 30335
   url: https://mandaluyong.gov.ph/mga-siklista-lumahok-sa-mayor-ben-abalos-cycling-race/
   title: MGA SIKLISTA LUMAHOK SA MAYOR BEN ABALOS CYCLING RACE
@@ -48,6 +78,11 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260607131941/https://mandaluyong.gov.ph/mga-siklista-lumahok-sa-mayor-ben-abalos-cycling-race/
+    requested_at: 2026-12-10T18:19:27+08:00
+    attempts: 0
 - id: 30244
   url: https://mandaluyong.gov.ph/sdo-mandaluyong-bahagi-na-ng-cpdas-ng-prc/
   title: SDO-MANDALUYONG, BAHAGI NA NG CPDAS NG PRC
@@ -56,6 +91,11 @@
     - Education
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260816102337/https://mandaluyong.gov.ph/sdo-mandaluyong-bahagi-na-ng-cpdas-ng-prc/
+    requested_at: 2026-12-10T18:19:27+08:00
+    attempts: 0
 - id: 30033
   url: https://mandaluyong.gov.ph/sisterhood-agreement-sa-pagitan-ng-mandaluyong-at-lubang-nilagdaan/
   title: SISTERHOOD AGREEMENT SA PAGITAN NG MANDALUYONG AT LUBANG, NILAGDAAN
@@ -64,6 +104,11 @@
     - Culture
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260712063323/https://mandaluyong.gov.ph/sisterhood-agreement-sa-pagitan-ng-mandaluyong-at-lubang-nilagdaan/
+    requested_at: 2026-12-10T18:19:27+08:00
+    attempts: 0
 - id: 30014
   url: https://mandaluyong.gov.ph/mga-opisyal-ng-saya-at-wednesday-clan-nanumpa-sa-mandaluyong/
   title: MGA OPISYAL NG SAYA AT WEDNESDAY CLAN, NANUMPA SA MANDALUYONG
@@ -71,6 +116,11 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260816100235/https://mandaluyong.gov.ph/mga-opisyal-ng-saya-at-wednesday-clan-nanumpa-sa-mandaluyong/
+    requested_at: 2026-12-10T18:19:27+08:00
+    attempts: 0
 - id: 30003
   url: https://mandaluyong.gov.ph/philippine-councilors-week/
   title: PHILIPPINE COUNCILORS’ WEEK
@@ -78,3 +128,8 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260712063240/https://mandaluyong.gov.ph/philippine-councilors-week/
+    requested_at: 2026-12-10T18:19:27+08:00
+    attempts: 0

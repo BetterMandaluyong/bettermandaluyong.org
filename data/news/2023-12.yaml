@@ -7,6 +7,11 @@
     - Awards
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260714222655/https://mandaluyong.gov.ph/mandaluyong-city-bags-7th-sglg/
+    requested_at: 2026-12-12T19:49:20+08:00
+    attempts: 0
 - id: 17767
   url: https://mandaluyong.gov.ph/mandaluyong-city-bags-7th-seal-of-good-local-governance/
   title: Mandaluyong City bags 7th Seal of Good Local Governance
@@ -15,6 +20,11 @@
     - Awards
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260809041041/https://mandaluyong.gov.ph/mandaluyong-city-bags-7th-seal-of-good-local-governance/
+    requested_at: 2026-12-12T19:49:20+08:00
+    attempts: 0
 - id: 17746
   url: https://mandaluyong.gov.ph/mandaluyong-city-umani-ng-gawad-kalasag/
   title: MANDALUYONG CITY UMANI NG GAWAD KALASAG.
@@ -23,6 +33,11 @@
     - Awards
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260607020317/https://mandaluyong.gov.ph/mandaluyong-city-umani-ng-gawad-kalasag/
+    requested_at: 2026-12-12T19:49:20+08:00
+    attempts: 0
 - id: 17744
   url: https://mandaluyong.gov.ph/mandaluyong-lgu-umani-ng-gawad-kalasag-seal-of-excellence/
   title: Mandaluyong LGU umani ng Gawad Kalasag Seal of Excellence
@@ -31,3 +46,8 @@
     - Awards
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260712060956/https://mandaluyong.gov.ph/mandaluyong-lgu-umani-ng-gawad-kalasag-seal-of-excellence/
+    requested_at: 2026-12-12T19:49:20+08:00
+    attempts: 0

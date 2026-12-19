@@ -6,6 +6,11 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260712054146/https://mandaluyong.gov.ph/championing-childrens-rights-and-welfare-by-philippine-red-cross-rizal-chapter-to-mayor-abalos/
+    requested_at: 2026-12-17T10:13:46+08:00
+    attempts: 0
 - id: 8833
   url: https://mandaluyong.gov.ph/mandaluyong-is-nnc-crown-maintenance-awardee-1st-year/
   title: MANDALUYONG IS NNC CROWN MAINTENANCE AWARDEE (1ST YEAR)
@@ -13,6 +18,11 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260518155536/https://mandaluyong.gov.ph/mandaluyong-is-nnc-crown-maintenance-awardee-1st-year/
+    requested_at: 2026-12-17T10:13:46+08:00
+    attempts: 0
 - id: 8940
   url: https://mandaluyong.gov.ph/outstanding-programs-for-children-given-by-unicef-to-mayor-abalos/
   title: OUTSTANDING PROGRAMS FOR CHILDREN GIVEN BY UNICEF TO MAYOR ABALOS
@@ -20,6 +30,11 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260607021729/https://mandaluyong.gov.ph/outstanding-programs-for-children-given-by-unicef-to-mayor-abalos/
+    requested_at: 2026-12-17T10:13:46+08:00
+    attempts: 0
 - id: 8912
   url: https://mandaluyong.gov.ph/the-celebration-of-the-24th-anniversary-of-the-philippine-local-government-code-and-the-launching-of-the-local-government-leadership-awards-lgla/
   title: the celebration of the 24th Anniversary of the Philippine Local Government Code and the launching of the Local Government Leadership Awards (LGLA)
@@ -27,6 +42,11 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260518150841/https://mandaluyong.gov.ph/the-celebration-of-the-24th-anniversary-of-the-philippine-local-government-code-and-the-launching-of-the-local-government-leadership-awards-lgla/
+    requested_at: 2026-12-17T10:13:46+08:00
+    attempts: 0
 - id: 8926
   url: https://mandaluyong.gov.ph/motorcycle-riding-in-tandem-ordinance/
   title: Motorcycle Riding-in-Tandem Ordinance
@@ -34,6 +54,11 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260810230636/https://mandaluyong.gov.ph/motorcycle-riding-in-tandem-ordinance/
+    requested_at: 2026-12-17T10:13:46+08:00
+    attempts: 0
 - id: 8841
   url: https://mandaluyong.gov.ph/mandaluyong-city-carrot-and-stick-for-green-building/
   title: "Mandaluyong City:  Carrot and Stick for Green Building"
@@ -41,3 +66,8 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260809041508/https://mandaluyong.gov.ph/mandaluyong-city-carrot-and-stick-for-green-building/
+    requested_at: 2026-12-17T10:13:46+08:00
+    attempts: 0

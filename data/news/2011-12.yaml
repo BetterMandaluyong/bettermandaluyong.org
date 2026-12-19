@@ -6,6 +6,11 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260511094053/https://mandaluyong.gov.ph/public-private-partnership/
+    requested_at: 2026-12-19T09:10:55+08:00
+    attempts: 0
 - id: 8601
   url: https://mandaluyong.gov.ph/biggest-gift-giving-event-in-metro-60000-families-receive-christmas-goodies-in-mandaluyong/
   title: Biggest gift-giving event in Metro. 60,000 families receive Christmas goodies in Mandaluyong
@@ -13,6 +18,11 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260714214753/https://mandaluyong.gov.ph/biggest-gift-giving-event-in-metro-60000-families-receive-christmas-goodies-in-mandaluyong/
+    requested_at: 2026-12-19T09:10:55+08:00
+    attempts: 0
 - id: 7918
   url: https://mandaluyong.gov.ph/bahay-pag-asa-in-mandaluyong-city-inaugurated/
   title: BAHAY PAG-ASA IN MANDALUYONG CITY INAUGURATED.
@@ -20,3 +30,8 @@
   categories:
     - Uncategorized
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260607072550/https://mandaluyong.gov.ph/bahay-pag-asa-in-mandaluyong-city-inaugurated/
+    requested_at: 2026-12-19T09:10:55+08:00
+    attempts: 0

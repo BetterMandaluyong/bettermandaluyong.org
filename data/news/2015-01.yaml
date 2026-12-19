@@ -6,6 +6,11 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260419235631/https://mandaluyong.gov.ph/3rd-ninos-de-mandalenos-exhibit/
+    requested_at: 2026-12-17T10:13:46+08:00
+    attempts: 0
 - id: 8949
   url: https://mandaluyong.gov.ph/new-health-center-and-multi-purpose-hall-construction-at-buayang-bato/
   title: NEW HEALTH CENTER AND MULTI-PURPOSE HALL CONSTRUCTION AT BUAYANG BATO
@@ -13,6 +18,11 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260816105323/https://mandaluyong.gov.ph/new-health-center-and-multi-purpose-hall-construction-at-buayang-bato/
+    requested_at: 2026-12-17T10:13:46+08:00
+    attempts: 0
 - id: 8945
   url: https://mandaluyong.gov.ph/new-barangay-hall-construction-at-old-zaniga/
   title: NEW BARANGAY HALL CONSTRUCTION AT OLD ZANIGA
@@ -20,6 +30,11 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260607082526/https://mandaluyong.gov.ph/new-barangay-hall-construction-at-old-zaniga/
+    requested_at: 2026-12-17T10:13:46+08:00
+    attempts: 0
 - id: 8953
   url: https://mandaluyong.gov.ph/new-multi-purpose-building-with-stage-at-hagdan-bato-itaas/
   title: NEW MULTI-PURPOSE BUILDING WITH STAGE AT HAGDAN BATO ITAAS
@@ -27,3 +42,8 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260809042148/https://mandaluyong.gov.ph/new-multi-purpose-building-with-stage-at-hagdan-bato-itaas/
+    requested_at: 2026-12-17T10:13:46+08:00
+    attempts: 0

@@ -6,6 +6,11 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260714100539/https://mandaluyong.gov.ph/miss-mandaluyong-2015/
+    requested_at: 2026-12-17T10:13:46+08:00
+    attempts: 0
 - id: 8973
   url: https://mandaluyong.gov.ph/hulo-jeepney-tricycle-terminal-with-park-inaugurated/
   title: HULO JEEPNEY & TRICYCLE TERMINAL WITH PARK INAUGURATED
@@ -13,6 +18,11 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260511082620/https://mandaluyong.gov.ph/hulo-jeepney-tricycle-terminal-with-park-inaugurated/
+    requested_at: 2026-12-17T10:13:46+08:00
+    attempts: 0
 - id: 8969
   url: https://mandaluyong.gov.ph/tiger-citys-top-10-taxpayers-6/
   title: TIGER CITY’S TOP 10 TAXPAYERS
@@ -20,6 +30,11 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260809042316/https://mandaluyong.gov.ph/tiger-citys-top-10-taxpayers-6/
+    requested_at: 2026-12-17T10:13:46+08:00
+    attempts: 0
 - id: 8965
   url: https://mandaluyong.gov.ph/ulirang-mandaleno-2015/
   title: ULIRANG MANDALEÑO 2015
@@ -27,6 +42,11 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260816103625/https://mandaluyong.gov.ph/ulirang-mandaleno-2015/
+    requested_at: 2026-12-17T10:13:46+08:00
+    attempts: 0
 - id: 8961
   url: https://mandaluyong.gov.ph/new-playground-for-children/
   title: NEW PLAYGROUND FOR CHILDREN
@@ -34,3 +54,8 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260712054350/https://mandaluyong.gov.ph/new-playground-for-children/
+    requested_at: 2026-12-17T10:13:46+08:00
+    attempts: 0

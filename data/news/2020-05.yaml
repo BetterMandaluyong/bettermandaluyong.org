@@ -7,3 +7,8 @@
     - COVID-19
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260607083640/https://mandaluyong.gov.ph/mandaluyong-government-continues-to-prioritize-safety-of-tricycle-drivers-and-passengers/
+    requested_at: 2026-12-13T17:35:09+08:00
+    attempts: 0

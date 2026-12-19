@@ -6,6 +6,11 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260714103350/https://mandaluyong.gov.ph/mandaluyong-bags-the-first-runner-up-in-young-writers-conference/
+    requested_at: 2026-12-19T09:10:55+08:00
+    attempts: 0
 - id: 8569
   url: https://mandaluyong.gov.ph/e-customer-service-training-program-of-mandaluyong-city/
   title: E-CUSTOMER SERVICE TRAINING PROGRAM OF MANDALUYONG CITY
@@ -13,6 +18,11 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260607084722/https://mandaluyong.gov.ph/e-customer-service-training-program-of-mandaluyong-city/
+    requested_at: 2026-12-19T09:10:55+08:00
+    attempts: 0
 - id: 8529
   url: https://mandaluyong.gov.ph/mandaluyong-city-honors-its-barangay-health-workers/
   title: MANDALUYONG CITY HONORS ITS BARANGAY HEALTH WORKERS
@@ -20,6 +30,11 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260809051047/https://mandaluyong.gov.ph/mandaluyong-city-honors-its-barangay-health-workers/
+    requested_at: 2026-12-19T09:10:55+08:00
+    attempts: 0
 - id: 8577
   url: https://mandaluyong.gov.ph/first-gen-miguel-malvar-special-award/
   title: FIRST GEN. MIGUEL MALVAR SPECIAL AWARD
@@ -27,6 +42,11 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260816195427/https://mandaluyong.gov.ph/first-gen-miguel-malvar-special-award/
+    requested_at: 2026-12-19T09:10:55+08:00
+    attempts: 0
 - id: 8597
   url: https://mandaluyong.gov.ph/mandaluyong-city-observes-national-childrens-month/
   title: MANDALUYONG CITY OBSERVES NATIONAL CHILDREN’S MONTH
@@ -34,6 +54,11 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260816104644/https://mandaluyong.gov.ph/mandaluyong-city-observes-national-childrens-month/
+    requested_at: 2026-12-19T09:10:55+08:00
+    attempts: 0
 - id: 8573
   url: https://mandaluyong.gov.ph/2011-franchise-excellence-awards/
   title: 2011 FRANCHISE EXCELLENCE AWARDS
@@ -41,6 +66,11 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260712053656/https://mandaluyong.gov.ph/2011-franchise-excellence-awards/
+    requested_at: 2026-12-19T09:10:55+08:00
+    attempts: 0
 - id: 8611
   url: https://mandaluyong.gov.ph/mandaluyong-cited-54-outstanding-teachers/
   title: MANDALUYONG CITED 54 OUTSTANDING TEACHERS
@@ -48,3 +78,8 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260714215501/https://mandaluyong.gov.ph/mandaluyong-cited-54-outstanding-teachers/
+    requested_at: 2026-12-19T09:10:55+08:00
+    attempts: 0

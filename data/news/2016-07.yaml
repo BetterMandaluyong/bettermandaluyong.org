@@ -6,6 +6,11 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260816095453/https://mandaluyong.gov.ph/city-scholarship-program/
+    requested_at: 2026-12-16T17:46:29+08:00
+    attempts: 0
 - id: 8365
   url: https://mandaluyong.gov.ph/mandaluyong-hailed-by-manila-water-for-lingap-sapa-efforts/
   title: MANDALUYONG HAILED BY MANILA WATER FOR LINGAP SAPA EFFORTS
@@ -13,6 +18,11 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260518162545/https://mandaluyong.gov.ph/mandaluyong-hailed-by-manila-water-for-lingap-sapa-efforts/
+    requested_at: 2026-12-16T17:46:29+08:00
+    attempts: 0
 - id: 8319
   url: https://mandaluyong.gov.ph/additional-emergency-equipment/
   title: ADDITIONAL EMERGENCY EQUIPMENT
@@ -20,6 +30,11 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260607134447/https://mandaluyong.gov.ph/additional-emergency-equipment/
+    requested_at: 2026-12-16T17:46:29+08:00
+    attempts: 0
 - id: 8389
   url: https://mandaluyong.gov.ph/young-mandaleno-entreps/
   title: YOUNG MANDALEÑO ENTREPS
@@ -27,6 +42,11 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260607080855/https://mandaluyong.gov.ph/young-mandaleno-entreps/
+    requested_at: 2026-12-16T17:46:29+08:00
+    attempts: 0
 - id: 8393
   url: https://mandaluyong.gov.ph/mandaleno-world-class-champions/
   title: MANDALEÑO WORLD-CLASS CHAMPIONS
@@ -34,6 +54,11 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260714093346/https://mandaluyong.gov.ph/mandaleno-world-class-champions/
+    requested_at: 2026-12-16T17:46:29+08:00
+    attempts: 0
 - id: 8397
   url: https://mandaluyong.gov.ph/mcmc-tb-dots-excellence-awards/
   title: MCMC TB DOTS EXCELLENCE AWARDS
@@ -41,6 +66,11 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260712054234/https://mandaluyong.gov.ph/mcmc-tb-dots-excellence-awards/
+    requested_at: 2026-12-16T17:46:29+08:00
+    attempts: 0
 - id: 8307
   url: https://mandaluyong.gov.ph/most-outstanding-barangay-nutrition-scholars/
   title: MOST OUTSTANDING BARANGAY NUTRITION SCHOLARS
@@ -48,6 +78,11 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260816104552/https://mandaluyong.gov.ph/most-outstanding-barangay-nutrition-scholars/
+    requested_at: 2026-12-16T17:46:29+08:00
+    attempts: 0
 - id: 8315
   url: https://mandaluyong.gov.ph/moa-signing/
   title: MOA SIGNING
@@ -55,3 +90,8 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260607024712/https://mandaluyong.gov.ph/moa-signing/
+    requested_at: 2026-12-16T17:46:29+08:00
+    attempts: 0

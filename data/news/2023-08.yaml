@@ -6,6 +6,11 @@
   categories:
     - Education
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260816185854/https://mandaluyong.gov.ph/mandaluyong-city-government-begins-distribution-of-school-supplies-and-uniforms-for-incoming-school-year/
+    requested_at: 2026-12-12T19:49:20+08:00
+    attempts: 0
 - id: 10610
   url: https://mandaluyong.gov.ph/free-school-supplies-and-uniforms/
   title: FREE SCHOOL SUPPLIES AND UNIFORMS
@@ -14,3 +19,8 @@
     - Education
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260315231537/https://mandaluyong.gov.ph/free-school-supplies-and-uniforms/
+    requested_at: 2026-12-12T19:49:20+08:00
+    attempts: 0

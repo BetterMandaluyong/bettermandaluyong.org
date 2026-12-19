@@ -6,6 +6,11 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260810222541/https://mandaluyong.gov.ph/mandaluyong-city-sponsors-philhealth-registration-of-indigents/
+    requested_at: 2026-12-19T09:10:55+08:00
+    attempts: 0
 - id: 8488
   url: https://mandaluyong.gov.ph/mandaluyong-emerged-hems-model-team-for-the-third-time/
   title: MANDALUYONG EMERGED HEMS MODEL TEAM FOR THE THIRD TIME
@@ -13,3 +18,8 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260616002423/https://mandaluyong.gov.ph/mandaluyong-emerged-hems-model-team-for-the-third-time/
+    requested_at: 2026-12-19T09:10:55+08:00
+    attempts: 0

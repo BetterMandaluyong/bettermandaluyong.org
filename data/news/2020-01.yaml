@@ -6,6 +6,11 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260607020059/https://mandaluyong.gov.ph/mandaluyong-donates-to-affected-families-of-taal-volcano-eruption/
+    requested_at: 2026-12-14T17:57:09+08:00
+    attempts: 0
 - id: 8810
   url: https://mandaluyong.gov.ph/ecumenical-prayer-of-gratitude-unity-and-hope-2/
   title: ECUMENICAL PRAYER OF GRATITUDE, UNITY AND HOPE.
@@ -13,3 +18,8 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260511091840/https://mandaluyong.gov.ph/ecumenical-prayer-of-gratitude-unity-and-hope-2/
+    requested_at: 2026-12-14T17:57:09+08:00
+    attempts: 0

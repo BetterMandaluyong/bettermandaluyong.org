@@ -6,6 +6,11 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260607083554/https://mandaluyong.gov.ph/new-computer-animation-lab-at-addition-hills-integrated-school/
+    requested_at: 2026-12-15T23:59:38+08:00
+    attempts: 0
 - id: 8118
   url: https://mandaluyong.gov.ph/mandaluyongs-b-e-s-t/
   title: MANDALUYONG’S B.E.S.T
@@ -13,6 +18,11 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260607022558/https://mandaluyong.gov.ph/mandaluyongs-b-e-s-t/
+    requested_at: 2026-12-15T23:59:38+08:00
+    attempts: 0
 - id: 8126
   url: https://mandaluyong.gov.ph/bonifacio-javier-natl-high-schools-new-computer-system-servicing-lab/
   title: BONIFACIO JAVIER NAT’L HIGH SCHOOL’S NEW COMPUTER SYSTEM SERVICING LAB
@@ -20,6 +30,11 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260714103647/https://mandaluyong.gov.ph/bonifacio-javier-natl-high-schools-new-computer-system-servicing-lab/
+    requested_at: 2026-12-15T23:59:38+08:00
+    attempts: 0
 - id: 8168
   url: https://mandaluyong.gov.ph/mandalena-beauties/
   title: MANDALEÑA BEAUTIES
@@ -27,6 +42,11 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260607022505/https://mandaluyong.gov.ph/mandalena-beauties/
+    requested_at: 2026-12-15T23:59:38+08:00
+    attempts: 0
 - id: 8110
   url: https://mandaluyong.gov.ph/new-computer-system-servicing-lab-at-addition-hills-integrated-school/
   title: NEW COMPUTER SYSTEM SERVICING LAB AT ADDITION HILLS INTEGRATED SCHOOL
@@ -34,3 +54,8 @@
   categories:
     - News
   first_seen_at: 2026-11-26T08:45:24+08:00
+  archive:
+    status: ok
+    url: https://web.archive.org/web/20260810233432/https://mandaluyong.gov.ph/new-computer-system-servicing-lab-at-addition-hills-integrated-school/
+    requested_at: 2026-12-15T23:59:38+08:00
+    attempts: 0
