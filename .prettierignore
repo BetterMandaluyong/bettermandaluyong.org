@@ -11,6 +11,10 @@ design
 # Written by scripts/news_refresh.ts in its own fixed format.
 data/news/
 
+# Written by scripts/notices_refresh.ts in its own fixed format.
+data/bids/*.yaml
+data/jobs/*.yaml
+
 # Written by scripts/budget_refresh.ts in its own fixed format.
 data/budget/fy2027.yaml
 data/budget/gaa.yaml
