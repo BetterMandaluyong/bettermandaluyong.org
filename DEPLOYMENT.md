@@ -86,14 +86,14 @@ One-time setup (a human does these; none is in git):
    slower anonymous rate).
 3. **Workers Builds:** exclude `bot/*` from "Builds for non-production
    branches", so the bot branch does not make a Worker Preview on every run.
-4. **Auto-merge** (optional; without it a person merges the bot PR). In the
-   ruleset "Protect main": require the `check` status check, and add the App to
-   the bypass list ("For pull requests only"). Then set the repository variable
-   `AUTO_MERGE` to `true` (Settings → Secrets and variables → Actions →
-   Variables). The workflow merges only when the PR is the bot's own, comes from
-   `bot/news-data`, changes nothing outside `data/news/`, and `check` passed;
-   the `data-only-guard` job in `check.yml` enforces the file rule. Set
-   `AUTO_MERGE` to anything else to stop it.
+4. **Auto-merge** (optional; without it the scheduled PR reviewer in AGENTS.md,
+   or a person, merges the bot PR). In the ruleset "Protect main": require the
+   `check` status check, and add the App to the bypass list ("For pull requests
+   only"). Then set the repository variable `AUTO_MERGE` to `true` (Settings →
+   Secrets and variables → Actions → Variables). The workflow merges only when
+   the PR is the bot's own, comes from `bot/news-data`, changes nothing outside
+   `data/news/`, and `check` passed; the `data-only-guard` job in `check.yml`
+   enforces the file rule. Set `AUTO_MERGE` to anything else to stop it.
 
 If the feed can not be read, the run fails and GitHub emails the people who
 watch workflow failures. After two failed runs in a row it opens an issue named
@@ -143,10 +143,11 @@ next run; they are never deleted.
 
 It uses the news bot's GitHub App and `news-bot` environment, so it needs no
 setup of its own beyond what "News bot" lists (Workers Builds already skips
-`bot/*`). **It never merges its own PR**: review it and rebase-merge it. The
-`notices-data-guard` job in `check.yml` fails the PR if it changes anything
-outside `data/bids/` and `data/jobs/`. Letting it merge itself would take a
-human-reviewed change to the workflow, to AGENTS.md, and to that guard.
+`bot/*`). **It never merges its own PR**: the scheduled PR reviewer (AGENTS.md)
+or a person rebase-merges it. The `notices-data-guard` job in `check.yml` fails
+the PR if it changes anything outside `data/bids/` and `data/jobs/`. Letting it
+merge itself would take a human-reviewed change to the workflow, to AGENTS.md,
+and to that guard.
 
 A manual run (Actions → notices-data → Run workflow) with "backfill" ticked
 reads every category page instead of the first two: use it after the city

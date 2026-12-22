@@ -117,16 +117,29 @@ line on the page itself.
   directly on `main`, and never merge a PR — not even small docs changes, and
   not because a plan said "commit"; plan approval covers the change's content,
   not the merge. `main` deploys, so the only way work reaches it is a branch
-  pushed and opened as a PR for a human to review and merge. **One exception:
-  the news data bot.** The scheduled `news-data` workflow
-  (`.github/workflows/news-data.yml`) may merge its own PR from `bot/news-data`
-  into `main`, and only when every changed file is under `data/news/` and the
-  `check` workflow has passed. Agents never merge that PR by hand, never push to
-  `bot/news-data`, and never widen what the bot may change. That takes a
-  human-reviewed PR to the workflow, to this paragraph, and to the
-  `data-only-guard` job in `check.yml`. The bids and jobs bot
-  (`notices-data.yml`, `bot/notices-data`) never merges its own PR: a person
-  does. Agents never push to that branch either.
+  pushed and opened as a PR for a human to review and merge. **Two exceptions:
+  the news data bot, here, and the scheduled PR reviewer, in the next item.**
+  The scheduled `news-data` workflow (`.github/workflows/news-data.yml`) may
+  merge its own PR from `bot/news-data` into `main`, and only when every changed
+  file is under `data/news/` and the `check` workflow has passed. Other agents
+  never merge that PR by hand, never push to `bot/news-data`, and never widen
+  what the bot may change. That takes a human-reviewed PR to the workflow, to
+  this paragraph, and to the `data-only-guard` job in `check.yml`. The bids and
+  jobs bot (`notices-data.yml`, `bot/notices-data`) never merges its own PR: the
+  scheduled PR reviewer or a person does. Agents never push to that branch
+  either.
+- **The scheduled PR reviewer may merge.** The maintainer (GitHub `njncalub`)
+  runs it as a scheduled task outside this repo. This covers that one task:
+  every other agent opens a PR and stops there, and changing what the task may
+  merge takes a human-reviewed PR to this item. It merges by rebase, only when
+  every check has passed on the PR's latest commit, and only these PRs:
+  - **The data bots' PRs**, from `bot/news-data` and `bot/notices-data`, when
+    the bot wrote every commit, only that bot's data folders changed, and no
+    entry was dropped. They need no review.
+  - **The maintainer's own PRs**, including those agents open from that account,
+    after reviewing them. PRs that touch `.github/`, this file, `.agents/`,
+    deploy config, secrets, licenses, or bot data, or that add a dependency or
+    an outside service, wait for the maintainer.
 - **Linear history: rebase on `main`, never merge it in.** `main` requires a
   linear history, and PRs land only by "Rebase and merge": never "Squash and
   merge" or a merge commit, so each commit on the branch reaches `main` as
@@ -249,7 +262,8 @@ data/         Site data as YAML, parsed at build time: people/<ULID>.yaml
               bot/news-data branch; see DEPLOYMENT.md), and bids/YYYY.yaml +
               jobs/YYYY.yaml (city bid notices, City Hall vacancies, PESO
               jobs; links only, written by the notices bot on
-              bot/notices-data, merged by a person). Edit the YAML, never
+              bot/notices-data, merged by the scheduled PR reviewer or a
+              person). Edit the YAML, never
               generated output (except by the bot's own scripts); schema.ts
               validates it and fails the build with the file and field.
               budget/ holds scope.yaml (hand-edited) and the national budget

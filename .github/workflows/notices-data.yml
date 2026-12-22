@@ -4,9 +4,10 @@
 # `git log data/bids data/jobs` is the audit trail. See DEPLOYMENT.md,
 # "Bids and jobs bot".
 #
-# Unlike the news bot, this one never merges its own PR: a person reviews and
-# merges it. Letting it merge needs a human-reviewed change to this workflow,
-# to AGENTS.md, and to the notices guard in check.yml.
+# Unlike the news bot, this one never merges its own PR: the scheduled PR
+# reviewer (AGENTS.md) or a person does. Letting it merge itself needs a
+# human-reviewed change to this workflow, to AGENTS.md, and to the notices guard
+# in check.yml.
 name: notices-data
 
 on:
